@@ -90,6 +90,7 @@ const SHIP_NAME_TO_ID: Record<string, string> = {
   'Disney Treasure': 'ship-0006',
   'Disney Destiny': 'ship-0007',
   'Disney Adventure': 'ship-0008',
+  'Disney Believe': 'ship-0009',
 }
 
 /**
@@ -102,6 +103,9 @@ const PORT_NAME_TO_ID: Record<string, string> = {
   'Miami': 'port-0002',
   'Galveston': 'port-0003',
   'New York (Bayonne)': 'port-0004',
+  // Disney's feed says plain "New York": its sailings use the Manhattan Cruise
+  // Terminal (Pier 88), not Cape Liberty in Bayonne.
+  'New York': 'port-0019',
   'Vancouver': 'port-0005',
   'Southampton': 'port-0006',
   'Barcelona': 'port-0007',
