@@ -772,7 +772,7 @@ export const blogPosts: BlogPost[] = [
 <li><strong>5- and 6-night Mexican Riviera:</strong> generally $1,350 to $2,250.</li>
 <li><strong>7-night Mexican Riviera:</strong> from about $2,100, up to around $5,100 over the holidays.</li>
 </ul>
-<p>Those are stateroom totals for the lowest category available when we last captured each sailing, and they move constantly — check live numbers on our <a href="/sailings">sailings page</a>. The real arbitrage: compare the 3-night and 4-night departures in the same week. They are often within a hundred dollars, and the 4-night adds Catalina. For what sits on top of the fare, our <a href="/guides/disney-cruise-cost-guide">Disney cruise cost guide</a> builds a realistic all-in number.</p>
+<p>Those are stateroom totals for the lowest category available when we last captured each sailing, and they move constantly — check the latest numbers on our <a href="/sailings">sailings page</a>. The real arbitrage: compare the 3-night and 4-night departures in the same week. They are often within a hundred dollars, and the 4-night adds Catalina. For what sits on top of the fare, our <a href="/guides/disney-cruise-cost-guide">Disney cruise cost guide</a> builds a realistic all-in number.</p>
 
 <h2>Getting to the Terminal</h2>
 <p>San Diego is the easiest major cruise port in the country to reach, and it is not close. The B Street Cruise Ship Terminal sits on the downtown Embarcadero about three miles from San Diego International — a ten-minute rideshare, against the Orlando-to-Port-Canaveral haul. A pre-cruise night downtown becomes a pleasure rather than a logistics tax, with the Gaslamp Quarter, the USS Midway and Little Italy all walkable. Our <a href="/ports/san-diego">San Diego port guide</a> covers parking, terminal logistics and what to do with an extra day.</p>
@@ -1902,7 +1902,7 @@ export const blogPosts: BlogPost[] = [
     id: '13',
     slug: 'save-money-disney-cruise',
     title: 'How to Save Money on a Disney Cruise: 10 Insider Tips',
-    excerpt: 'Disney cruises are expensive, but real strategies can cut the cost without losing the magic. 10 insider tips from someone who watches DCL pricing daily.',
+    excerpt: 'Disney cruises are expensive, but real strategies can cut the cost without losing the magic. 10 insider tips from someone who follows DCL pricing closely.',
     author: 'Dr. Grayson Starbuck, DPT',
     published_date: '2026-04-10',
     category: 'tips',
@@ -1915,7 +1915,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2>Tip 1: Use GatGrid's Deal Scanner</h2>
 <p>Disney's pricing changes constantly — sometimes daily — as their revenue management algorithms adjust for demand and unsold inventory. A sailing that's overpriced today can drop 15–25% within two weeks if Disney's system detects soft demand. Manually checking prices is tedious and easy to miss.</p>
-<p><a href="/search">GatGrid's AI cruise finder</a> monitors Disney's live pricing and helps you identify when a sailing is priced below its typical value. Set up <a href="/alerts">price drop alerts</a> on specific sailings you're interested in and get notified the moment that sailing hits your target price. This is the most reliable way to catch deals the moment they appear.</p>
+<p><a href="/search">GatGrid's AI cruise finder</a> helps you compare sailings by value. Sign up for <a href="/alerts">price drop alerts</a> and we'll email you when we spot a deal worth booking.</p>
 
 <h2>Tip 2: Book During Wave Season (January–February)</h2>
 <p>Wave season is the cruise industry's annual promotion window. Every January, cruise lines including Disney run their most aggressive incentive packages: onboard credit bundles, reduced deposits, free dining add-ons, and promotional pricing on select sailings. The combination of promotional incentives and early-booker inventory availability makes January–February the single best time to book a Disney cruise for any time of year.</p>
@@ -2185,7 +2185,7 @@ export const blogPosts: BlogPost[] = [
 <li><strong>Disney Treasure</strong> — sails primarily from Port Canaveral (Florida) on 7-night Eastern and Western Caribbean itineraries. Castaway Cay is included on most sailings; some itineraries also include Lookout Cay or Tortola.</li>
 <li><strong>Disney Wish</strong> — sails primarily from Port Canaveral on 3-, 4-, and 5-night Bahamas itineraries. Castaway Cay is on nearly every Wish sailing. The shorter itineraries make it especially good for first-time Disney cruisers and families uncertain about committing to a full week.</li>
 </ul>
-<p>Compare live pricing on both ships across every sailing on the <a href="/sailings">sailings dashboard</a>. The <a href="/deals">deals page</a> tracks current deals.</p>
+<p>Compare current fares on both ships across every sailing on the <a href="/sailings">sailings dashboard</a>. The <a href="/deals">deals page</a> tracks current deals.</p>
 
 <h2>Price: How They Compare</h2>
 <p>Pricing between the two ships is closer than first-timers expect. As a rough rule:</p>
