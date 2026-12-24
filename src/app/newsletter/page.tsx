@@ -24,7 +24,7 @@ const BENEFITS = [
   {
     icon: TrendingDown,
     title: 'Price Drop Alerts',
-    description: 'We track thousands of sailings so you see the real bargains — including unadvertised GTY rate drops.',
+    description: 'We track hundreds of sailings so you see the real bargains — including unadvertised GTY rate drops.',
   },
   {
     icon: CreditCard,
