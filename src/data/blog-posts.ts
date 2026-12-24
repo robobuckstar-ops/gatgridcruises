@@ -2049,7 +2049,7 @@ export const blogPosts: BlogPost[] = [
     read_time: '9 min read',
     featured_image_url: 'https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=1200&h=600&fit=crop',
     content: `
-<p>Disney Cruise Line is not a typical cruise line, and the playbook that works on Royal Caribbean, Carnival, or Norwegian misses on Disney almost entirely. After years of watching first-timers walk on board with the wrong expectations — and answering the same questions through our <a href="/concierge">concierge inquiry form</a> over and over — we've narrowed the list of avoidable mistakes down to ten. Fix these before you sail and your first Disney cruise will feel meaningfully smoother than ~80% of first-timer experiences.</p>
+<p>Disney Cruise Line is not a typical cruise line, and the playbook that works on Royal Caribbean, Carnival, or Norwegian misses on Disney almost entirely. First-timers often walk on board with the wrong expectations, and the same handful of questions come up again and again. We've narrowed the list of avoidable mistakes down to ten. Fix these before you sail and your first Disney cruise will feel meaningfully smoother.</p>
 
 <h2>Mistake 1: Missing the 75-Day Booking Window</h2>
 <p>This is the single most expensive mistake first-timers make. Disney opens specialty dining, spa, port adventures, and Castaway Cay cabana bookings at <strong>75 days before sailing</strong> for first-time cruisers (Castaway Club members get earlier windows — 90 days for Silver, 105 for Gold, 123 for Platinum). The most coveted experiences — Palo brunch, Remy dinner, family cabanas at Castaway Cay, parasailing — sell out within minutes of the window opening.</p>
