@@ -65,7 +65,7 @@ export default function SubscribePage() {
                 Biggest Price Drops
               </h3>
               <p className="font-inter text-gray-600">
-                We scan sailing prices daily. Your digest highlights the biggest price drops and best current deals so you can book at the right time.
+                We track sailing prices. Your digest highlights the biggest price drops and best current deals so you can book at the right time.
               </p>
             </div>
 
