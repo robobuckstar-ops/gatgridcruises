@@ -553,7 +553,7 @@ export function welcomeEmail1(name: string, unsubToken: string, topDeals: TopDea
 
     <p><strong>Here's how GatGrid works in 3 steps:</strong></p>
     <ol class="checklist">
-      <li><strong>We watch the prices</strong> — Our AI scans hundreds of Disney cruise sailings every day</li>
+      <li><strong>We watch the prices</strong> — We track hundreds of Disney cruise sailings</li>
       <li><strong>You get alerted</strong> — When a price drops significantly below the historical average, we let you know</li>
       <li><strong>You book smarter</strong> — Reply to any email and I'll personally help you lock in the deal</li>
     </ol>
@@ -590,7 +590,7 @@ export function welcomeEmail2(name: string, unsubToken: string): string {
 
     <div class="card-box">
       <h3>The GatGrid AI Scanning System</h3>
-      <p><strong>1. Daily price collection</strong> — We pull prices for every tracked sailing every morning</p>
+      <p><strong>1. Price collection</strong> — We collect fares for hundreds of Disney sailings</p>
       <p><strong>2. Historical comparison</strong> — Every price is compared against a 90-day rolling average</p>
       <p><strong>3. Deal Scoring</strong> — We assign a 0–100 "Sailing Score" that factors in price drops, itinerary quality, timing, and ship popularity</p>
       <p><strong>4. You get the best ones</strong> — We surface only the sailings that actually score well — not just the cheapest, but the best value</p>
@@ -828,7 +828,7 @@ export function leadNurtureDay1(name: string): string {
     <div style="background-color:#F0F7FF;border-left:4px solid #1E3A5F;border-radius:6px;padding:20px;margin-bottom:24px;">
       <h3 style="margin:0 0 8px;color:#1E3A5F;font-size:15px;font-family:Georgia,serif;">While you're thinking it over:</h3>
       <ul style="margin:0;padding-left:20px;color:#334155;font-size:14px;line-height:1.8;">
-        <li><a href="https://gatgridcruises.com/deals" style="color:#1E3A5F;font-weight:600;">Current Deals Dashboard</a> — AI-scored deals updated daily</li>
+        <li><a href="https://gatgridcruises.com/deals" style="color:#1E3A5F;font-weight:600;">Current Deals Dashboard</a> — AI-scored deals</li>
         <li><a href="https://gatgridcruises.com/guides" style="color:#1E3A5F;font-weight:600;">First-Timer's Guide</a> — everything you need to know</li>
         <li><a href="https://gatgridcruises.com/tools/staterooms" style="color:#1E3A5F;font-weight:600;">Stateroom Finder</a> — honest pros, cons, and noise ratings</li>
       </ul>

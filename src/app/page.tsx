@@ -84,7 +84,7 @@ export default async function Home() {
           </h1>
 
           <p className="font-inter text-lg md:text-xl text-blue-100 mb-9 max-w-2xl mx-auto leading-relaxed">
-            Real-time deal tracking, honest guides, and free tools — everything you need
+            Deal tracking, honest guides, and free tools — everything you need
             before you book Disney Cruise Line.
           </p>
 
@@ -183,7 +183,7 @@ export default async function Home() {
               Disney Cruise Deal Finder
             </h2>
             <p className="text-slate-600 max-w-xl mx-auto">
-              Filter by ship, duration, and guest count. Prices update in real time.
+              Filter by ship, duration, and guest count. Our deals page shows when fares were last checked.
             </p>
           </div>
 
@@ -373,7 +373,7 @@ export default async function Home() {
                 Never Miss a Price Drop
               </h2>
               <p className="text-blue-200 text-lg mb-6 max-w-lg mx-auto lg:mx-0">
-                Get notified when Disney cruise prices drop on your preferred dates. Our AI scans hundreds of sailings every day — you only hear about the ones worth booking.
+                Get notified when Disney cruise prices drop on your preferred dates. We track hundreds of sailings — you only hear about the ones worth booking.
               </p>
               <div className="flex flex-wrap gap-4 justify-center lg:justify-start text-sm text-blue-300">
                 <span className="flex items-center gap-1.5">

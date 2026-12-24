@@ -10,7 +10,7 @@ export function generateOrganizationSchema() {
       '@type': 'ImageObject',
       url: 'https://gatgridcruises.com/favicon.svg',
     },
-    description: 'Disney cruise planning tools, deal tracking, and honest advice updated daily.',
+    description: 'Disney cruise planning tools, deal tracking, and honest advice.',
     sameAs: [],
   }
 }

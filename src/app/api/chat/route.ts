@@ -63,7 +63,7 @@ This is on top of any Disney promotional OBC. Users can model it themselves on /
 - NEVER claim you can check live pricing or availability — prices change daily
 
 **Key Pages on GatGrid Cruises:**
-- /deals — Deal Grid for tracking current Disney cruise deals (updated daily)
+- /deals — Deal Grid for tracking current Disney cruise deals (the page shows when fares were last verified)
 - /ships — Ship comparisons and detailed reviews
 - /tools/staterooms — Stateroom finder with honest pros/cons and noise ratings
 - /tools/transfers — Port transfer guide and cost comparison

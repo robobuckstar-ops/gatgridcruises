@@ -1682,7 +1682,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2>Finding the Best Deal on Your Sailing</h2>
 <p>Disney cruise pricing changes frequently — sometimes daily. Getting timing right can save hundreds or thousands of dollars. GatGridCruises monitors Disney's pricing and surfaces deals as they appear.</p>
-<p>Try the <a href="/search">AI cruise finder</a> to search available sailings by dates, ship, and budget, or browse the <a href="/deals">deal grid</a> for current pricing across all sailings. Our <a href="/deals/last-minute">last-minute deals page</a> tracks price-reduced inventory in real time.</p>
+<p>Try the <a href="/search">AI cruise finder</a> to search available sailings by dates, ship, and budget, or browse the <a href="/deals">deal grid</a> for current pricing across all sailings. Our <a href="/deals/last-minute">last-minute deals page</a> tracks sailings departing within 90 days.</p>
 <p>Once you've got the basics down, our companion piece on the <a href="/blog/first-time-disney-cruise-mistakes">10 things first-time Disney cruisers always get wrong</a> covers the specific errors that cost people the most.</p>
 <p>For personalized advice on timing and itinerary selection, use the <a href="/book">free booking inquiry form</a> to reach Grayson directly.</p>
     `.trim(),
@@ -1913,7 +1913,7 @@ export const blogPosts: BlogPost[] = [
 <p>There's no way around it — Disney cruises are expensive. But expensive doesn't mean there aren't real, meaningful levers you can pull to reduce what you pay. These ten strategies have helped real Disney cruisers save hundreds to thousands of dollars without cutting anything from the experience that matters.</p>
 <p><em>Updated: for how current offers are built and how to compare them, see our guide to <a href="/blog/disney-cruise-discounts-2027">Disney cruise discounts for 2027</a>.</em></p>
 
-<h2>Tip 1: Use GatGrid's Real-Time Deal Scanner</h2>
+<h2>Tip 1: Use GatGrid's Deal Scanner</h2>
 <p>Disney's pricing changes constantly — sometimes daily — as their revenue management algorithms adjust for demand and unsold inventory. A sailing that's overpriced today can drop 15–25% within two weeks if Disney's system detects soft demand. Manually checking prices is tedious and easy to miss.</p>
 <p><a href="/search">GatGrid's AI cruise finder</a> monitors Disney's live pricing and helps you identify when a sailing is priced below its typical value. Set up <a href="/alerts">price drop alerts</a> on specific sailings you're interested in and get notified the moment that sailing hits your target price. This is the most reliable way to catch deals the moment they appear.</p>
 
@@ -1929,7 +1929,7 @@ export const blogPosts: BlogPost[] = [
 <p>Disney pricing follows a predictable curve: high at initial release, then either dropping or spiking as sail date approaches depending on demand.</p>
 <ul>
 <li><strong>Book 12–18 months out for:</strong> holiday sailings, new ship inaugurals, and popular summer departures. These fill up and prices climb.</li>
-<li><strong>Watch for last-minute deals (60–90 days out) for:</strong> shoulder-season sailings and weekday departures. Disney sometimes releases meaningful discounts on inventory they're having trouble filling. Our <a href="/deals/last-minute">last-minute deals page</a> tracks these in real time.</li>
+<li><strong>Watch for last-minute deals (60–90 days out) for:</strong> shoulder-season sailings and weekday departures. Disney sometimes releases meaningful discounts on inventory they're having trouble filling. Our <a href="/deals/last-minute">last-minute deals page</a> tracks these.</li>
 </ul>
 
 <h2>Tip 5: Use a Credit Card Sign-Up Bonus Strategically</h2>
@@ -1962,7 +1962,7 @@ export const blogPosts: BlogPost[] = [
 <li><a href="/tools/flights">Flight Finder</a> — find the best flights to your embarkation port</li>
 </ul>
 <p>Two companion reads if you want to go deeper: <a href="/blog/error-fares-how-to-find-deals">error fares explained</a> covers how mispriced inventory actually happens and how to catch it, and our shorter <a href="/blog/5-ways-save-money-disney-cruise">5 ways to save money on a Disney cruise</a> is the quick version of this list.</p>
-<p>For personalized advice on timing, stateroom selection, and which sailing fits your family's preferences and budget, use the <a href="/book">free booking inquiry form</a> to reach Grayson directly. He monitors Disney pricing every day and can help you identify the right moment and the right sailing — no booking required, no pressure.</p>
+<p>For personalized advice on timing, stateroom selection, and which sailing fits your family's preferences and budget, use the <a href="/book">free booking inquiry form</a> to reach Grayson directly. He follows Disney pricing and can help you identify the right moment and the right sailing — no booking required, no pressure.</p>
     `.trim(),
   },
   {
@@ -2185,7 +2185,7 @@ export const blogPosts: BlogPost[] = [
 <li><strong>Disney Treasure</strong> — sails primarily from Port Canaveral (Florida) on 7-night Eastern and Western Caribbean itineraries. Castaway Cay is included on most sailings; some itineraries also include Lookout Cay or Tortola.</li>
 <li><strong>Disney Wish</strong> — sails primarily from Port Canaveral on 3-, 4-, and 5-night Bahamas itineraries. Castaway Cay is on nearly every Wish sailing. The shorter itineraries make it especially good for first-time Disney cruisers and families uncertain about committing to a full week.</li>
 </ul>
-<p>Compare live pricing on both ships across every sailing on the <a href="/sailings">sailings dashboard</a>. The <a href="/deals">deals page</a> tracks current discounts in real time.</p>
+<p>Compare live pricing on both ships across every sailing on the <a href="/sailings">sailings dashboard</a>. The <a href="/deals">deals page</a> tracks current deals.</p>
 
 <h2>Price: How They Compare</h2>
 <p>Pricing between the two ships is closer than first-timers expect. As a rough rule:</p>
@@ -2217,7 +2217,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2>If You Still Can't Decide</h2>
 <p>The honest answer: you can't really go wrong. Both ships deliver the core Disney Cruise Line experience — the same youth clubs, the same Castaway Cay, the same Broadway-caliber entertainment, and the same service standards. The difference is theme execution and which Disney stories resonate most with your family.</p>
-<p>If you'd like a second opinion before you book — including a look at which sailings have the best onboard credit and stateroom pricing for your dates — reach out via the <a href="/concierge">concierge form</a>. We monitor live pricing on both ships every day and can usually find the right sailing within a few minutes of hearing your family's preferences.</p>
+<p>If you'd like a second opinion before you book — including a look at which sailings have the best onboard credit and stateroom pricing for your dates — reach out via the <a href="/concierge">concierge form</a>. We follow pricing on both ships and can usually find the right sailing within a few minutes of hearing your family's preferences.</p>
 
 <h2>Where the Wish Is Sailing Next</h2>
 <p>If you want a fuller picture of how the Wish has held up in service rather than on paper, our review of <a href="/blog/whats-new-disney-wish-2-years">what's new on Disney Wish after two years at sea</a> covers the refinements Disney has made since launch.</p>
@@ -2324,7 +2324,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2>Getting Started: Calculating Your OBC</h2>
 <p>The simplest way to see your potential OBC is the <a href="/tools/obc-calculator">GatGrid OBC Calculator</a>. Enter your sailing length, ship, stateroom category, and approximate fare, and it returns your expected credit across all three sources (Disney promotional, travel advisor, and Castaway Club).</p>
-<p>If you'd rather skip the calculator and just talk through it with someone who watches Disney pricing every day, use the <a href="/concierge">concierge form</a>. We'll pull your specific sailing, identify any active Disney promotions, and confirm exactly what your stacked credit total would look like. There's no pressure, no obligation, and no charge for the conversation — and your Disney fare is identical to what you'd pay direct, so the only thing you're missing by not asking is the OBC.</p>
+<p>If you'd rather skip the calculator and just talk through it with someone who follows Disney pricing, use the <a href="/concierge">concierge form</a>. We'll pull your specific sailing, identify any active Disney promotions, and confirm exactly what your stacked credit total would look like. There's no pressure, no obligation, and no charge for the conversation — and your Disney fare is identical to what you'd pay direct, so the only thing you're missing by not asking is the OBC.</p>
 
 <h2>The Bottom Line</h2>
 <p>Onboard credit is one of the most reliable ways to reduce the all-in cost of a Disney cruise, and it stacks with everything in our <a href="/blog/save-money-disney-cruise">10 insider tips for saving money on a Disney cruise</a>. Stack Disney's promotional credit with a travel advisor's onboard credit, and you're looking at $200–$500 on a typical family booking — enough to cover the experiences that most first-time cruisers regret skipping (Palo, the spa, the cabana). It costs nothing to ask. The hardest part of getting more OBC on your Disney cruise is just knowing to ask in the first place.</p>
@@ -2392,7 +2392,7 @@ export const blogPosts: BlogPost[] = [
 <h2>The Bottom Line</h2>
 <p>Zadar, Trieste, and Hellesylt are the days that will define the Disney Wish Europe 2027 season. Zadar rewards wandering. Trieste is a two-cities-in-one-day decision. Hellesylt is the rare port where staying aboard may be the better call. Plan each one and they become the standout days of the sailing rather than the confusing ones.</p>
 <p>And when the European season ends, the Wish does not go straight home: it crosses the Atlantic to spend October in Manhattan. Our guide to the <a href="/blog/disney-cruise-from-new-york-2027">Disney cruise from New York 2027</a> season covers all seven Bermuda and Canada sailings.</p>
-<p>If you want help matching a specific sailing date, itinerary, and stateroom category to your family, <a href="/concierge">talk to our concierge</a> — we track Disney's European inventory daily and can walk through the trade-offs with you. There is no charge for the conversation and no obligation attached to it.</p>
+<p>If you want help matching a specific sailing date, itinerary, and stateroom category to your family, <a href="/concierge">talk to our concierge</a> — we follow Disney's European sailings and can walk through the trade-offs with you. There is no charge for the conversation and no obligation attached to it.</p>
     `.trim(),
   },
   {
@@ -2464,7 +2464,7 @@ export const blogPosts: BlogPost[] = [
 <p>Looking further ahead: in fall 2027 the overlay reaches New York for the first time on a Wish-class ship, with six Halloween-branded sailings to Bermuda and Canada. Our <a href="/blog/disney-cruise-from-new-york-2027">Disney cruise from New York 2027</a> guide lists every date.</p>
 <p>If the fall dates do not work, the same overlay logic applies one season later: our <a href="/blog/very-merrytime-cruises-2026-guide">guide to Very Merrytime cruises 2026</a> covers the holiday version, which runs November through December and is built the same way — fully included, fleet-wide, and dramatically cheaper in November than over Christmas week.</p>
 <p>And if the overlay format is the appeal more than the season, Disney runs the same idea on a single-day scale: our <a href="/blog/marvel-day-at-sea-2027-guide">Marvel Day at Sea 2027 guide</a> covers all ten Galveston dates on the Disney Magic between January and March.</p>
-<p>If you want help matching a specific fall sailing, ship, and stateroom category to your family — including which dates still have availability and what credit you would qualify for — <a href="/concierge">talk to our concierge</a>. We track Disney's fall inventory daily, the conversation is free, and there is no obligation attached to it.</p>
+<p>If you want help matching a specific fall sailing, ship, and stateroom category to your family — including which dates still have availability and what credit you would qualify for — <a href="/concierge">talk to our concierge</a>. We follow Disney's fall sailings, the conversation is free, and there is no obligation attached to it.</p>
     `.trim(),
   },
   {
