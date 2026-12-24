@@ -554,7 +554,7 @@ export function welcomeEmail1(name: string, unsubToken: string, topDeals: TopDea
     <p><strong>Here's how GatGrid works in 3 steps:</strong></p>
     <ol class="checklist">
       <li><strong>We watch the prices</strong> — We track hundreds of Disney cruise sailings</li>
-      <li><strong>You get alerted</strong> — When a price drops significantly below the historical average, we let you know</li>
+      <li><strong>You get alerted</strong> — When we spot a fare that stands out, we let you know</li>
       <li><strong>You book smarter</strong> — Reply to any email and I'll personally help you lock in the deal</li>
     </ol>
 
@@ -591,12 +591,12 @@ export function welcomeEmail2(name: string, unsubToken: string): string {
     <div class="card-box">
       <h3>The GatGrid AI Scanning System</h3>
       <p><strong>1. Price collection</strong> — We collect fares for hundreds of Disney sailings</p>
-      <p><strong>2. Historical comparison</strong> — Every price is compared against a 90-day rolling average</p>
-      <p><strong>3. Deal Scoring</strong> — We assign a 0–100 "Sailing Score" that factors in price drops, itinerary quality, timing, and ship popularity</p>
+      <p><strong>2. Value comparison</strong> — Every fare is compared per person, per night, across sailings</p>
+      <p><strong>3. Deal Scoring</strong> — We assign a 0–100 "Sailing Score" that factors in price, itinerary, timing, and ship</p>
       <p><strong>4. You get the best ones</strong> — We surface only the sailings that actually score well — not just the cheapest, but the best value</p>
     </div>
 
-    <p>The result: you see deals that are <em>genuinely</em> below market, not just below an inflated "original price."</p>
+    <p>The result: you see which sailings are <em>genuinely</em> the better value, not just a discount off an inflated "original price."</p>
 
     <p>We also flag <strong>Last-Minute Steals</strong> — sailings departing within 90 days that DCL has discounted to fill cabins. These are often the biggest percentage drops.</p>
 
