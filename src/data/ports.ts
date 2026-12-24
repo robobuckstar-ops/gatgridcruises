@@ -695,5 +695,48 @@ export const ports: Port[] = [
     ],
     created_at: '2026-05-04T00:00:00Z',
     updated_at: '2026-05-04T00:00:00Z',
+  },  {
+    // Disney Cruise Line's own New York terminal. Kept separate from port-0004
+    // (Cape Liberty in Bayonne, NJ), which Disney does not use.
+    id: 'port-0019',
+    name: 'New York (Manhattan)',
+    slug: 'new-york-manhattan',
+    city: 'New York',
+    country: 'USA',
+    code: 'NYC',
+    overview: 'Disney Cruise Line\'s New York sailings leave from the Manhattan Cruise Terminal (Pier 88) on the Hudson River, on the West Side of Midtown Manhattan. In fall 2027 the Disney Wish sails from here to Bermuda, Canada and New England.',
+    nearest_airports: [
+      { code: 'LGA', name: 'LaGuardia', distance_miles: 9 },
+      { code: 'EWR', name: 'Newark Liberty International', distance_miles: 16 },
+      { code: 'JFK', name: 'John F. Kennedy International', distance_miles: 19 },
+    ],
+    drivingDirections: 'Manhattan Cruise Terminal, Pier 88, 711 12th Avenue, New York, NY 10019. The pier is on 12th Avenue (the West Side Highway) at about West 48th Street. Follow the signs at the port to the Disney Cruise Line ship and terminal.',
+    weatherByMonth: [
+      { month: 'January', highF: 39, lowF: 28, rainyDays: 10 },
+      { month: 'February', highF: 42, lowF: 30, rainyDays: 9 },
+      { month: 'March', highF: 52, lowF: 39, rainyDays: 11 },
+      { month: 'April', highF: 63, lowF: 50, rainyDays: 11 },
+      { month: 'May', highF: 74, lowF: 60, rainyDays: 10 },
+      { month: 'June', highF: 84, lowF: 70, rainyDays: 10 },
+      { month: 'July', highF: 89, lowF: 75, rainyDays: 10 },
+      { month: 'August', highF: 88, lowF: 74, rainyDays: 9 },
+      { month: 'September', highF: 80, lowF: 67, rainyDays: 9 },
+      { month: 'October', highF: 68, lowF: 55, rainyDays: 10 },
+      { month: 'November', highF: 56, lowF: 44, rainyDays: 10 },
+      { month: 'December', highF: 45, lowF: 33, rainyDays: 11 },
+    ],
+    terminalTips: [
+      'Disney lists its New York terminal as Manhattan Cruise Terminal, Pier 88, 711 12th Avenue. That is in Manhattan, not Cape Liberty in Bayonne, New Jersey, so book your hotel and ride for the right side of the river.',
+      'The October 31, 2027 Disney Wish sailing ends in San Juan, Puerto Rico instead of returning to New York. Plan a one-way flight home from San Juan.',
+      'October in New York can be cool and windy on deck at sail-away. Pack layers.',
+      'Midtown traffic is slow on sailing days. Allow extra time to reach the pier.',
+    ],
+    preTripsActivities: [
+      { name: 'Intrepid Museum', description: 'Aircraft carrier museum on the Hudson at Pier 86, right beside the cruise terminal.', distance: 'Next to the terminal' },
+      { name: 'Times Square & Broadway', description: 'Theaters, lights and restaurants. Book show tickets ahead.', distance: 'About 1 mile' },
+      { name: 'Central Park', description: 'Playgrounds, the zoo and open lawns for a pre-cruise afternoon.', distance: 'About 1.5 miles' },
+    ],
+    created_at: '2026-12-24T00:00:00Z',
+    updated_at: '2026-12-24T00:00:00Z',
   },
 ];

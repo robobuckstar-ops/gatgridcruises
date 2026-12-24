@@ -85,6 +85,7 @@ const DISNEY_SHIP_IDS = new Set([
   'ship-0006', // Disney Treasure
   'ship-0007', // Disney Destiny
   'ship-0008', // Disney Adventure
+  'ship-0009', // Disney Believe (maiden voyage Dec 18, 2027; booking open)
 ])
 
 function isDisneySailing(s: { ship_id: string }): boolean {

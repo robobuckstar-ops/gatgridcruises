@@ -930,6 +930,7 @@ export const blogPosts: BlogPost[] = [
     read_time: '4 min read',
     featured_image_url: 'https://images.unsplash.com/photo-1548574505-5e239809ee19?w=1200&h=600&fit=crop',
     content: `
+<p><strong>Update, December 24, 2026:</strong> Disney Believe is now open for booking. Disney lists its maiden voyage as December 18, 2027 from Port Everglades in Fort Lauderdale, followed by 4- and 5-night Bahamas and Western Caribbean sailings. You can see the Believe sailings and fares we track on our <a href="/deals">deals page</a>. Everything below was written in September 2026, before Disney released those details.</p>
 <p>Disney Cruise Line has confirmed its next ship: the <strong>Disney Believe</strong>, setting sail in <strong>late 2027</strong>. Disney says the ship will introduce new, one-of-a-kind venue concepts and entertainment experiences shaped by some of the studio's most beloved stories — including Disney Animation's <em>Encanto</em>, <em>Frozen</em>, <em>Snow White and the Seven Dwarfs</em>, <em>Moana</em> and <em>The Little Mermaid</em>.</p>
 <p>Details are still thin this far out, which is normal for a Disney ship announcement more than a year from launch. Here is what has actually been confirmed, what it likely means, and how to plan around it if 2027 is already on your radar.</p>
 

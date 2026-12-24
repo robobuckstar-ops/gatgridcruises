@@ -964,10 +964,11 @@ export const ships: Ship[] = [
     name: 'Disney Believe',
     slug: 'disney-believe',
     year_launched: 2027,
+    booking_open: true,
     capacity: 4000,
     tonnage: 144000,
     highlights: [
-      'Announced for late 2027 — not yet open for booking (join our alerts to be first in line)',
+      'Now booking: maiden voyage December 18, 2027 from Port Everglades in Fort Lauderdale',
       'The fourth Wish-class ship, a sister to Disney Wish, Treasure, and Destiny',
       'Design theme built around promise, possibility, and believing in yourself',
       'Story worlds inspired by Encanto and Frozen, with Moana, The Little Mermaid, and Snow White touches',
@@ -1053,9 +1054,9 @@ export const ships: Ship[] = [
         ],
       },
     ],
-    editorial_take: 'Disney Believe is the next ship on the horizon — announced in March 2026 as the fourth Wish-class vessel and scheduled to enter service in late 2027. Built around the theme of belief and possibility, it is expected to bring story worlds from Encanto and Frozen to sea, alongside the AquaMouse and the Grand Hall experiences that define the Wish class. It is not yet open for booking, and onboard details will be confirmed by Disney closer to launch — but if you want to sail one of its earliest voyages, the best move is to get on our list now so we can reach out the moment itineraries and pricing are released.',
+    editorial_take: 'Disney Believe is the next ship on the horizon — announced in March 2026 as the fourth Wish-class vessel and scheduled to enter service in late 2027. Built around the theme of belief and possibility, it is expected to bring story worlds from Encanto and Frozen to sea, alongside the AquaMouse and the Grand Hall experiences that define the Wish class. Booking is open: the maiden voyage is December 18, 2027 from Port Everglades in Fort Lauderdale, followed by 4- and 5-night Bahamas and Western Caribbean sailings. Disney is still announcing some onboard details. If you want one of its first voyages, request a quote and we will price the sailing and stateroom you have in mind.',
     hero_image_url: '',
     created_at: '2026-10-22T00:00:00Z',
-    updated_at: '2026-10-22T00:00:00Z'
+    updated_at: '2026-12-24T00:00:00Z'
   }
 ]
