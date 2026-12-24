@@ -277,7 +277,7 @@ export default function SailTogetherPage() {
           </div>
 
           <p className="text-sm text-blue-400 mt-6">
-            No credit card required. Join thousands of cruise friends already planning their next voyage.
+            No credit card required. Join cruise friends planning their next voyage.
           </p>
         </div>
       </section>

@@ -132,7 +132,7 @@ export function NewsletterPopup() {
                 Never Miss a Disney Cruise Deal
               </h3>
               <p className="text-blue-200 text-sm mb-4 leading-relaxed">
-                Join 3,000+ cruisers getting weekly price drops, insider tips, and credit card hacks — free, no spam.
+                Get weekly price drops, insider tips, and credit card hacks — free, no spam.
               </p>
 
               {error && (

@@ -5,7 +5,7 @@ import { Star, TrendingDown, CreditCard, Lightbulb, Mail, Check } from 'lucide-r
 export const metadata: Metadata = {
   alternates: { canonical: '/newsletter' },
   title: 'Disney Cruise Insider — Weekly Newsletter',
-  description: 'Get the best Disney cruise deals, insider tips, and credit card hacks delivered every Sunday. Join 3,000+ savvy Disney cruisers.',
+  description: 'Get the best Disney cruise deals, insider tips, and credit card hacks delivered every Sunday. Free, no spam.',
   openGraph: {
     title: 'Disney Cruise Insider — Weekly Newsletter',
     description: 'Get the best Disney cruise deals, insider tips, and credit card hacks delivered every Sunday.',
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Disney Cruise Insider — Weekly Newsletter',
-    description: 'Disney cruise deals, insider tips, and credit card hacks delivered every Sunday. Join 3,000+ savvy cruisers.',
+    description: 'Disney cruise deals, insider tips, and credit card hacks delivered every Sunday. Free, no spam.',
     images: ['https://gatgridcruises.com/og-image.png'],
   },
 }
@@ -72,7 +72,7 @@ export default function NewsletterPage() {
           </p>
 
           <div className="flex flex-wrap justify-center gap-6 mb-10 text-sm text-blue-300">
-            <span className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-400" /> 3,000+ subscribers</span>
+            <span className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-400" /> One email a week</span>
             <span className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-400" /> Free forever</span>
             <span className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-400" /> No spam, ever</span>
             <span className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-400" /> Unsubscribe anytime</span>
@@ -168,8 +168,8 @@ export default function NewsletterPage() {
         <div className="max-w-4xl mx-auto">
           <div className="grid md:grid-cols-3 gap-8 text-center">
             <div>
-              <p className="font-display text-5xl font-bold text-[#1E3A5F] mb-2">3,000+</p>
-              <p className="text-slate-600 font-medium">Disney cruisers subscribed</p>
+              <p className="font-display text-5xl font-bold text-[#1E3A5F] mb-2">Weekly</p>
+              <p className="text-slate-600 font-medium">One email, every Sunday</p>
             </div>
             <div>
               <p className="font-display text-5xl font-bold text-[#1E3A5F] mb-2">$400+</p>
@@ -190,7 +190,7 @@ export default function NewsletterPage() {
             Ready to Cruise Smarter?
           </h2>
           <p className="text-blue-200 mb-8">
-            Join thousands of Disney cruisers who never pay full price. Your next great deal is in the next issue.
+            Join Disney cruisers who never pay full price. Your next great deal is in the next issue.
           </p>
           <NewsletterSignupForm source="newsletter_page_bottom" />
         </div>
