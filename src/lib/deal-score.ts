@@ -23,6 +23,18 @@ function getHistoricalAverage(snapshots: PriceSnapshot[] | undefined, priceField
 }
 
 /**
+ * True when a sailing has at least two real price checks to compare.
+ * Synthesized (sample) snapshots do not count. Deal tags such as
+ * "Great Deal" or "Wait" claim a price comparison, so they must only
+ * be shown when this is true.
+ */
+export function hasRealPriceHistory(snapshots: PriceSnapshot[] | undefined): boolean {
+  if (!snapshots) return false
+  const real = snapshots.filter(s => s.source !== 'synthesized' && s.lowest_price > 0)
+  return real.length >= 2
+}
+
+/**
  * Calculate price score (40% weight)
  * Compares current price to historical average
  * 100 = 40%+ below average, 50 = at average, 0 = 40%+ above
