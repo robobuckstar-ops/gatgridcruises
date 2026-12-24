@@ -1,12 +1,11 @@
 import { Metadata } from 'next'
 import Link from 'next/link'
 import { BarChart2 } from 'lucide-react'
-import { getSailings, getSnapshotsForSailing } from '@/lib/data'
+import { getSailings, getSnapshotsForSailing, getCatalogLastUpdated } from '@/lib/data'
 import { calculatePriceTrend } from '@/lib/price-utils'
 import type { SailingWithTrend } from '@/lib/price-utils'
 import { PriceTrackerClient } from '@/components/ui/price-tracker-client'
 import { formatPrice } from '@/lib/utils'
-import { PRICES_LAST_UPDATED } from '@/lib/constants'
 
 // Sailing lists are filtered against "today" in America/Chicago, so this page
 // has to render per request — prerendering would freeze the expiry cutoff at
@@ -154,7 +153,7 @@ export default function PriceTrackerPage() {
 
           <p className="text-blue-400 text-xs mt-4">
             Fares shown are per stateroom, base fare only, and exclude taxes and port fees.
-            Last verified {PRICES_LAST_UPDATED}. Request a quote for live pricing on your dates.
+            Last verified {getCatalogLastUpdated()}. Request a quote for live pricing on your dates.
           </p>
         </div>
       </section>
