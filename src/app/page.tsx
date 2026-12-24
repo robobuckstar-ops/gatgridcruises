@@ -23,6 +23,7 @@ import { EmailSignup } from '@/components/ui/email-signup'
 import { GetQuoteCTA } from '@/components/get-quote-cta'
 import { HomeDeals } from '@/components/ui/home-deals'
 import { FeaturedDealCard } from '@/components/ui/featured-deal-card'
+import { GoogleReviewCard } from '@/components/ui/google-review'
 import {
   getBiggestPriceDrops,
   getShips,
@@ -308,6 +309,9 @@ export default async function Home() {
               </div>
             ))}
           </div>
+
+          {/* Real client review — the text lives in src/lib/reviews.ts */}
+          <GoogleReviewCard variant="dark" className="max-w-3xl mx-auto mb-10" />
 
           <div className="text-center">
             <Link
