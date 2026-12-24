@@ -37,7 +37,7 @@ export default function CommunityPage() {
           </h1>
 
           <p className="text-xl text-blue-200">
-            Join thousands of Disney cruisers planning, sharing, and celebrating together.
+            Join Disney cruisers planning, sharing, and celebrating together.
           </p>
         </div>
       </section>
