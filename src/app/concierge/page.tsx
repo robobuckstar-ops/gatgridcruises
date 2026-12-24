@@ -25,6 +25,7 @@ import { ConciergeForm } from './ConciergeForm'
 import { InsurancePartners } from '@/components/ui/insurance-partners'
 import { OBCDisclaimer } from '@/components/ui/obc-disclaimer'
 import { GraysonFamilyPhoto } from '@/components/ui/grayson-family-photo'
+import { GoogleReviewCard } from '@/components/ui/google-review'
 
 export const metadata: Metadata = {
   alternates: { canonical: '/concierge' },
@@ -520,6 +521,16 @@ export default function ConciergePage() {
               Get a Free Quote <ArrowRight className="w-4 h-4" />
             </a>
           </div>
+        </div>
+      </section>
+
+      {/* Real client review — the text lives in src/lib/reviews.ts */}
+      <section className="py-14 md:py-16 bg-slate-50 border-t border-slate-200" aria-labelledby="client-review-heading">
+        <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+          <h2 id="client-review-heading" className="font-fraunces text-2xl md:text-3xl font-bold text-[#1E3A5F] text-center mb-8">
+            What a GatGrid Family Said
+          </h2>
+          <GoogleReviewCard />
         </div>
       </section>
 
