@@ -144,7 +144,7 @@ const timelineSteps = [
     label: 'Post-Cruise',
     title: 'Follow-Up & Re-Booking Deals',
     description:
-      "After you're home we check in on your trip and flag any Castaway Club discounts or re-booking offers you're eligible for. Many of our clients book their next cruise from the ship.",
+      "After you're home we check in on your trip and flag any Castaway Club discounts or re-booking offers you're eligible for. If you booked a placeholder on board, we help you put it to use.",
   },
 ]
 
@@ -214,7 +214,7 @@ const faqs = [
   {
     question: 'How do I communicate with my concierge?',
     answer:
-      "However works best for you. Most of our clients prefer text messages for quick reminders and updates. We also do email for anything that needs more detail, and you can always reach us through the site. We're not a call center — you get a real person who knows your trip.",
+      "However works best for you. Text messages work well for quick reminders and updates. We also do email for anything that needs more detail, and you can always reach us through the site. We're not a call center — you get a real person who knows your trip.",
   },
   {
     question: 'What if I already booked directly with Disney?',
