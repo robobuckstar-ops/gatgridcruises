@@ -72,8 +72,8 @@ export default function MessagesLogin() {
             <Lock className="h-5 w-5" />
           </span>
           <div>
-            <h1 className="font-display text-lg font-bold text-navy-900">GatGrid Messages</h1>
-            <p className="text-sm text-slate-500">Client texts — sign in to continue</p>
+            <h1 className="font-display text-lg font-bold text-navy-900">GatGrid Admin</h1>
+            <p className="text-sm text-slate-500">Sign in to continue</p>
           </div>
         </div>
 

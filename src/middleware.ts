@@ -1,4 +1,9 @@
 import { NextRequest, NextResponse } from 'next/server'
+import {
+  ADMIN_SESSION_COOKIE,
+  getAdminSecret,
+  isValidAdminSessionCookie,
+} from '@/lib/admin-session-edge'
 
 const SCRAPER_PATTERNS = [
   /python-requests/i,
@@ -59,8 +64,44 @@ const SECURITY_HEADERS: Record<string, string> = {
 // be able to cost us a lead.
 const WEBHOOK_PATHS = ['/api/meta-lead']
 
-export function middleware(req: NextRequest) {
+// Signed-out visitors to any admin page are shown this page instead. It gates
+// itself at the page level (src/lib/messages-auth.ts), so without a session it
+// renders only the sign-in card — which is why it is safe to send people to.
+const ADMIN_SIGN_IN_PATH = '/admin/messages'
+
+/** Every /admin page except the sign-in page itself. */
+function isGatedAdminPath(pathname: string): boolean {
+  let path = pathname
+  try {
+    path = decodeURIComponent(pathname)
+  } catch {
+    // Malformed escape: fall back to the raw path.
+  }
+  path = path.toLowerCase().replace(/\/+$/, '')
+  if (path === ADMIN_SIGN_IN_PATH) return false
+  return path === '/admin' || path.startsWith('/admin/')
+}
+
+async function hasAdminSession(req: NextRequest): Promise<boolean> {
+  // No passphrase configured: open locally for development, shut in production.
+  if (!getAdminSecret()) return process.env.NODE_ENV !== 'production'
+  return isValidAdminSessionCookie(req.cookies.get(ADMIN_SESSION_COOKIE)?.value)
+}
+
+export async function middleware(req: NextRequest) {
   if (WEBHOOK_PATHS.includes(req.nextUrl.pathname)) return NextResponse.next()
+
+  // Admin pages are for the signed-in operator only. This runs before the
+  // crawler allow-list below, so a spoofed crawler user agent can't walk in.
+  if (isGatedAdminPath(req.nextUrl.pathname) && !(await hasAdminSession(req))) {
+    const url = req.nextUrl.clone()
+    url.pathname = ADMIN_SIGN_IN_PATH
+    const gated = NextResponse.rewrite(url)
+    Object.entries(SECURITY_HEADERS).forEach(([k, v]) => gated.headers.set(k, v))
+    gated.headers.set('X-Robots-Tag', 'noindex, nofollow')
+    gated.headers.set('Cache-Control', 'no-store')
+    return gated
+  }
 
   const ua = req.headers.get('user-agent') || ''
 
