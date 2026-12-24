@@ -243,7 +243,7 @@ export default function FreeQuotePage() {
                     scope="col"
                     className="px-5 sm:px-6 py-3 font-inter text-xs font-bold uppercase tracking-wider text-slate-500"
                   >
-                    Onboard credit
+                    Estimated onboard credit
                   </th>
                 </tr>
               </thead>
@@ -263,7 +263,7 @@ export default function FreeQuotePage() {
             <div className="px-5 sm:px-6 py-4 bg-slate-50 border-t border-slate-200">
               <p className="font-inter text-xs text-slate-500">
                 Illustrative amounts, not a quote — your credit depends on your actual fare and
-                on the conditions below. Want your exact figure? Run the{' '}
+                on the conditions below. Want an estimate for your fare? Run the{' '}
                 <Link
                   href="/tools/obc-calculator"
                   className="text-[#1E3A5F] font-semibold hover:underline"
