@@ -43,7 +43,7 @@ const WHAT_YOU_GET = [
   {
     icon: Bot,
     title: 'AI-Powered Scanning',
-    desc: "Our system checks hundreds of sailings every morning so you don't have to. You only hear about the ones worth booking.",
+    desc: "We track hundreds of sailings so you don't have to. You only hear about the ones worth booking.",
   },
 ]
 
@@ -65,7 +65,7 @@ export default function DealAlertsPage() {
           </h1>
 
           <p className="text-lg md:text-xl text-blue-200 mb-10 max-w-2xl mx-auto leading-relaxed">
-            Our AI monitors hundreds of Disney cruise sailings every day. When a price drops on your preferred dates, you hear about it first — directly from Dr. Grayson Starbuck, DPT.
+            We track hundreds of Disney cruise sailings. When a price drops on your preferred dates, you hear about it first — directly from Dr. Grayson Starbuck, DPT.
           </p>
 
           <div className="max-w-lg mx-auto">
@@ -136,7 +136,7 @@ export default function DealAlertsPage() {
               {
                 step: '02',
                 title: 'We watch the prices',
-                desc: 'Our AI pulls prices for every Disney cruise sailing every morning. We track historical averages so we can tell the difference between a real deal and a marketing gimmick.',
+                desc: 'We collect fares for hundreds of Disney cruise sailings. We track historical averages so we can tell the difference between a real deal and a marketing gimmick.',
               },
               {
                 step: '03',
@@ -184,7 +184,7 @@ export default function DealAlertsPage() {
             {[
               {
                 q: 'How often will I get emails?',
-                a: "Once a week guaranteed (Sunday digest). Deal alerts are sent as-needed — typically a few times a month when meaningful drops occur. We won't spam you.",
+                a: "About once a week (Sunday digest). Deal alerts are sent as-needed — typically a few times a month when meaningful drops occur. We won't spam you.",
               },
               {
                 q: 'Is this actually free?',
