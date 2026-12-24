@@ -15,12 +15,12 @@ import { formatUSD, getOBC } from '@/lib/obc'
 import { PriceWatchForm } from './PriceWatchForm'
 
 export const metadata: Metadata = {
-  title: 'Price-Drop Guarantee — We Watch Your Disney Cruise Fare | GatGrid',
+  title: 'Price-Drop Watch — We Watch Your Disney Cruise Fare | GatGrid',
   description:
     "Plan your Disney cruise with GatGrid and we monitor Disney's pricing afterward. When DCL rules permit we request a price adjustment so you do not overpay.",
   alternates: { canonical: '/price-watch' },
   openGraph: {
-    title: 'Price-Drop Guarantee — We Watch Your Disney Cruise Fare | GatGrid',
+    title: 'Price-Drop Watch — We Watch Your Disney Cruise Fare | GatGrid',
     description:
       "Book with us and we watch Disney's pricing for you, requesting an adjustment when DCL's rules permit. Booking direct means watching it yourself.",
     url: 'https://gatgridcruises.com/price-watch',
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Price-Drop Guarantee — We Watch Your Disney Cruise Fare | GatGrid',
+    title: 'Price-Drop Watch — We Watch Your Disney Cruise Fare | GatGrid',
     description:
       "We monitor Disney's pricing after you book and request an adjustment when DCL's rules permit.",
     images: ['https://gatgridcruises.com/og-image.png'],
@@ -102,7 +102,7 @@ const LIMITS = [
 const FAQ = [
   {
     q: 'Is this actually a guarantee?',
-    a: 'What we guarantee is the work: we monitor your fare and we request an adjustment whenever Disney Cruise Line’s rules permit one. We cannot guarantee Disney approves any given request — that decision is Disney’s, and it depends on their current policies, timing, and availability. Any agency promising you a guaranteed refund on a price drop is promising you something they do not control.',
+    a: 'No. What we commit to is the work: we monitor your fare and we request an adjustment whenever Disney Cruise Line’s rules permit one. We cannot guarantee Disney approves any given request — that decision is Disney’s, and it depends on their current policies, timing, and availability. Any agency promising you a guaranteed refund on a price drop is promising you something they do not control.',
   },
   {
     q: 'What does it cost?',
@@ -146,7 +146,7 @@ export default function PriceWatchPage() {
           <div className="inline-flex items-center gap-2 bg-[#D4AF37]/10 border border-[#D4AF37]/30 rounded-full px-4 py-1.5 mb-6">
             <Eye className="w-3.5 h-3.5 text-[#D4AF37]" aria-hidden="true" />
             <span className="text-[#D4AF37] text-xs font-bold uppercase tracking-widest">
-              Price-Drop Guarantee
+              Price-Drop Watch
             </span>
           </div>
           <h1 className="font-fraunces text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight">
