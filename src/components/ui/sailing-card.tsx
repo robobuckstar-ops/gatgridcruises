@@ -4,7 +4,7 @@ import { useState } from 'react'
 import Link from 'next/link'
 import type { Sailing } from '@/types/database'
 import { formatPrice, formatDate, cn } from '@/lib/utils'
-import { calculateDealScore } from '@/lib/deal-score'
+import { calculateDealScore, hasRealPriceHistory } from '@/lib/deal-score'
 import { getOutTheDoorTotalForGuests } from '@/lib/pricing'
 import { Ship, Calendar, MapPin, ChevronDown, Bot, Gift } from 'lucide-react'
 import { getOBC, formatUSD } from '@/lib/obc'
@@ -20,6 +20,11 @@ export function SailingCard({ sailing, percentBelow, guestCount = 2 }: SailingCa
 
   // Calculate deal score
   const dealScore = calculateDealScore(sailing, sailing.price_snapshots)
+
+  // Deal tags ("AI Pick", "Great Deal", "Fair", "Wait", "Skip") claim a price
+  // comparison. Without real price history for this sailing there is nothing
+  // to compare, so the tags stay hidden until that history exists.
+  const showDealTags = hasRealPriceHistory(sailing.price_snapshots)
 
   // OBC based on base cruise fare (current_lowest_price = total fare for all guests)
   const obcAmount = getOBC(sailing.current_lowest_price)
@@ -68,18 +73,20 @@ export function SailingCard({ sailing, percentBelow, guestCount = 2 }: SailingCa
 
       <div className="p-5">
         {/* Label pills */}
+        {(themeBadge || showDealTags) && (
         <div className="flex items-center gap-1.5 flex-wrap mb-3">
           {themeBadge && (
             <span className={`inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded-full border text-[10px] font-semibold whitespace-nowrap ${themeBadge.className}`}>
               {themeBadge.emoji} {themeBadge.label}
             </span>
           )}
-          {(dealScore.recommendation === 'strong-buy' || dealScore.recommendation === 'buy') && (
+          {showDealTags && (dealScore.recommendation === 'strong-buy' || dealScore.recommendation === 'buy') && (
             <span className="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded-full bg-violet-50 border border-violet-200 text-violet-700 text-[10px] font-semibold whitespace-nowrap">
               <Bot className="w-3 h-3" aria-hidden="true" />
               AI Pick
             </span>
           )}
+          {showDealTags && (
           <span
             className={cn(
               'inline-flex items-center px-1.5 py-0.5 rounded-full text-[10px] font-semibold border whitespace-nowrap',
@@ -88,7 +95,9 @@ export function SailingCard({ sailing, percentBelow, guestCount = 2 }: SailingCa
           >
             {recommendationLabels[dealScore.recommendation]}
           </span>
+          )}
         </div>
+        )}
 
         {/* Itinerary name */}
         <h3 className="font-display text-lg font-semibold text-slate-900 mb-2 group-hover:text-[#D4AF37] transition-colors line-clamp-2">
