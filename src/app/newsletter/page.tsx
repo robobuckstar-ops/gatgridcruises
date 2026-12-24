@@ -44,7 +44,7 @@ const BENEFITS = [
 ]
 
 const SAMPLE_SUBJECTS = [
-  { label: 'Deal Alert', subject: 'Disney Dream 7-night Caribbean — 23% below average' },
+  { label: 'Deal Alert', subject: 'Disney Dream 7-night Caribbean — standout value this week' },
   { label: 'Tip', subject: 'How we booked Concierge using Chase Sapphire points' },
   { label: 'Deal Alert', subject: 'Last-minute Bahamas sailing — $899pp interior' },
   { label: 'Insider', subject: 'The best time to call Disney Cruise Line for upgrades' },

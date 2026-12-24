@@ -448,7 +448,7 @@ export default function BestTimeToBookGuide() {
             </li>
             <li className="flex gap-3">
               <span className="text-[#1E3A5F] font-bold">✓</span>
-              <span>View historical pricing trends on itineraries</span>
+              <span>See when each fare was last verified</span>
             </li>
             <li className="flex gap-3">
               <span className="text-[#1E3A5F] font-bold">✓</span>

@@ -120,7 +120,7 @@ export default function AboutPage() {
         <section className="mb-16">
           <h2 className="font-fraunces text-3xl font-bold text-slate-900 mb-4">How We Find Deals</h2>
           <p className="font-inter text-lg text-gray-700 leading-relaxed mb-4">
-            GatGridCruises uses AI to help monitor Disney cruise pricing. Our system tracks hundreds of sailings at once — comparing current prices against historical averages, flagging meaningful drops, and scoring each deal so you can quickly tell what's genuinely worth booking and what just looks good on paper.
+            GatGridCruises uses AI to help monitor Disney cruise pricing. Our system tracks hundreds of sailings at once — comparing fares across ships, dates and itineraries, and scoring each sailing so you can quickly tell what's genuinely worth booking and what just looks good on paper.
           </p>
           <p className="font-inter text-lg text-gray-700 leading-relaxed mb-6">
             When a deal scores well, it surfaces in our weekly digest, deal alerts, and on the site's front page. When prices are elevated, we say so. The AI doesn't have an opinion on which cruise agency gets your booking — it just finds the deals.
@@ -128,7 +128,7 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
             <div className="bg-[#1E3A5F]/10 border border-blue-100 rounded-lg p-5">
               <p className="font-fraunces font-bold text-slate-900 mb-1">Price Monitoring</p>
-              <p className="text-sm text-gray-600">AI tracks prices and compares them against historical baselines to spot real drops.</p>
+              <p className="text-sm text-gray-600">We track fares and compare them across sailings to spot real value.</p>
             </div>
             <div className="bg-[#1E3A5F]/10 border border-blue-100 rounded-lg p-5">
               <p className="font-fraunces font-bold text-slate-900 mb-1">Deal Scoring</p>

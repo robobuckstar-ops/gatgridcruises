@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     template: '%s | Disney Cruise Deal Finder',
   },
   description:
-    'Find the best Disney cruise deals, compare prices, and plan your trip with free tools. Deals watched daily, honest advice, no booking pressure.',
+    'Find the best Disney cruise deals, compare prices, and plan your trip with free tools. Deal tracking, honest advice, no booking pressure.',
   keywords: [
     'disney cruise deals',
     'disney cruise line',

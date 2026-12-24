@@ -51,8 +51,8 @@ to see your exact dollar amount.
 Disney's policy lets you reprice your sailing any time before paid-in-full.
 The catch: you have to notice. Disney won't email you.
 
-A good advisor watches your specific sailing daily and re-fares automatically
-when the price drops. We've saved clients up to four figures on a single
+A good advisor watches your specific sailing and asks Disney for a re-fare
+when the price drops and the rules allow. We've saved clients up to four figures on a single
 cruise just by catching a Tuesday-morning price dip.
 
 ### 3. Booking windows we already know cold.

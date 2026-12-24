@@ -28,12 +28,12 @@ const WHAT_YOU_GET = [
   {
     icon: TrendingDown,
     title: 'Price Drop Alerts',
-    desc: 'When a sailing drops 5%+ below its 90-day average, you get a personal email with the details before it goes public on deal boards.',
+    desc: 'When we spot a meaningful price drop on a sailing, you get a personal email with the details.',
   },
   {
     icon: Zap,
     title: 'Last-Minute Steals',
-    desc: 'Disney discounts sailings within 90 days to fill cabins. We catch these the moment they happen — often 15–25% off.',
+    desc: 'Disney discounts sailings within 90 days to fill cabins. We watch for these and flag the ones worth a look.',
   },
   {
     icon: Mail,
@@ -136,12 +136,12 @@ export default function DealAlertsPage() {
               {
                 step: '02',
                 title: 'We watch the prices',
-                desc: 'We collect fares for hundreds of Disney cruise sailings. We track historical averages so we can tell the difference between a real deal and a marketing gimmick.',
+                desc: 'We collect fares for hundreds of Disney cruise sailings. We compare them across ships, dates and itineraries so we can tell a real deal from a marketing gimmick.',
               },
               {
                 step: '03',
                 title: "You get a personal email when something's worth booking",
-                desc: 'When a sailing drops 5–25% below its historical average, you get an email with the details, the savings, and a direct line to Grayson for booking help.',
+                desc: 'When a fare stands out as a real value, you get an email with the details and a direct line to Grayson for booking help.',
               },
               {
                 step: '04',
