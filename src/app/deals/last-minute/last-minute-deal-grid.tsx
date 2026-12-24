@@ -27,7 +27,7 @@ export function LastMinuteDealGrid({ deals: initialDeals, ships, ports }: LastMi
   const [selectedNights, setSelectedNights] = useState<string[]>([])
   const [selectedRegions, setSelectedRegions] = useState<string[]>([])
   const [privateIsland, setPrivateIsland] = useState(false)
-  const [sortBy, setSortBy] = useState<'score' | 'soonest' | 'savings'>('score')
+  const [sortBy, setSortBy] = useState<'score' | 'soonest' | 'price'>('score')
   const [showFilters, setShowFilters] = useState(false)
 
   // Filter and sort logic
@@ -80,13 +80,13 @@ export function LastMinuteDealGrid({ deals: initialDeals, ships, ports }: LastMi
       case 'soonest':
         results.sort((a, b) => a.sail_date.localeCompare(b.sail_date))
         break
-      case 'savings':
-        results.sort((a, b) => {
-          // Savings scale with party size, so rank on the guest-adjusted fare.
-          const savingsA = Math.round(getPriceForGuests(a.current_lowest_price, guests) * 0.2) // Assume 20% discount
-          const savingsB = Math.round(getPriceForGuests(b.current_lowest_price, guests) * 0.2)
-          return savingsB - savingsA
-        })
+      case 'price':
+        // Lowest fare first, for the selected party size.
+        results.sort(
+          (a, b) =>
+            getPriceForGuests(a.current_lowest_price, guests) -
+            getPriceForGuests(b.current_lowest_price, guests),
+        )
         break
       case 'score':
         results.sort((a, b) => (b.sailing_score || 0) - (a.sailing_score || 0))
@@ -151,7 +151,7 @@ export function LastMinuteDealGrid({ deals: initialDeals, ships, ports }: LastMi
             Last-Minute Deals
           </h1>
           <p className="text-xl text-blue-200 mb-2 max-w-2xl mx-auto">
-            Sailings within 90 days at steep discounts
+            Disney sailings departing within the next 90 days
           </p>
           <p className="text-base text-blue-300 max-w-2xl mx-auto">
             Request a quote for exact pricing with your group.
@@ -186,12 +186,12 @@ export function LastMinuteDealGrid({ deals: initialDeals, ships, ports }: LastMi
             <select
               aria-label="Sort deals"
               value={sortBy}
-              onChange={(e) => setSortBy(e.target.value as 'score' | 'soonest' | 'savings')}
+              onChange={(e) => setSortBy(e.target.value as 'score' | 'soonest' | 'price')}
               className="px-4 py-2.5 border border-slate-300 rounded-lg bg-white text-slate-700 font-medium hover:bg-slate-50 focus:outline-none focus:ring-2 focus:ring-[#1E3A5F]"
             >
               <option value="score">Best Deal Score</option>
               <option value="soonest">Soonest Departure</option>
-              <option value="savings">Biggest Savings</option>
+              <option value="price">Lowest Price</option>
             </select>
 
             {activeFilterCount > 0 && (
@@ -332,9 +332,9 @@ export function LastMinuteDealGrid({ deals: initialDeals, ships, ports }: LastMi
               {filtered.map(sailing => {
                 // `current_lowest_price` is the double-occupancy fare; scale it
                 // to the selected party size before deriving anything from it.
+                // Show the fare we have. Never show a "was" price or a savings
+                // figure here: there is no earlier price on record to compare with.
                 const guestPrice = getPriceForGuests(sailing.current_lowest_price, guests)
-                const originalPrice = Math.round(guestPrice / 0.8) // Assume 20% discount
-                const savings = originalPrice - guestPrice
                 const daysLeft = daysUntil(sailing.sail_date)
 
                 return (
@@ -378,18 +378,10 @@ export function LastMinuteDealGrid({ deals: initialDeals, ships, ports }: LastMi
                             <span className="text-2xl font-bold text-slate-900">
                               {formatPrice(guestPrice)}
                             </span>
-                            <span className="text-sm line-through text-slate-400">
-                              {formatPrice(originalPrice)}
-                            </span>
                           </div>
                           {sailing.length_nights > 0 && (
                             <p className="text-xs text-emerald-600 font-semibold mt-1">
                               {formatPrice(Math.round(guestPrice / guests / sailing.length_nights))}/night per guest
-                            </p>
-                          )}
-                          {savings > 0 && (
-                            <p className="text-sm text-emerald-600 font-semibold mt-2">
-                              Save {formatPrice(savings)}
                             </p>
                           )}
                         </div>

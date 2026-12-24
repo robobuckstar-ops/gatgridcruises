@@ -13,18 +13,18 @@ export const metadata: Metadata = {
   alternates: { canonical: '/deals/last-minute' },
   title: 'Last-Minute Disney Cruise Deals — Departing Within 90 Days',
   description:
-    "Last-minute Disney cruise deals on sailings departing within 90 days. Steep discounts, limited availability. Request exact pricing.",
+    "Disney cruise sailings departing within 90 days, with the fares from our last check. Request exact pricing for your group.",
   openGraph: {
     title: 'Last-Minute Disney Cruise Deals — Departing Within 90 Days',
     description:
-      'Last-minute Disney cruise deals on sailings departing within 90 days. Steep discounts, limited availability.',
+      'Disney cruise sailings departing within 90 days, with the fares from our last check.',
     url: 'https://gatgridcruises.com/deals/last-minute',
     images: [{ url: 'https://gatgridcruises.com/og-image.png', width: 1200, height: 630, alt: 'GatGridCruises' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Last-Minute Disney Cruise Deals — Departing Within 90 Days',
-    description: 'Last-minute Disney cruise deals on sailings departing within 90 days. Steep discounts, limited availability.',
+    description: 'Disney cruise sailings departing within 90 days, with the fares from our last check.',
     images: ['https://gatgridcruises.com/og-image.png'],
   },
 }
