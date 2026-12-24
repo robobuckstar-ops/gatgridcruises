@@ -23,7 +23,7 @@ The strategy that turns "expensive vacation" into "best week of the year."
 
 Hi {{contact.FIRSTNAME | default: "there"}},
 
-A Disney cruise has a *lot* going on. After hundreds of bookings, three
+A Disney cruise has a *lot* going on. Three
 things separate guests who say "that was incredible" from guests who say
 "that was nice." All three are free, once you know to look for them.
 
