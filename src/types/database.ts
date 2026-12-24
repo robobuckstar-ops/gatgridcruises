@@ -4,6 +4,8 @@ export interface Ship {
   slug: string
   cruise_line?: string
   year_launched: number
+  /** True for a ship that is not in service yet but already has sailings on sale. */
+  booking_open?: boolean
   capacity: number
   tonnage: number
   highlights: string[]
