@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { Bell, TrendingDown, Mail, Check, Zap, Bot, Shield } from 'lucide-react'
 import { DealAlertsForm } from './deal-alerts-form'
 import { SegmentedEmailSignup } from '@/components/ui/segmented-email-signup'
+import { GoogleReviewCard } from '@/components/ui/google-review'
 
 export const metadata: Metadata = {
   alternates: { canonical: '/deal-alerts' },
@@ -43,24 +44,6 @@ const WHAT_YOU_GET = [
     icon: Bot,
     title: 'AI-Powered Scanning',
     desc: "Our system checks hundreds of sailings every morning so you don't have to. You only hear about the ones worth booking.",
-  },
-]
-
-const TESTIMONIALS = [
-  {
-    quote: "Got the alert on a 7-night Alaska sailing, booked the same day, saved over $800 vs. what we'd seen the week before.",
-    author: 'Sarah M.',
-    detail: 'Disney Wonder, Alaska sailing',
-  },
-  {
-    quote: "Grayson replied to my email within an hour and walked me through the whole booking. The deal alert literally paid for itself 10x.",
-    author: 'James K.',
-    detail: 'Disney Fantasy, Caribbean',
-  },
-  {
-    quote: "I'd been watching prices for months on my own. The alerts saved me from doing that and actually found a better deal than I was tracking.",
-    author: 'Michelle T.',
-    detail: 'Disney Wish, Bahamas',
   },
 ]
 
@@ -180,24 +163,13 @@ export default function DealAlertsPage() {
         </div>
       </section>
 
-      {/* Social proof */}
-      <section className="bg-white py-16 md:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <h2 className="font-fraunces text-3xl md:text-4xl font-bold text-slate-900 text-center mb-12">
-            What subscribers say
+      {/* Real client review — the text lives in src/lib/reviews.ts */}
+      <section className="bg-white py-16 md:py-20" aria-labelledby="client-review-heading">
+        <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+          <h2 id="client-review-heading" className="font-fraunces text-3xl md:text-4xl font-bold text-slate-900 text-center mb-10">
+            What a GatGrid Family Said
           </h2>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {TESTIMONIALS.map(({ quote, author, detail }) => (
-              <div key={author} className="p-6 rounded-xl bg-slate-50 border border-slate-200">
-                <p className="text-slate-700 text-sm leading-relaxed mb-4 italic">"{quote}"</p>
-                <div>
-                  <p className="font-semibold text-slate-900 text-sm">{author}</p>
-                  <p className="text-slate-500 text-xs">{detail}</p>
-                </div>
-              </div>
-            ))}
-          </div>
+          <GoogleReviewCard />
         </div>
       </section>
 
