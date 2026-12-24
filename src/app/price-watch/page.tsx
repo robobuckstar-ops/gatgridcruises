@@ -406,7 +406,7 @@ export default function PriceWatchPage() {
               className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-white border border-slate-200 text-[#1E3A5F] font-semibold rounded-xl hover:border-[#D4AF37] transition-colors text-sm"
             >
               <Gift className="w-4 h-4 text-[#D4AF37]" aria-hidden="true" />
-              See historical pricing by sailing
+              See current fares by sailing
             </Link>
             <Link
               href="/book"
