@@ -11,6 +11,7 @@ import { OBCDisclaimer } from '@/components/ui/obc-disclaimer'
 import { GraysonFamilyPhoto } from '@/components/ui/grayson-family-photo'
 import { SmsConsentCheckbox } from '@/components/ui/sms-consent-checkbox'
 import { HowWeWork } from '@/components/ui/how-we-work'
+import { GoogleReviewCard, GoogleReviewQuote } from '@/components/ui/google-review'
 import { BUSINESS_PHONE_DISPLAY, BUSINESS_PHONE_TEL } from '@/lib/constants'
 import { ships as DCL_SHIPS } from '@/data/ships'
 
@@ -163,6 +164,9 @@ export default function BookPage() {
             <a href={BUSINESS_PHONE_TEL} className="font-bold text-[#1E3A5F] underline">{BUSINESS_PHONE_DISPLAY}</a>
           </p>
         </div>
+
+        {/* One line from a real client review — the full text is further down */}
+        <GoogleReviewQuote className="mb-6" />
 
         {/* Form */}
         <div className="bg-white rounded-2xl shadow-lg border border-slate-200 overflow-hidden">
@@ -561,6 +565,9 @@ export default function BookPage() {
             <OBCDisclaimer />
           </div>
         </div>
+
+        {/* Real client review — the text lives in src/lib/reviews.ts */}
+        <GoogleReviewCard className="mt-6 mb-6" />
 
         {/* Agent Credentials */}
         <div className="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 mb-6">
