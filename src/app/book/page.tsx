@@ -538,7 +538,7 @@ export default function BookPage() {
           <div className="rounded-xl overflow-hidden border border-white/10 mb-4">
             <div className="grid grid-cols-2 gap-2 px-4 py-2 bg-white/10">
               <span className="text-[#D4AF37] text-xs font-bold uppercase tracking-widest">Cruise Fare</span>
-              <span className="text-[#D4AF37] text-xs font-bold uppercase tracking-widest text-right">Free OBC*</span>
+              <span className="text-[#D4AF37] text-xs font-bold uppercase tracking-widest text-right">Estimated OBC*</span>
             </div>
             <div className="divide-y divide-white/10">
               {OBC_EXAMPLE_FARES.map((exampleFare) => (
