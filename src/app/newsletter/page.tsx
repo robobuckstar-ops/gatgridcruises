@@ -172,8 +172,8 @@ export default function NewsletterPage() {
               <p className="text-slate-600 font-medium">One email, every Sunday</p>
             </div>
             <div>
-              <p className="font-display text-5xl font-bold text-[#1E3A5F] mb-2">$400+</p>
-              <p className="text-slate-600 font-medium">Average savings per booking</p>
+              <p className="font-display text-5xl font-bold text-[#1E3A5F] mb-2">Free</p>
+              <p className="text-slate-600 font-medium">No cost, no spam</p>
             </div>
             <div>
               <p className="font-display text-5xl font-bold text-[#1E3A5F] mb-2">Daily</p>

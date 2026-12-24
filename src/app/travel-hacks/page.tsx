@@ -8,7 +8,6 @@ import {
   Layers,
   DoorOpen,
   ArrowRight,
-  TrendingUp,
 } from 'lucide-react'
 import { CreditCardRecommendation } from '@/components/ui/credit-card-recommendation'
 import { getBestCardsFor, creditCards } from '@/lib/credit-card-config'
@@ -108,22 +107,10 @@ export default function TravelHacksHub() {
             Travel Hacks: Make Your Disney Cruise Cheaper (or Free)
           </h1>
 
-          <p className="text-xl text-blue-200 max-w-2xl leading-relaxed mb-8">
+          <p className="text-xl text-blue-200 max-w-2xl leading-relaxed">
             Insider strategies for using credit card rewards, points, and perks to dramatically
             reduce your cruise vacation costs.
           </p>
-
-          {/* Quick Stats Banner */}
-          <div className="bg-white/10 border border-white/20 rounded-xl p-6 text-white max-w-2xl">
-            <div className="flex items-center gap-3 mb-2">
-              <TrendingUp className="h-5 w-5" aria-hidden="true" />
-              <p className="text-sm font-semibold">Average Savings</p>
-            </div>
-            <p className="text-3xl font-bold">$1,200+</p>
-            <p className="text-blue-300 text-sm mt-1">
-              The average GatGrid reader saves over $1,200 per cruise using these strategies
-            </p>
-          </div>
         </div>
       </section>
 
