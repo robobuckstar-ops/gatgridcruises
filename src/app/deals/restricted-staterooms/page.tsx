@@ -1,8 +1,7 @@
 import { Metadata } from 'next'
 import Link from 'next/link'
 import { Dices, ArrowRight, Check, X, HelpCircle } from 'lucide-react'
-import { getSailings, getSnapshotsForSailing } from '@/lib/data'
-import { calculateDealScore } from '@/lib/deal-score'
+import { getSailings } from '@/lib/data'
 import { formatPrice, formatDate } from '@/lib/utils'
 
 // Sailing lists are filtered against "today" in America/Chicago, so this page
@@ -32,19 +31,35 @@ export const metadata: Metadata = {
   },
 }
 
+// Most sailings to list from any one departure port
+const MAX_PER_PORT = 4
+
 export default function RestrictedStateroomDealsPage() {
   const sailings = getSailings()
 
   // Surface sailings with an Inside-cabin price (GTY is most commonly an Inside-category restriction)
-  // and rank by deal score so the strongest GTY-style values land at the top.
+  // and rank them by the stored score, which comes from the fare per person, per night.
+  // Ties go to the lower Inside fare per night, then the earlier sail date.
+  const insidePerNight = (s: (typeof sailings)[number]) =>
+    s.length_nights > 0 ? (s.current_inside_price ?? s.current_lowest_price) / s.length_nights : Number.MAX_SAFE_INTEGER
+  // Without a cap the whole list comes from the one port with the lowest
+  // fares per night, so show at most MAX_PER_PORT sailings from each port.
+  const perPort = new Map<string, number>()
   const candidates = sailings
     .filter((s) => s.current_inside_price && s.current_inside_price > 0)
-    .map((s) => {
-      const snapshots = getSnapshotsForSailing(s.id)
-      const score = calculateDealScore(s, snapshots).score
-      return { sailing: s, score }
+    .map((s) => ({ sailing: s, score: s.sailing_score ?? 0 }))
+    .sort(
+      (a, b) =>
+        b.score - a.score ||
+        insidePerNight(a.sailing) - insidePerNight(b.sailing) ||
+        a.sailing.sail_date.localeCompare(b.sailing.sail_date)
+    )
+    .filter(({ sailing }) => {
+      const shown = perPort.get(sailing.departure_port_id) ?? 0
+      if (shown >= MAX_PER_PORT) return false
+      perPort.set(sailing.departure_port_id, shown + 1)
+      return true
     })
-    .sort((a, b) => b.score - a.score)
     .slice(0, 24)
 
   return (
@@ -117,7 +132,8 @@ export default function RestrictedStateroomDealsPage() {
             <p>
               <strong>Heads up:</strong> Disney doesn&apos;t always publicly flag a sailing as
               &quot;GTY-eligible&quot; — availability shifts daily. The list below ranks Disney sailings by
-              overall deal score with their lowest Inside-cabin rate. Request a quote and we&apos;ll confirm
+              our deal score, which comes from the fare per person, per night. It shows up to {MAX_PER_PORT} sailings
+              from each departure port, each with its lowest Inside-cabin fare. Request a quote and we&apos;ll confirm
               whether a GTY rate is currently available on the sailing you want.
             </p>
           </div>
@@ -138,7 +154,7 @@ export default function RestrictedStateroomDealsPage() {
           </Link>
         </div>
         <p className="text-sm text-slate-500 mb-6">
-          {candidates.length} sailings sorted by deal score. Inside category — the most common GTY tier.
+          {candidates.length} sailings sorted by deal score, up to {MAX_PER_PORT} from each departure port. Inside category — the most common GTY tier.
         </p>
 
         {candidates.length > 0 ? (
@@ -168,7 +184,7 @@ export default function RestrictedStateroomDealsPage() {
                     <span className="text-lg font-bold text-slate-900">
                       {formatPrice(sailing.current_inside_price ?? sailing.current_lowest_price)}
                     </span>
-                    <span className="text-xs text-slate-500"> /person</span>
+                    <span className="text-xs text-slate-500"> for 2 guests</span>
                   </div>
                   <span className="text-sm font-medium text-[#1E3A5F] group-hover:text-[#0a1628] flex items-center gap-1">
                     Details <ArrowRight className="w-3.5 h-3.5" />

@@ -1,6 +1,7 @@
 import { Metadata } from 'next'
 import { getSailings, getSnapshotsForSailing, getCatalogLastUpdated } from '@/lib/data'
 import { getShips, getPorts } from '@/lib/data'
+import { hasRealPriceHistory } from '@/lib/deal-score'
 import { DealGrid } from './deal-grid'
 
 // Sailing lists are filtered against "today" in America/Chicago, so this page
@@ -43,7 +44,11 @@ export default function DealsPage() {
       snapshots.length > 0
         ? snapshots.reduce((sum, sn) => sum + sn.lowest_price, 0) / snapshots.length
         : s.current_lowest_price
-    const percentBelow = avg > 0 ? Math.round(((avg - s.current_lowest_price) / avg) * 100) : 0
+    // A "price drop" needs real price history to compare against
+    const percentBelow =
+      hasRealPriceHistory(snapshots) && avg > 0
+        ? Math.round(((avg - s.current_lowest_price) / avg) * 100)
+        : 0
     return { ...s, price_snapshots: snapshots, percentBelow: Math.max(0, percentBelow) }
   })
 

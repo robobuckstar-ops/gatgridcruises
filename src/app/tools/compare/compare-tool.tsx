@@ -5,7 +5,6 @@ import Link from 'next/link'
 import type { Sailing } from '@/types/database'
 import { ArrowRight, X, Plus, Crown } from 'lucide-react'
 import { calculateOutTheDoorPrice, getPricePerNight } from '@/lib/pricing'
-import { calculateDealScore } from '@/lib/deal-score'
 import { formatPrice, formatDate } from '@/lib/utils'
 
 interface CompareToolProps {
@@ -71,20 +70,22 @@ export function CompareTool({ sailings }: CompareToolProps) {
       }
     })
 
-    // Calculate deal scores
-    const dealScores = selected.map(s => ({
-      sailing: s,
-      score: calculateDealScore(s),
-    }))
+    // Stored score for each sailing. It comes from the fare per person, per night.
+    const fareScores = selected.map(s => s.sailing_score ?? 0)
 
-    const bestDealIndex = dealScores.reduce((best, current, idx) => {
-      return current.score.score > dealScores[best].score.score ? idx : best
-    }, 0)
+    // The selected sailing with the lowest fare per night. Only meaningful
+    // when there are at least two sailings to compare.
+    const perNight = (s: Sailing) =>
+      s.length_nights > 0 ? s.current_lowest_price / s.length_nights : Number.MAX_SAFE_INTEGER
+    const lowestPerNightIndex =
+      selected.length >= 2
+        ? selected.reduce((best, s, idx) => (perNight(s) < perNight(selected[best]) ? idx : best), 0)
+        : -1
 
     return {
       categoryPrices,
-      dealScores,
-      bestDealIndex,
+      fareScores,
+      lowestPerNightIndex,
     }
   }, [selected])
 
@@ -190,8 +191,8 @@ export function CompareTool({ sailings }: CompareToolProps) {
             {/* Quick Stats Grid */}
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
               {selected.map((sailing, idx) => {
-                const score = analysis.dealScores[idx]
-                const isBestDeal = idx === analysis.bestDealIndex
+                const fareScore = analysis.fareScores[idx]
+                const isBestDeal = idx === analysis.lowestPerNightIndex
                 return (
                   <div
                     key={sailing.id}
@@ -204,7 +205,7 @@ export function CompareTool({ sailings }: CompareToolProps) {
                     {isBestDeal && (
                       <div className="flex items-center gap-1 text-amber-700 text-xs font-bold uppercase mb-3 pb-3 border-b border-amber-200">
                         <Crown className="w-4 h-4" />
-                        Best Overall Deal
+                        Lowest fare per night
                       </div>
                     )}
                     <h3 className="font-fraunces text-lg font-bold text-slate-900 mb-1">
@@ -222,21 +223,11 @@ export function CompareTool({ sailings }: CompareToolProps) {
                         <p className="text-xs text-slate-600 uppercase font-semibold">Deal Score</p>
                         <div className="flex items-end gap-2 mt-1">
                           <p className="font-fraunces text-2xl font-bold text-slate-900">
-                            {score.score.score}
+                            {fareScore}
                           </p>
                           <p className="text-xs text-slate-600 mb-0.5">/100</p>
-                          <span className={`ml-auto text-xs font-semibold px-2 py-1 rounded ${
-                            score.score.score >= 85
-                              ? 'bg-emerald-100 text-emerald-700'
-                              : score.score.score >= 70
-                                ? 'bg-[#1E3A5F]/20 text-[#162d4a]'
-                                : score.score.score >= 55
-                                  ? 'bg-amber-100 text-amber-700'
-                                  : 'bg-red-100 text-red-700'
-                          }`}>
-                            {score.score.label}
-                          </span>
                         </div>
+                        <p className="text-xs text-slate-500 mt-1">Based on the fare per person, per night.</p>
                       </div>
                     </div>
                   </div>
