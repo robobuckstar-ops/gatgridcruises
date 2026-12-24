@@ -89,7 +89,7 @@ function CostBreakdown({
           )}
           {/* Credit for this category's fare — derived, never a fixed figure */}
           <p className="text-xs font-semibold text-amber-700 mt-2">
-            + {formatUSD(getOBC(price))} free onboard credit*
+            + {formatUSD(getOBC(price))} estimated onboard credit*
           </p>
         </>
       ) : (
@@ -282,7 +282,7 @@ export default async function SailingDetailPage({ params }: PageProps) {
                 <div className="mt-3 pt-3 border-t border-white/10">
                   <div className="flex items-center gap-1.5">
                     <Gift className="h-3.5 w-3.5 text-[#D4AF37] flex-shrink-0" aria-hidden="true" />
-                    <span className="text-xs font-bold uppercase tracking-widest text-[#D4AF37]">Free onboard credit</span>
+                    <span className="text-xs font-bold uppercase tracking-widest text-[#D4AF37]">Estimated onboard credit</span>
                   </div>
                   <p className="text-2xl font-bold text-white mt-1">{formatUSD(sailingOBC)}*</p>
                   <p className="text-[11px] text-blue-300 mt-0.5 leading-snug">

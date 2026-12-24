@@ -146,7 +146,7 @@ export default function OnboardCreditPage() {
           <div className="rounded-2xl overflow-hidden border border-slate-200 shadow-sm">
             <div className="bg-[#1E3A5F] px-6 py-4 grid grid-cols-2 gap-4">
               <span className="text-[#D4AF37] font-bold text-sm uppercase tracking-widest">Total Cruise Fare</span>
-              <span className="text-[#D4AF37] font-bold text-sm uppercase tracking-widest text-right">Free OBC</span>
+              <span className="text-[#D4AF37] font-bold text-sm uppercase tracking-widest text-right">Estimated OBC*</span>
             </div>
             <div className="divide-y divide-slate-100">
               {OBC_EXAMPLE_FARES.map((exampleFare) => (

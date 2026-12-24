@@ -151,7 +151,7 @@ export function SailingCard({ sailing, percentBelow, guestCount = 2 }: SailingCa
               <div className="flex items-center gap-1.5">
                 <Gift className="w-3.5 h-3.5 text-amber-600 flex-shrink-0" aria-hidden="true" />
                 <span className="text-xs font-semibold text-amber-800">
-                  GatGrid clients get {formatUSD(obcAmount)} in free onboard credit*
+                  GatGrid clients get an estimated {formatUSD(obcAmount)} in onboard credit*
                 </span>
               </div>
               <p className="text-[10px] text-amber-700/70 mt-0.5 leading-tight">
