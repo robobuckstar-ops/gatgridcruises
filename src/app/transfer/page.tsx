@@ -243,7 +243,7 @@ export default function TransferPage() {
           <p className="mx-auto mb-6 max-w-xl font-inter text-base leading-relaxed text-blue-200 md:text-lg">
             Add us as your travel agent within 30 days of booking and a{' '}
             {HERO_EXAMPLE_FARE} fare turns into{' '}
-            <strong className="font-bold text-[#D4AF37]">{HERO_EXAMPLE_OBC} of onboard credit</strong> —
+            <strong className="font-bold text-[#D4AF37]">an estimated {HERO_EXAMPLE_OBC} of onboard credit</strong> —
             same ship, same stateroom, same price you already paid.
           </p>
 
@@ -432,7 +432,7 @@ export default function TransferPage() {
                     scope="col"
                     className="px-6 py-3 font-inter text-xs font-bold uppercase tracking-wider text-slate-500"
                   >
-                    Onboard credit
+                    Estimated onboard credit
                   </th>
                 </tr>
               </thead>
@@ -451,7 +451,7 @@ export default function TransferPage() {
             </table>
             <div className="border-t border-slate-200 bg-slate-50 px-6 py-4">
               <p className="font-inter text-xs text-slate-500">
-                Illustrative amounts. Want your exact figure? Run the{' '}
+                Illustrative estimates. Want an estimate for your fare? Run the{' '}
                 <Link
                   href="/tools/obc-calculator"
                   className="font-semibold text-[#1E3A5F] hover:underline"
