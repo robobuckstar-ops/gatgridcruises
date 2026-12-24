@@ -20054,6 +20054,49 @@
     "theme": "halloween"
   },
   {
+    "id": "sailing-WW0598",
+    "ship_id": "ship-0005",
+    "departure_port_id": "port-0019",
+    "itinerary_name": "5-Night Canada & New England Cruise from New York",
+    "itinerary_details": [
+      {
+        "day": 1,
+        "port": "New York",
+        "description": "Embarkation"
+      },
+      {
+        "day": 2,
+        "port": "Saint John (New Brunswick), Canada",
+        "description": "Port of call"
+      },
+      {
+        "day": 3,
+        "port": "Boston, Massachusetts",
+        "description": "Port of call"
+      },
+      {
+        "day": 6,
+        "port": "New York",
+        "description": "Disembarkation"
+      }
+    ],
+    "sail_date": "2027-10-03",
+    "length_nights": 5,
+    "current_lowest_price": 4490,
+    "current_inside_price": null,
+    "current_oceanview_price": 4490,
+    "current_verandah_price": 4840,
+    "current_concierge_price": null,
+    "sailing_score": 82,
+    "is_featured": false,
+    "notes": "Sourced from Disney Cruise Line via Apify dataset 5cndjWmSaojfB4YQ6",
+    "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WW0598/5-Night-Canada-New-England-Cruise-from-New-York/2027-10-03-Disney-Wish",
+    "created_at": "2026-05-04T00:00:00Z",
+    "updated_at": "2026-12-24T20:32:32.835Z",
+    "region": "other",
+    "theme": "halloween"
+  },
+  {
     "id": "sailing-DD1615",
     "ship_id": "ship-0003",
     "departure_port_id": "port-0001",
@@ -20316,6 +20359,49 @@
     "created_at": "2026-05-04T00:00:00Z",
     "updated_at": "2026-12-24T20:32:32.835Z",
     "region": "bahamas",
+    "theme": "halloween"
+  },
+  {
+    "id": "sailing-WW0599",
+    "ship_id": "ship-0005",
+    "departure_port_id": "port-0019",
+    "itinerary_name": "6-Night Bermuda & Canada Cruise from New York",
+    "itinerary_details": [
+      {
+        "day": 1,
+        "port": "New York",
+        "description": "Embarkation"
+      },
+      {
+        "day": 2,
+        "port": "King's Wharf, Bermuda",
+        "description": "Port of call"
+      },
+      {
+        "day": 3,
+        "port": "Halifax (Nova Scotia), Canada",
+        "description": "Port of call"
+      },
+      {
+        "day": 7,
+        "port": "New York",
+        "description": "Disembarkation"
+      }
+    ],
+    "sail_date": "2027-10-08",
+    "length_nights": 6,
+    "current_lowest_price": 4944,
+    "current_inside_price": 4944,
+    "current_oceanview_price": null,
+    "current_verandah_price": 6408,
+    "current_concierge_price": null,
+    "sailing_score": 85,
+    "is_featured": false,
+    "notes": "Sourced from Disney Cruise Line via Apify dataset 5cndjWmSaojfB4YQ6",
+    "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WW0599/6-Night-Bermuda-Canada-Cruise-from-New-York/2027-10-08-Disney-Wish",
+    "created_at": "2026-05-04T00:00:00Z",
+    "updated_at": "2026-12-24T20:32:32.835Z",
+    "region": "other",
     "theme": "halloween"
   },
   {
@@ -20622,6 +20708,49 @@
     "region": "other"
   },
   {
+    "id": "sailing-WW0600",
+    "ship_id": "ship-0005",
+    "departure_port_id": "port-0019",
+    "itinerary_name": "5-Night Bermuda Cruise from New York",
+    "itinerary_details": [
+      {
+        "day": 1,
+        "port": "New York",
+        "description": "Embarkation"
+      },
+      {
+        "day": 2,
+        "port": "King's Wharf, Bermuda",
+        "description": "Port of call"
+      },
+      {
+        "day": 3,
+        "port": "King's Wharf, Bermuda",
+        "description": "Port of call"
+      },
+      {
+        "day": 6,
+        "port": "New York",
+        "description": "Disembarkation"
+      }
+    ],
+    "sail_date": "2027-10-14",
+    "length_nights": 5,
+    "current_lowest_price": 5020,
+    "current_inside_price": null,
+    "current_oceanview_price": 5020,
+    "current_verandah_price": 5440,
+    "current_concierge_price": 31490,
+    "sailing_score": 79,
+    "is_featured": false,
+    "notes": "Sourced from Disney Cruise Line via Apify dataset 5cndjWmSaojfB4YQ6",
+    "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WW0600/5-Night-Bermuda-Cruise-from-New-York/2027-10-14-Disney-Wish",
+    "created_at": "2026-05-04T00:00:00Z",
+    "updated_at": "2026-12-24T20:32:32.835Z",
+    "region": "other",
+    "theme": "halloween"
+  },
+  {
     "id": "sailing-DD1618",
     "ship_id": "ship-0003",
     "departure_port_id": "port-0001",
@@ -20901,6 +21030,49 @@
     "created_at": "2026-05-04T00:00:00Z",
     "updated_at": "2026-12-24T20:32:32.836Z",
     "region": "other"
+  },
+  {
+    "id": "sailing-WW0601",
+    "ship_id": "ship-0005",
+    "departure_port_id": "port-0019",
+    "itinerary_name": "5-Night Bermuda Cruise from New York",
+    "itinerary_details": [
+      {
+        "day": 1,
+        "port": "New York",
+        "description": "Embarkation"
+      },
+      {
+        "day": 2,
+        "port": "King's Wharf, Bermuda",
+        "description": "Port of call"
+      },
+      {
+        "day": 3,
+        "port": "King's Wharf, Bermuda",
+        "description": "Port of call"
+      },
+      {
+        "day": 6,
+        "port": "New York",
+        "description": "Disembarkation"
+      }
+    ],
+    "sail_date": "2027-10-19",
+    "length_nights": 5,
+    "current_lowest_price": 4290,
+    "current_inside_price": 4290,
+    "current_oceanview_price": 5220,
+    "current_verandah_price": 5440,
+    "current_concierge_price": null,
+    "sailing_score": 84,
+    "is_featured": false,
+    "notes": "Sourced from Disney Cruise Line via Apify dataset 5cndjWmSaojfB4YQ6",
+    "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WW0601/5-Night-Bermuda-Cruise-from-New-York/2027-10-19-Disney-Wish",
+    "created_at": "2026-05-04T00:00:00Z",
+    "updated_at": "2026-12-24T20:32:32.835Z",
+    "region": "other",
+    "theme": "halloween"
   },
   {
     "id": "sailing-DA0207",
@@ -21475,6 +21647,54 @@
     "created_at": "2026-05-04T00:00:00Z",
     "updated_at": "2026-12-24T20:32:32.835Z",
     "region": "bahamas",
+    "theme": "halloween"
+  },
+  {
+    "id": "sailing-WW0603",
+    "ship_id": "ship-0005",
+    "departure_port_id": "port-0019",
+    "itinerary_name": "5-Night Bermuda Cruise from New York ending in San Juan",
+    "itinerary_details": [
+      {
+        "day": 1,
+        "port": "New York",
+        "description": "Embarkation"
+      },
+      {
+        "day": 2,
+        "port": "King's Wharf, Bermuda",
+        "description": "Port of call"
+      },
+      {
+        "day": 3,
+        "port": "King's Wharf, Bermuda",
+        "description": "Port of call"
+      },
+      {
+        "day": 4,
+        "port": "San Juan, Puerto Rico",
+        "description": "Port of call"
+      },
+      {
+        "day": 6,
+        "port": "San Juan",
+        "description": "Disembarkation"
+      }
+    ],
+    "sail_date": "2027-10-31",
+    "length_nights": 5,
+    "current_lowest_price": 3590,
+    "current_inside_price": 3590,
+    "current_oceanview_price": 4140,
+    "current_verandah_price": 4410,
+    "current_concierge_price": null,
+    "sailing_score": 88,
+    "is_featured": false,
+    "notes": "Sourced from Disney Cruise Line via Apify dataset 5cndjWmSaojfB4YQ6",
+    "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WW0603/5-Night-Bermuda-Cruise-from-New-York-ending-in-San-Juan/2027-10-31-Disney-Wish",
+    "created_at": "2026-05-04T00:00:00Z",
+    "updated_at": "2026-12-24T20:32:32.835Z",
+    "region": "other",
     "theme": "halloween"
   },
   {
@@ -24977,6 +25197,48 @@
     "region": "other"
   },
   {
+    "id": "sailing-WB0003",
+    "ship_id": "ship-0009",
+    "departure_port_id": "port-0011",
+    "itinerary_name": "4-Night Bahamian Cruise from Fort Lauderdale",
+    "itinerary_details": [
+      {
+        "day": 1,
+        "port": "Fort Lauderdale",
+        "description": "Embarkation"
+      },
+      {
+        "day": 2,
+        "port": "Disney Lookout Cay at Lighthouse Point",
+        "description": "Port of call"
+      },
+      {
+        "day": 3,
+        "port": "Disney Castaway Cay",
+        "description": "Port of call"
+      },
+      {
+        "day": 5,
+        "port": "Fort Lauderdale",
+        "description": "Disembarkation"
+      }
+    ],
+    "sail_date": "2027-12-27",
+    "length_nights": 4,
+    "current_lowest_price": 5248,
+    "current_inside_price": 5248,
+    "current_oceanview_price": 5504,
+    "current_verandah_price": 5816,
+    "current_concierge_price": 14104,
+    "sailing_score": 70,
+    "is_featured": false,
+    "notes": "Sourced from Disney Cruise Line via Apify dataset 5cndjWmSaojfB4YQ6",
+    "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WB0003/4-Night-Bahamian-Cruise-from-Fort-Lauderdale/2027-12-27-Disney-Believe",
+    "created_at": "2026-05-04T00:00:00Z",
+    "updated_at": "2026-12-24T20:32:32.835Z",
+    "region": "bahamas"
+  },
+  {
     "id": "sailing-WD0165",
     "ship_id": "ship-0007",
     "departure_port_id": "port-0001",
@@ -25116,6 +25378,48 @@
     "created_at": "2026-05-04T00:00:00Z",
     "updated_at": "2026-12-24T20:32:32.837Z",
     "region": "other"
+  },
+  {
+    "id": "sailing-WB0004",
+    "ship_id": "ship-0009",
+    "departure_port_id": "port-0011",
+    "itinerary_name": "5-Night Western Caribbean Cruise from Fort Lauderdale",
+    "itinerary_details": [
+      {
+        "day": 1,
+        "port": "Fort Lauderdale",
+        "description": "Embarkation"
+      },
+      {
+        "day": 2,
+        "port": "Disney Castaway Cay",
+        "description": "Port of call"
+      },
+      {
+        "day": 3,
+        "port": "Cozumel, Mexico",
+        "description": "Port of call"
+      },
+      {
+        "day": 6,
+        "port": "Fort Lauderdale",
+        "description": "Disembarkation"
+      }
+    ],
+    "sail_date": "2027-12-31",
+    "length_nights": 5,
+    "current_lowest_price": 5660,
+    "current_inside_price": 5660,
+    "current_oceanview_price": 5770,
+    "current_verandah_price": 6600,
+    "current_concierge_price": 16860,
+    "sailing_score": 76,
+    "is_featured": false,
+    "notes": "Sourced from Disney Cruise Line via Apify dataset 5cndjWmSaojfB4YQ6",
+    "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WB0004/5-Night-Western-Caribbean-Cruise-from-Fort-Lauderdale/2027-12-31-Disney-Believe",
+    "created_at": "2026-05-04T00:00:00Z",
+    "updated_at": "2026-12-24T20:32:32.835Z",
+    "region": "caribbean"
   },
   {
     "id": "sailing-DF0930",
@@ -25773,6 +26077,53 @@
     "region": "bahamas"
   },
   {
+    "id": "sailing-WB0006",
+    "ship_id": "ship-0009",
+    "departure_port_id": "port-0011",
+    "itinerary_name": "5-Night Bahamian Cruise from Fort Lauderdale",
+    "itinerary_details": [
+      {
+        "day": 1,
+        "port": "Fort Lauderdale",
+        "description": "Embarkation"
+      },
+      {
+        "day": 2,
+        "port": "Disney Castaway Cay",
+        "description": "Port of call"
+      },
+      {
+        "day": 3,
+        "port": "Disney Lookout Cay at Lighthouse Point",
+        "description": "Port of call"
+      },
+      {
+        "day": 4,
+        "port": "Nassau, Bahamas",
+        "description": "Port of call"
+      },
+      {
+        "day": 6,
+        "port": "Fort Lauderdale",
+        "description": "Disembarkation"
+      }
+    ],
+    "sail_date": "2028-01-10",
+    "length_nights": 5,
+    "current_lowest_price": 3360,
+    "current_inside_price": 3360,
+    "current_oceanview_price": 3660,
+    "current_verandah_price": 4000,
+    "current_concierge_price": 11090,
+    "sailing_score": 89,
+    "is_featured": false,
+    "notes": "Sourced from Disney Cruise Line via Apify dataset 5cndjWmSaojfB4YQ6",
+    "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WB0006/5-Night-Bahamian-Cruise-from-Fort-Lauderdale/2028-01-10-Disney-Believe",
+    "created_at": "2026-05-04T00:00:00Z",
+    "updated_at": "2026-12-24T20:32:32.835Z",
+    "region": "bahamas"
+  },
+  {
     "id": "sailing-DM1835",
     "ship_id": "ship-0001",
     "departure_port_id": "port-0003",
@@ -26067,6 +26418,48 @@
     "region": "caribbean"
   },
   {
+    "id": "sailing-WB0007",
+    "ship_id": "ship-0009",
+    "departure_port_id": "port-0011",
+    "itinerary_name": "5-Night Western Caribbean Cruise from Fort Lauderdale",
+    "itinerary_details": [
+      {
+        "day": 1,
+        "port": "Fort Lauderdale",
+        "description": "Embarkation"
+      },
+      {
+        "day": 2,
+        "port": "Disney Castaway Cay",
+        "description": "Port of call"
+      },
+      {
+        "day": 3,
+        "port": "Cozumel, Mexico",
+        "description": "Port of call"
+      },
+      {
+        "day": 6,
+        "port": "Fort Lauderdale",
+        "description": "Disembarkation"
+      }
+    ],
+    "sail_date": "2028-01-15",
+    "length_nights": 5,
+    "current_lowest_price": 3170,
+    "current_inside_price": 3170,
+    "current_oceanview_price": 3550,
+    "current_verandah_price": 3940,
+    "current_concierge_price": 11160,
+    "sailing_score": 90,
+    "is_featured": false,
+    "notes": "Sourced from Disney Cruise Line via Apify dataset 5cndjWmSaojfB4YQ6",
+    "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WB0007/5-Night-Western-Caribbean-Cruise-from-Fort-Lauderdale/2028-01-15-Disney-Believe",
+    "created_at": "2026-05-04T00:00:00Z",
+    "updated_at": "2026-12-24T20:32:32.835Z",
+    "region": "caribbean"
+  },
+  {
     "id": "sailing-DM1836",
     "ship_id": "ship-0001",
     "departure_port_id": "port-0003",
@@ -26274,6 +26667,48 @@
     "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WD0169/4-Night-Bahamian-Cruise-from-Port-Canaveral/2028-01-19-Disney-Destiny",
     "created_at": "2026-05-04T00:00:00Z",
     "updated_at": "2026-12-24T20:32:32.834Z",
+    "region": "bahamas"
+  },
+  {
+    "id": "sailing-WB0008",
+    "ship_id": "ship-0009",
+    "departure_port_id": "port-0011",
+    "itinerary_name": "4-Night Bahamian Cruise from Fort Lauderdale",
+    "itinerary_details": [
+      {
+        "day": 1,
+        "port": "Fort Lauderdale",
+        "description": "Embarkation"
+      },
+      {
+        "day": 2,
+        "port": "Nassau, Bahamas",
+        "description": "Port of call"
+      },
+      {
+        "day": 3,
+        "port": "Disney Lookout Cay at Lighthouse Point",
+        "description": "Port of call"
+      },
+      {
+        "day": 5,
+        "port": "Fort Lauderdale",
+        "description": "Disembarkation"
+      }
+    ],
+    "sail_date": "2028-01-20",
+    "length_nights": 4,
+    "current_lowest_price": 2616,
+    "current_inside_price": 2616,
+    "current_oceanview_price": 2912,
+    "current_verandah_price": 3200,
+    "current_concierge_price": 6736,
+    "sailing_score": 90,
+    "is_featured": false,
+    "notes": "Sourced from Disney Cruise Line via Apify dataset 5cndjWmSaojfB4YQ6",
+    "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WB0008/4-Night-Bahamian-Cruise-from-Fort-Lauderdale/2028-01-20-Disney-Believe",
+    "created_at": "2026-05-04T00:00:00Z",
+    "updated_at": "2026-12-24T20:32:32.835Z",
     "region": "bahamas"
   },
   {
@@ -26628,6 +27063,53 @@
     "region": "bahamas"
   },
   {
+    "id": "sailing-WB0009",
+    "ship_id": "ship-0009",
+    "departure_port_id": "port-0011",
+    "itinerary_name": "5-Night Bahamian Cruise from Fort Lauderdale",
+    "itinerary_details": [
+      {
+        "day": 1,
+        "port": "Fort Lauderdale",
+        "description": "Embarkation"
+      },
+      {
+        "day": 2,
+        "port": "Disney Castaway Cay",
+        "description": "Port of call"
+      },
+      {
+        "day": 3,
+        "port": "Disney Lookout Cay at Lighthouse Point",
+        "description": "Port of call"
+      },
+      {
+        "day": 4,
+        "port": "Nassau, Bahamas",
+        "description": "Port of call"
+      },
+      {
+        "day": 6,
+        "port": "Fort Lauderdale",
+        "description": "Disembarkation"
+      }
+    ],
+    "sail_date": "2028-01-24",
+    "length_nights": 5,
+    "current_lowest_price": 3150,
+    "current_inside_price": 3150,
+    "current_oceanview_price": 3550,
+    "current_verandah_price": 3970,
+    "current_concierge_price": 8440,
+    "sailing_score": 90,
+    "is_featured": false,
+    "notes": "Sourced from Disney Cruise Line via Apify dataset 5cndjWmSaojfB4YQ6",
+    "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WB0009/5-Night-Bahamian-Cruise-from-Fort-Lauderdale/2028-01-24-Disney-Believe",
+    "created_at": "2026-05-04T00:00:00Z",
+    "updated_at": "2026-12-24T20:32:32.835Z",
+    "region": "bahamas"
+  },
+  {
     "id": "sailing-DF0935",
     "ship_id": "ship-0004",
     "departure_port_id": "port-0011",
@@ -26845,6 +27327,48 @@
     "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WT0163/7-Night-Eastern-Caribbean-Cruise-from-Port-Canaveral/2028-01-29-Disney-Treasure",
     "created_at": "2026-05-04T00:00:00Z",
     "updated_at": "2026-12-24T20:32:32.836Z",
+    "region": "caribbean"
+  },
+  {
+    "id": "sailing-WB0010",
+    "ship_id": "ship-0009",
+    "departure_port_id": "port-0011",
+    "itinerary_name": "5-Night Western Caribbean Cruise from Fort Lauderdale",
+    "itinerary_details": [
+      {
+        "day": 1,
+        "port": "Fort Lauderdale",
+        "description": "Embarkation"
+      },
+      {
+        "day": 2,
+        "port": "Disney Castaway Cay",
+        "description": "Port of call"
+      },
+      {
+        "day": 3,
+        "port": "Cozumel, Mexico",
+        "description": "Port of call"
+      },
+      {
+        "day": 6,
+        "port": "Fort Lauderdale",
+        "description": "Disembarkation"
+      }
+    ],
+    "sail_date": "2028-01-29",
+    "length_nights": 5,
+    "current_lowest_price": 3020,
+    "current_inside_price": 3020,
+    "current_oceanview_price": 3410,
+    "current_verandah_price": 3810,
+    "current_concierge_price": 8100,
+    "sailing_score": 91,
+    "is_featured": false,
+    "notes": "Sourced from Disney Cruise Line via Apify dataset 5cndjWmSaojfB4YQ6",
+    "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WB0010/5-Night-Western-Caribbean-Cruise-from-Fort-Lauderdale/2028-01-29-Disney-Believe",
+    "created_at": "2026-05-04T00:00:00Z",
+    "updated_at": "2026-12-24T20:32:32.835Z",
     "region": "caribbean"
   },
   {
@@ -27097,6 +27621,48 @@
     "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WD0172/4-Night-Bahamian-Cruise-from-Port-Canaveral/2028-02-02-Disney-Destiny",
     "created_at": "2026-05-04T00:00:00Z",
     "updated_at": "2026-12-24T20:32:32.834Z",
+    "region": "bahamas"
+  },
+  {
+    "id": "sailing-WB0011",
+    "ship_id": "ship-0009",
+    "departure_port_id": "port-0011",
+    "itinerary_name": "4-Night Bahamian Cruise from Fort Lauderdale",
+    "itinerary_details": [
+      {
+        "day": 1,
+        "port": "Fort Lauderdale",
+        "description": "Embarkation"
+      },
+      {
+        "day": 2,
+        "port": "Nassau, Bahamas",
+        "description": "Port of call"
+      },
+      {
+        "day": 3,
+        "port": "Disney Lookout Cay at Lighthouse Point",
+        "description": "Port of call"
+      },
+      {
+        "day": 5,
+        "port": "Fort Lauderdale",
+        "description": "Disembarkation"
+      }
+    ],
+    "sail_date": "2028-02-03",
+    "length_nights": 4,
+    "current_lowest_price": 2536,
+    "current_inside_price": 2536,
+    "current_oceanview_price": 2864,
+    "current_verandah_price": 3200,
+    "current_concierge_price": 6792,
+    "sailing_score": 90,
+    "is_featured": false,
+    "notes": "Sourced from Disney Cruise Line via Apify dataset 5cndjWmSaojfB4YQ6",
+    "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WB0011/4-Night-Bahamian-Cruise-from-Fort-Lauderdale/2028-02-03-Disney-Believe",
+    "created_at": "2026-05-04T00:00:00Z",
+    "updated_at": "2026-12-24T20:32:32.835Z",
     "region": "bahamas"
   },
   {
@@ -27409,6 +27975,53 @@
     "region": "caribbean"
   },
   {
+    "id": "sailing-WB0012",
+    "ship_id": "ship-0009",
+    "departure_port_id": "port-0011",
+    "itinerary_name": "5-Night Bahamian Cruise from Fort Lauderdale",
+    "itinerary_details": [
+      {
+        "day": 1,
+        "port": "Fort Lauderdale",
+        "description": "Embarkation"
+      },
+      {
+        "day": 2,
+        "port": "Disney Castaway Cay",
+        "description": "Port of call"
+      },
+      {
+        "day": 3,
+        "port": "Disney Lookout Cay at Lighthouse Point",
+        "description": "Port of call"
+      },
+      {
+        "day": 4,
+        "port": "Nassau, Bahamas",
+        "description": "Port of call"
+      },
+      {
+        "day": 6,
+        "port": "Fort Lauderdale",
+        "description": "Disembarkation"
+      }
+    ],
+    "sail_date": "2028-02-07",
+    "length_nights": 5,
+    "current_lowest_price": 3350,
+    "current_inside_price": 3350,
+    "current_oceanview_price": 3660,
+    "current_verandah_price": 4100,
+    "current_concierge_price": 8370,
+    "sailing_score": 89,
+    "is_featured": false,
+    "notes": "Sourced from Disney Cruise Line via Apify dataset 5cndjWmSaojfB4YQ6",
+    "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WB0012/5-Night-Bahamian-Cruise-from-Fort-Lauderdale/2028-02-07-Disney-Believe",
+    "created_at": "2026-05-04T00:00:00Z",
+    "updated_at": "2026-12-24T20:32:32.835Z",
+    "region": "bahamas"
+  },
+  {
     "id": "sailing-DD1652",
     "ship_id": "ship-0003",
     "departure_port_id": "port-0011",
@@ -27666,6 +28279,48 @@
     "region": "caribbean"
   },
   {
+    "id": "sailing-WB0013",
+    "ship_id": "ship-0009",
+    "departure_port_id": "port-0011",
+    "itinerary_name": "5-Night Western Caribbean Cruise from Fort Lauderdale",
+    "itinerary_details": [
+      {
+        "day": 1,
+        "port": "Fort Lauderdale",
+        "description": "Embarkation"
+      },
+      {
+        "day": 2,
+        "port": "Disney Castaway Cay",
+        "description": "Port of call"
+      },
+      {
+        "day": 3,
+        "port": "Cozumel, Mexico",
+        "description": "Port of call"
+      },
+      {
+        "day": 6,
+        "port": "Fort Lauderdale",
+        "description": "Disembarkation"
+      }
+    ],
+    "sail_date": "2028-02-12",
+    "length_nights": 5,
+    "current_lowest_price": 3390,
+    "current_inside_price": 3390,
+    "current_oceanview_price": 3700,
+    "current_verandah_price": 4150,
+    "current_concierge_price": 8470,
+    "sailing_score": 89,
+    "is_featured": false,
+    "notes": "Sourced from Disney Cruise Line via Apify dataset 5cndjWmSaojfB4YQ6",
+    "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WB0013/5-Night-Western-Caribbean-Cruise-from-Fort-Lauderdale/2028-02-12-Disney-Believe",
+    "created_at": "2026-05-04T00:00:00Z",
+    "updated_at": "2026-12-24T20:32:32.835Z",
+    "region": "caribbean"
+  },
+  {
     "id": "sailing-DF0938",
     "ship_id": "ship-0004",
     "departure_port_id": "port-0011",
@@ -27794,6 +28449,48 @@
     "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WD0175/4-Night-Bahamian-Cruise-from-Port-Canaveral/2028-02-16-Disney-Destiny",
     "created_at": "2026-05-04T00:00:00Z",
     "updated_at": "2026-12-24T20:32:32.834Z",
+    "region": "bahamas"
+  },
+  {
+    "id": "sailing-WB0014",
+    "ship_id": "ship-0009",
+    "departure_port_id": "port-0011",
+    "itinerary_name": "4-Night Bahamian Cruise from Fort Lauderdale",
+    "itinerary_details": [
+      {
+        "day": 1,
+        "port": "Fort Lauderdale",
+        "description": "Embarkation"
+      },
+      {
+        "day": 2,
+        "port": "Nassau, Bahamas",
+        "description": "Port of call"
+      },
+      {
+        "day": 3,
+        "port": "Disney Lookout Cay at Lighthouse Point",
+        "description": "Port of call"
+      },
+      {
+        "day": 5,
+        "port": "Fort Lauderdale",
+        "description": "Disembarkation"
+      }
+    ],
+    "sail_date": "2028-02-17",
+    "length_nights": 4,
+    "current_lowest_price": 3000,
+    "current_inside_price": 3000,
+    "current_oceanview_price": 3320,
+    "current_verandah_price": 3736,
+    "current_concierge_price": 7904,
+    "sailing_score": 87,
+    "is_featured": false,
+    "notes": "Sourced from Disney Cruise Line via Apify dataset 5cndjWmSaojfB4YQ6",
+    "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WB0014/4-Night-Bahamian-Cruise-from-Fort-Lauderdale/2028-02-17-Disney-Believe",
+    "created_at": "2026-05-04T00:00:00Z",
+    "updated_at": "2026-12-24T20:32:32.835Z",
     "region": "bahamas"
   },
   {
@@ -28138,6 +28835,53 @@
     "region": "bahamas"
   },
   {
+    "id": "sailing-WB0015",
+    "ship_id": "ship-0009",
+    "departure_port_id": "port-0011",
+    "itinerary_name": "5-Night Bahamian Cruise from Fort Lauderdale",
+    "itinerary_details": [
+      {
+        "day": 1,
+        "port": "Fort Lauderdale",
+        "description": "Embarkation"
+      },
+      {
+        "day": 2,
+        "port": "Disney Castaway Cay",
+        "description": "Port of call"
+      },
+      {
+        "day": 3,
+        "port": "Disney Lookout Cay at Lighthouse Point",
+        "description": "Port of call"
+      },
+      {
+        "day": 4,
+        "port": "Nassau, Bahamas",
+        "description": "Port of call"
+      },
+      {
+        "day": 6,
+        "port": "Fort Lauderdale",
+        "description": "Disembarkation"
+      }
+    ],
+    "sail_date": "2028-02-21",
+    "length_nights": 5,
+    "current_lowest_price": 3530,
+    "current_inside_price": 3530,
+    "current_oceanview_price": 3910,
+    "current_verandah_price": 4380,
+    "current_concierge_price": 13990,
+    "sailing_score": 88,
+    "is_featured": false,
+    "notes": "Sourced from Disney Cruise Line via Apify dataset 5cndjWmSaojfB4YQ6",
+    "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WB0015/5-Night-Bahamian-Cruise-from-Fort-Lauderdale/2028-02-21-Disney-Believe",
+    "created_at": "2026-05-04T00:00:00Z",
+    "updated_at": "2026-12-24T20:32:32.835Z",
+    "region": "bahamas"
+  },
+  {
     "id": "sailing-DF0940",
     "ship_id": "ship-0004",
     "departure_port_id": "port-0011",
@@ -28437,6 +29181,48 @@
     "region": "caribbean"
   },
   {
+    "id": "sailing-WB0016",
+    "ship_id": "ship-0009",
+    "departure_port_id": "port-0011",
+    "itinerary_name": "5-Night Western Caribbean Cruise from Fort Lauderdale",
+    "itinerary_details": [
+      {
+        "day": 1,
+        "port": "Fort Lauderdale",
+        "description": "Embarkation"
+      },
+      {
+        "day": 2,
+        "port": "Disney Castaway Cay",
+        "description": "Port of call"
+      },
+      {
+        "day": 3,
+        "port": "Cozumel, Mexico",
+        "description": "Port of call"
+      },
+      {
+        "day": 6,
+        "port": "Fort Lauderdale",
+        "description": "Disembarkation"
+      }
+    ],
+    "sail_date": "2028-02-26",
+    "length_nights": 5,
+    "current_lowest_price": 3120,
+    "current_inside_price": 3120,
+    "current_oceanview_price": 3450,
+    "current_verandah_price": 3870,
+    "current_concierge_price": 8200,
+    "sailing_score": 90,
+    "is_featured": false,
+    "notes": "Sourced from Disney Cruise Line via Apify dataset 5cndjWmSaojfB4YQ6",
+    "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WB0016/5-Night-Western-Caribbean-Cruise-from-Fort-Lauderdale/2028-02-26-Disney-Believe",
+    "created_at": "2026-05-04T00:00:00Z",
+    "updated_at": "2026-12-24T20:32:32.835Z",
+    "region": "caribbean"
+  },
+  {
     "id": "sailing-DF0941",
     "ship_id": "ship-0004",
     "departure_port_id": "port-0011",
@@ -28649,6 +29435,48 @@
     "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WD0178/4-Night-Bahamian-Cruise-from-Port-Canaveral/2028-03-01-Disney-Destiny",
     "created_at": "2026-05-04T00:00:00Z",
     "updated_at": "2026-12-24T20:32:32.834Z",
+    "region": "bahamas"
+  },
+  {
+    "id": "sailing-WB0017",
+    "ship_id": "ship-0009",
+    "departure_port_id": "port-0011",
+    "itinerary_name": "4-Night Bahamian Cruise from Fort Lauderdale",
+    "itinerary_details": [
+      {
+        "day": 1,
+        "port": "Fort Lauderdale",
+        "description": "Embarkation"
+      },
+      {
+        "day": 2,
+        "port": "Nassau, Bahamas",
+        "description": "Port of call"
+      },
+      {
+        "day": 3,
+        "port": "Disney Lookout Cay at Lighthouse Point",
+        "description": "Port of call"
+      },
+      {
+        "day": 5,
+        "port": "Fort Lauderdale",
+        "description": "Disembarkation"
+      }
+    ],
+    "sail_date": "2028-03-02",
+    "length_nights": 4,
+    "current_lowest_price": 2728,
+    "current_inside_price": 2728,
+    "current_oceanview_price": 2976,
+    "current_verandah_price": 3376,
+    "current_concierge_price": 8064,
+    "sailing_score": 89,
+    "is_featured": false,
+    "notes": "Sourced from Disney Cruise Line via Apify dataset 5cndjWmSaojfB4YQ6",
+    "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WB0017/4-Night-Bahamian-Cruise-from-Fort-Lauderdale/2028-03-02-Disney-Believe",
+    "created_at": "2026-05-04T00:00:00Z",
+    "updated_at": "2026-12-24T20:32:32.835Z",
     "region": "bahamas"
   },
   {
@@ -28956,6 +29784,53 @@
     "region": "caribbean"
   },
   {
+    "id": "sailing-WB0018",
+    "ship_id": "ship-0009",
+    "departure_port_id": "port-0011",
+    "itinerary_name": "5-Night Bahamian Cruise from Fort Lauderdale",
+    "itinerary_details": [
+      {
+        "day": 1,
+        "port": "Fort Lauderdale",
+        "description": "Embarkation"
+      },
+      {
+        "day": 2,
+        "port": "Disney Castaway Cay",
+        "description": "Port of call"
+      },
+      {
+        "day": 3,
+        "port": "Disney Lookout Cay at Lighthouse Point",
+        "description": "Port of call"
+      },
+      {
+        "day": 4,
+        "port": "Nassau, Bahamas",
+        "description": "Port of call"
+      },
+      {
+        "day": 6,
+        "port": "Fort Lauderdale",
+        "description": "Disembarkation"
+      }
+    ],
+    "sail_date": "2028-03-06",
+    "length_nights": 5,
+    "current_lowest_price": 4050,
+    "current_inside_price": 4050,
+    "current_oceanview_price": 4380,
+    "current_verandah_price": 5000,
+    "current_concierge_price": 10530,
+    "sailing_score": 85,
+    "is_featured": false,
+    "notes": "Sourced from Disney Cruise Line via Apify dataset 5cndjWmSaojfB4YQ6",
+    "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WB0018/5-Night-Bahamian-Cruise-from-Fort-Lauderdale/2028-03-06-Disney-Believe",
+    "created_at": "2026-05-04T00:00:00Z",
+    "updated_at": "2026-12-24T20:32:32.835Z",
+    "region": "bahamas"
+  },
+  {
     "id": "sailing-DD1660",
     "ship_id": "ship-0003",
     "departure_port_id": "port-0011",
@@ -29171,6 +30046,48 @@
     "is_featured": false,
     "notes": "Sourced from Disney Cruise Line via Apify dataset 5cndjWmSaojfB4YQ6",
     "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WT0169/7-Night-Eastern-Caribbean-Cruise-from-Port-Canaveral/2028-03-11-Disney-Treasure",
+    "created_at": "2026-05-04T00:00:00Z",
+    "updated_at": "2026-12-24T20:32:32.835Z",
+    "region": "caribbean"
+  },
+  {
+    "id": "sailing-WB0019",
+    "ship_id": "ship-0009",
+    "departure_port_id": "port-0011",
+    "itinerary_name": "5-Night Western Caribbean Cruise from Fort Lauderdale",
+    "itinerary_details": [
+      {
+        "day": 1,
+        "port": "Fort Lauderdale",
+        "description": "Embarkation"
+      },
+      {
+        "day": 2,
+        "port": "Disney Castaway Cay",
+        "description": "Port of call"
+      },
+      {
+        "day": 3,
+        "port": "Cozumel, Mexico",
+        "description": "Port of call"
+      },
+      {
+        "day": 6,
+        "port": "Fort Lauderdale",
+        "description": "Disembarkation"
+      }
+    ],
+    "sail_date": "2028-03-11",
+    "length_nights": 5,
+    "current_lowest_price": 4360,
+    "current_inside_price": 4360,
+    "current_oceanview_price": 4740,
+    "current_verandah_price": 5390,
+    "current_concierge_price": 11360,
+    "sailing_score": 83,
+    "is_featured": false,
+    "notes": "Sourced from Disney Cruise Line via Apify dataset 5cndjWmSaojfB4YQ6",
+    "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WB0019/5-Night-Western-Caribbean-Cruise-from-Fort-Lauderdale/2028-03-11-Disney-Believe",
     "created_at": "2026-05-04T00:00:00Z",
     "updated_at": "2026-12-24T20:32:32.835Z",
     "region": "caribbean"
@@ -29420,6 +30337,48 @@
     "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WD0181/4-Night-Bahamian-Cruise-from-Port-Canaveral/2028-03-15-Disney-Destiny",
     "created_at": "2026-05-04T00:00:00Z",
     "updated_at": "2026-12-24T20:32:32.834Z",
+    "region": "bahamas"
+  },
+  {
+    "id": "sailing-WB0020",
+    "ship_id": "ship-0009",
+    "departure_port_id": "port-0011",
+    "itinerary_name": "4-Night Bahamian Cruise from Fort Lauderdale",
+    "itinerary_details": [
+      {
+        "day": 1,
+        "port": "Fort Lauderdale",
+        "description": "Embarkation"
+      },
+      {
+        "day": 2,
+        "port": "Nassau, Bahamas",
+        "description": "Port of call"
+      },
+      {
+        "day": 3,
+        "port": "Disney Lookout Cay at Lighthouse Point",
+        "description": "Port of call"
+      },
+      {
+        "day": 5,
+        "port": "Fort Lauderdale",
+        "description": "Disembarkation"
+      }
+    ],
+    "sail_date": "2028-03-16",
+    "length_nights": 4,
+    "current_lowest_price": 3328,
+    "current_inside_price": 3328,
+    "current_oceanview_price": 3616,
+    "current_verandah_price": 4112,
+    "current_concierge_price": 8664,
+    "sailing_score": 84,
+    "is_featured": false,
+    "notes": "Sourced from Disney Cruise Line via Apify dataset 5cndjWmSaojfB4YQ6",
+    "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WB0020/4-Night-Bahamian-Cruise-from-Fort-Lauderdale/2028-03-16-Disney-Believe",
+    "created_at": "2026-05-04T00:00:00Z",
+    "updated_at": "2026-12-24T20:32:32.835Z",
     "region": "bahamas"
   },
   {
@@ -29784,6 +30743,53 @@
     "region": "bahamas"
   },
   {
+    "id": "sailing-WB0021",
+    "ship_id": "ship-0009",
+    "departure_port_id": "port-0011",
+    "itinerary_name": "5-Night Bahamian Cruise from Fort Lauderdale",
+    "itinerary_details": [
+      {
+        "day": 1,
+        "port": "Fort Lauderdale",
+        "description": "Embarkation"
+      },
+      {
+        "day": 2,
+        "port": "Disney Castaway Cay",
+        "description": "Port of call"
+      },
+      {
+        "day": 3,
+        "port": "Disney Lookout Cay at Lighthouse Point",
+        "description": "Port of call"
+      },
+      {
+        "day": 4,
+        "port": "Nassau, Bahamas",
+        "description": "Port of call"
+      },
+      {
+        "day": 6,
+        "port": "Fort Lauderdale",
+        "description": "Disembarkation"
+      }
+    ],
+    "sail_date": "2028-03-20",
+    "length_nights": 5,
+    "current_lowest_price": 3890,
+    "current_inside_price": 3890,
+    "current_oceanview_price": 4210,
+    "current_verandah_price": 4790,
+    "current_concierge_price": 10410,
+    "sailing_score": 86,
+    "is_featured": false,
+    "notes": "Sourced from Disney Cruise Line via Apify dataset 5cndjWmSaojfB4YQ6",
+    "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WB0021/5-Night-Bahamian-Cruise-from-Fort-Lauderdale/2028-03-20-Disney-Believe",
+    "created_at": "2026-05-04T00:00:00Z",
+    "updated_at": "2026-12-24T20:32:32.835Z",
+    "region": "bahamas"
+  },
+  {
     "id": "sailing-DD1664",
     "ship_id": "ship-0003",
     "departure_port_id": "port-0011",
@@ -29954,6 +30960,48 @@
     "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WT0171/7-Night-Eastern-Caribbean-Cruise-from-Port-Canaveral/2028-03-25-Disney-Treasure",
     "created_at": "2026-05-04T00:00:00Z",
     "updated_at": "2026-12-24T20:32:32.836Z",
+    "region": "caribbean"
+  },
+  {
+    "id": "sailing-WB0022",
+    "ship_id": "ship-0009",
+    "departure_port_id": "port-0011",
+    "itinerary_name": "5-Night Western Caribbean Cruise from Fort Lauderdale",
+    "itinerary_details": [
+      {
+        "day": 1,
+        "port": "Fort Lauderdale",
+        "description": "Embarkation"
+      },
+      {
+        "day": 2,
+        "port": "Disney Castaway Cay",
+        "description": "Port of call"
+      },
+      {
+        "day": 3,
+        "port": "Cozumel, Mexico",
+        "description": "Port of call"
+      },
+      {
+        "day": 6,
+        "port": "Fort Lauderdale",
+        "description": "Disembarkation"
+      }
+    ],
+    "sail_date": "2028-03-25",
+    "length_nights": 5,
+    "current_lowest_price": 3780,
+    "current_inside_price": 3780,
+    "current_oceanview_price": 4110,
+    "current_verandah_price": 4670,
+    "current_concierge_price": 9850,
+    "sailing_score": 87,
+    "is_featured": false,
+    "notes": "Sourced from Disney Cruise Line via Apify dataset 5cndjWmSaojfB4YQ6",
+    "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WB0022/5-Night-Western-Caribbean-Cruise-from-Fort-Lauderdale/2028-03-25-Disney-Believe",
+    "created_at": "2026-05-04T00:00:00Z",
+    "updated_at": "2026-12-24T20:32:32.835Z",
     "region": "caribbean"
   },
   {
@@ -30189,6 +31237,48 @@
     "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WD0184/4-Night-Bahamian-Cruise-from-Port-Canaveral/2028-03-29-Disney-Destiny",
     "created_at": "2026-05-04T00:00:00Z",
     "updated_at": "2026-12-24T20:32:32.834Z",
+    "region": "bahamas"
+  },
+  {
+    "id": "sailing-WB0023",
+    "ship_id": "ship-0009",
+    "departure_port_id": "port-0011",
+    "itinerary_name": "4-Night Bahamian Cruise from Fort Lauderdale",
+    "itinerary_details": [
+      {
+        "day": 1,
+        "port": "Fort Lauderdale",
+        "description": "Embarkation"
+      },
+      {
+        "day": 2,
+        "port": "Disney Lookout Cay at Lighthouse Point",
+        "description": "Port of call"
+      },
+      {
+        "day": 3,
+        "port": "Disney Castaway Cay",
+        "description": "Port of call"
+      },
+      {
+        "day": 5,
+        "port": "Fort Lauderdale",
+        "description": "Disembarkation"
+      }
+    ],
+    "sail_date": "2028-03-30",
+    "length_nights": 4,
+    "current_lowest_price": 3008,
+    "current_inside_price": 3008,
+    "current_oceanview_price": 3272,
+    "current_verandah_price": 3648,
+    "current_concierge_price": 7920,
+    "sailing_score": 87,
+    "is_featured": false,
+    "notes": "Sourced from Disney Cruise Line via Apify dataset 5cndjWmSaojfB4YQ6",
+    "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WB0023/4-Night-Bahamian-Cruise-from-Fort-Lauderdale/2028-03-30-Disney-Believe",
+    "created_at": "2026-05-04T00:00:00Z",
+    "updated_at": "2026-12-24T20:32:32.835Z",
     "region": "bahamas"
   },
   {
@@ -30459,6 +31549,53 @@
     "region": "caribbean"
   },
   {
+    "id": "sailing-WB0024",
+    "ship_id": "ship-0009",
+    "departure_port_id": "port-0011",
+    "itinerary_name": "5-Night Bahamian Cruise from Fort Lauderdale",
+    "itinerary_details": [
+      {
+        "day": 1,
+        "port": "Fort Lauderdale",
+        "description": "Embarkation"
+      },
+      {
+        "day": 2,
+        "port": "Disney Castaway Cay",
+        "description": "Port of call"
+      },
+      {
+        "day": 3,
+        "port": "Disney Lookout Cay at Lighthouse Point",
+        "description": "Port of call"
+      },
+      {
+        "day": 4,
+        "port": "Nassau, Bahamas",
+        "description": "Port of call"
+      },
+      {
+        "day": 6,
+        "port": "Fort Lauderdale",
+        "description": "Disembarkation"
+      }
+    ],
+    "sail_date": "2028-04-03",
+    "length_nights": 5,
+    "current_lowest_price": 3720,
+    "current_inside_price": 3720,
+    "current_oceanview_price": 4040,
+    "current_verandah_price": 4600,
+    "current_concierge_price": 9690,
+    "sailing_score": 87,
+    "is_featured": false,
+    "notes": "Sourced from Disney Cruise Line via Apify dataset 5cndjWmSaojfB4YQ6",
+    "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WB0024/5-Night-Bahamian-Cruise-from-Fort-Lauderdale/2028-04-03-Disney-Believe",
+    "created_at": "2026-05-04T00:00:00Z",
+    "updated_at": "2026-12-24T20:32:32.835Z",
+    "region": "bahamas"
+  },
+  {
     "id": "sailing-WW0647",
     "ship_id": "ship-0005",
     "departure_port_id": "port-0001",
@@ -30669,6 +31806,48 @@
     "region": "caribbean"
   },
   {
+    "id": "sailing-WB0025",
+    "ship_id": "ship-0009",
+    "departure_port_id": "port-0011",
+    "itinerary_name": "5-Night Western Caribbean Cruise from Fort Lauderdale",
+    "itinerary_details": [
+      {
+        "day": 1,
+        "port": "Fort Lauderdale",
+        "description": "Embarkation"
+      },
+      {
+        "day": 2,
+        "port": "Disney Castaway Cay",
+        "description": "Port of call"
+      },
+      {
+        "day": 3,
+        "port": "Cozumel, Mexico",
+        "description": "Port of call"
+      },
+      {
+        "day": 6,
+        "port": "Fort Lauderdale",
+        "description": "Disembarkation"
+      }
+    ],
+    "sail_date": "2028-04-08",
+    "length_nights": 5,
+    "current_lowest_price": 4420,
+    "current_inside_price": 4420,
+    "current_oceanview_price": 4800,
+    "current_verandah_price": 5460,
+    "current_concierge_price": 11510,
+    "sailing_score": 83,
+    "is_featured": false,
+    "notes": "Sourced from Disney Cruise Line via Apify dataset 5cndjWmSaojfB4YQ6",
+    "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WB0025/5-Night-Western-Caribbean-Cruise-from-Fort-Lauderdale/2028-04-08-Disney-Believe",
+    "created_at": "2026-05-04T00:00:00Z",
+    "updated_at": "2026-12-24T20:32:32.835Z",
+    "region": "caribbean"
+  },
+  {
     "id": "sailing-DF0947",
     "ship_id": "ship-0004",
     "departure_port_id": "port-0011",
@@ -30876,6 +32055,48 @@
     "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WD0187/4-Night-Bahamian-Cruise-from-Port-Canaveral/2028-04-12-Disney-Destiny",
     "created_at": "2026-05-04T00:00:00Z",
     "updated_at": "2026-12-24T20:32:32.834Z",
+    "region": "bahamas"
+  },
+  {
+    "id": "sailing-WB0026",
+    "ship_id": "ship-0009",
+    "departure_port_id": "port-0011",
+    "itinerary_name": "4-Night Bahamian Cruise from Fort Lauderdale",
+    "itinerary_details": [
+      {
+        "day": 1,
+        "port": "Fort Lauderdale",
+        "description": "Embarkation"
+      },
+      {
+        "day": 2,
+        "port": "Nassau, Bahamas",
+        "description": "Port of call"
+      },
+      {
+        "day": 3,
+        "port": "Disney Lookout Cay at Lighthouse Point",
+        "description": "Port of call"
+      },
+      {
+        "day": 5,
+        "port": "Fort Lauderdale",
+        "description": "Disembarkation"
+      }
+    ],
+    "sail_date": "2028-04-13",
+    "length_nights": 4,
+    "current_lowest_price": 3040,
+    "current_inside_price": 3040,
+    "current_oceanview_price": 3176,
+    "current_verandah_price": 3808,
+    "current_concierge_price": 7400,
+    "sailing_score": 86,
+    "is_featured": false,
+    "notes": "Sourced from Disney Cruise Line via Apify dataset 5cndjWmSaojfB4YQ6",
+    "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WB0026/4-Night-Bahamian-Cruise-from-Fort-Lauderdale/2028-04-13-Disney-Believe",
+    "created_at": "2026-05-04T00:00:00Z",
+    "updated_at": "2026-12-24T20:32:32.835Z",
     "region": "bahamas"
   },
   {
@@ -31114,6 +32335,53 @@
     "region": "bahamas"
   },
   {
+    "id": "sailing-WB0027",
+    "ship_id": "ship-0009",
+    "departure_port_id": "port-0011",
+    "itinerary_name": "5-Night Bahamian Cruise from Fort Lauderdale",
+    "itinerary_details": [
+      {
+        "day": 1,
+        "port": "Fort Lauderdale",
+        "description": "Embarkation"
+      },
+      {
+        "day": 2,
+        "port": "Disney Castaway Cay",
+        "description": "Port of call"
+      },
+      {
+        "day": 3,
+        "port": "Disney Lookout Cay at Lighthouse Point",
+        "description": "Port of call"
+      },
+      {
+        "day": 4,
+        "port": "Nassau, Bahamas",
+        "description": "Port of call"
+      },
+      {
+        "day": 6,
+        "port": "Fort Lauderdale",
+        "description": "Disembarkation"
+      }
+    ],
+    "sail_date": "2028-04-17",
+    "length_nights": 5,
+    "current_lowest_price": 3420,
+    "current_inside_price": 3420,
+    "current_oceanview_price": 3770,
+    "current_verandah_price": 4360,
+    "current_concierge_price": 9390,
+    "sailing_score": 89,
+    "is_featured": false,
+    "notes": "Sourced from Disney Cruise Line via Apify dataset 5cndjWmSaojfB4YQ6",
+    "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WB0027/5-Night-Bahamian-Cruise-from-Fort-Lauderdale/2028-04-17-Disney-Believe",
+    "created_at": "2026-05-04T00:00:00Z",
+    "updated_at": "2026-12-24T20:32:32.835Z",
+    "region": "bahamas"
+  },
+  {
     "id": "sailing-WW0651",
     "ship_id": "ship-0005",
     "departure_port_id": "port-0001",
@@ -31329,6 +32597,53 @@
     "region": "caribbean"
   },
   {
+    "id": "sailing-WB0028",
+    "ship_id": "ship-0009",
+    "departure_port_id": "port-0011",
+    "itinerary_name": "5-Night Bahamian Cruise from Fort Lauderdale",
+    "itinerary_details": [
+      {
+        "day": 1,
+        "port": "Fort Lauderdale",
+        "description": "Embarkation"
+      },
+      {
+        "day": 2,
+        "port": "Disney Castaway Cay",
+        "description": "Port of call"
+      },
+      {
+        "day": 3,
+        "port": "Disney Lookout Cay at Lighthouse Point",
+        "description": "Port of call"
+      },
+      {
+        "day": 4,
+        "port": "Nassau, Bahamas",
+        "description": "Port of call"
+      },
+      {
+        "day": 6,
+        "port": "Fort Lauderdale",
+        "description": "Disembarkation"
+      }
+    ],
+    "sail_date": "2028-04-22",
+    "length_nights": 5,
+    "current_lowest_price": 3270,
+    "current_inside_price": 3270,
+    "current_oceanview_price": 3530,
+    "current_verandah_price": 4070,
+    "current_concierge_price": 8770,
+    "sailing_score": 90,
+    "is_featured": false,
+    "notes": "Sourced from Disney Cruise Line via Apify dataset 5cndjWmSaojfB4YQ6",
+    "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WB0028/5-Night-Bahamian-Cruise-from-Fort-Lauderdale/2028-04-22-Disney-Believe",
+    "created_at": "2026-05-04T00:00:00Z",
+    "updated_at": "2026-12-24T20:32:32.835Z",
+    "region": "bahamas"
+  },
+  {
     "id": "sailing-DF0949",
     "ship_id": "ship-0004",
     "departure_port_id": "port-0011",
@@ -31467,6 +32782,48 @@
     "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WD0190/4-Night-Bahamian-Cruise-from-Port-Canaveral/2028-04-26-Disney-Destiny",
     "created_at": "2026-05-04T00:00:00Z",
     "updated_at": "2026-12-24T20:32:32.834Z",
+    "region": "bahamas"
+  },
+  {
+    "id": "sailing-WB0029",
+    "ship_id": "ship-0009",
+    "departure_port_id": "port-0011",
+    "itinerary_name": "4-Night Bahamian Cruise from Fort Lauderdale",
+    "itinerary_details": [
+      {
+        "day": 1,
+        "port": "Fort Lauderdale",
+        "description": "Embarkation"
+      },
+      {
+        "day": 2,
+        "port": "Nassau, Bahamas",
+        "description": "Port of call"
+      },
+      {
+        "day": 3,
+        "port": "Disney Lookout Cay at Lighthouse Point",
+        "description": "Port of call"
+      },
+      {
+        "day": 5,
+        "port": "Fort Lauderdale",
+        "description": "Disembarkation"
+      }
+    ],
+    "sail_date": "2028-04-27",
+    "length_nights": 4,
+    "current_lowest_price": 2592,
+    "current_inside_price": 2592,
+    "current_oceanview_price": 2792,
+    "current_verandah_price": 3232,
+    "current_concierge_price": 6960,
+    "sailing_score": 90,
+    "is_featured": false,
+    "notes": "Sourced from Disney Cruise Line via Apify dataset 5cndjWmSaojfB4YQ6",
+    "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WB0029/4-Night-Bahamian-Cruise-from-Fort-Lauderdale/2028-04-27-Disney-Believe",
+    "created_at": "2026-05-04T00:00:00Z",
+    "updated_at": "2026-12-24T20:32:32.835Z",
     "region": "bahamas"
   },
   {
@@ -31702,6 +33059,53 @@
     "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WW0654/4-Night-Bahamian-Cruise-from-Port-Canaveral/2028-05-01-Disney-Wish",
     "created_at": "2026-05-04T00:00:00Z",
     "updated_at": "2026-12-24T20:32:32.834Z",
+    "region": "bahamas"
+  },
+  {
+    "id": "sailing-WB0030",
+    "ship_id": "ship-0009",
+    "departure_port_id": "port-0011",
+    "itinerary_name": "5-Night Bahamian Cruise from Fort Lauderdale",
+    "itinerary_details": [
+      {
+        "day": 1,
+        "port": "Fort Lauderdale",
+        "description": "Embarkation"
+      },
+      {
+        "day": 2,
+        "port": "Disney Castaway Cay",
+        "description": "Port of call"
+      },
+      {
+        "day": 3,
+        "port": "Disney Lookout Cay at Lighthouse Point",
+        "description": "Port of call"
+      },
+      {
+        "day": 4,
+        "port": "Nassau, Bahamas",
+        "description": "Port of call"
+      },
+      {
+        "day": 6,
+        "port": "Fort Lauderdale",
+        "description": "Disembarkation"
+      }
+    ],
+    "sail_date": "2028-05-01",
+    "length_nights": 5,
+    "current_lowest_price": 3330,
+    "current_inside_price": 3330,
+    "current_oceanview_price": 3660,
+    "current_verandah_price": 4220,
+    "current_concierge_price": 8820,
+    "sailing_score": 89,
+    "is_featured": false,
+    "notes": "Sourced from Disney Cruise Line via Apify dataset 5cndjWmSaojfB4YQ6",
+    "disney_booking_url": "https://disneycruise.disney.go.com/en-us/cruises-destinations/list/WB0030/5-Night-Bahamian-Cruise-from-Fort-Lauderdale/2028-05-01-Disney-Believe",
+    "created_at": "2026-05-04T00:00:00Z",
+    "updated_at": "2026-12-24T20:32:32.835Z",
     "region": "bahamas"
   },
   {
