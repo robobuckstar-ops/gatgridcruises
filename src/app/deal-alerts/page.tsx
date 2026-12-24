@@ -73,7 +73,7 @@ export default function DealAlertsPage() {
           </div>
 
           <p className="mt-4 text-blue-300 text-sm">
-            Join thousands of Disney cruise fans who never pay full price.
+            Join Disney cruise fans who never pay full price.
           </p>
         </div>
       </section>
