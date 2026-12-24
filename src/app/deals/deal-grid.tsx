@@ -5,7 +5,6 @@ import type { Sailing, Ship, Port } from '@/types/database'
 import { SailingCard } from '@/components/ui/sailing-card'
 import { GuestCountSelector } from '@/components/ui/guest-count-selector'
 import { Search, SlidersHorizontal, X, Bell, ArrowRight } from 'lucide-react'
-import { calculateDealScore } from '@/lib/deal-score'
 import Link from 'next/link'
 import { ReportIssueForm } from '@/components/ui/report-issue-form'
 import { PRICES_LAST_UPDATED } from '@/lib/constants'
@@ -14,6 +13,10 @@ import { GuestQuotePrompt } from '@/components/ui/guest-quote-prompt'
 
 type SortOption = 'score' | 'price_asc' | 'price_desc' | 'price_per_night' | 'date' | 'duration' | 'drop'
 type SailingWithDrop = Sailing & { percentBelow: number }
+
+function farePerNight(s: Sailing): number {
+  return s.length_nights > 0 ? s.current_lowest_price / s.length_nights : Number.MAX_SAFE_INTEGER
+}
 
 interface DealGridProps {
   sailings: SailingWithDrop[]
@@ -31,12 +34,18 @@ export function DealGrid({ sailings, ships, ports, lastUpdated }: DealGridProps)
   const [minScore, setMinScore] = useState(0)
   const [maxPrice, setMaxPrice] = useState(0)
   const [privateIsland, setPrivateIsland] = useState(false)
-  const [sortBy, setSortBy] = useState<SortOption>('score')
+  // Default to the soonest sail date. "Best Deal Score" ranks by fare per
+  // night, which puts one region's sailings at the top of the whole list.
+  const [sortBy, setSortBy] = useState<SortOption>('date')
   const [showFilters, setShowFilters] = useState(false)
   const [guestCount, setGuestCount] = useState(2)
   const [specialRates, setSpecialRates] = useState<string[]>([])
 
   const lengthOptions = [3, 4, 5, 7]
+
+  // "Biggest Price Drop" needs real price history. Hide the option until
+  // at least one sailing has a real drop to sort by.
+  const hasPriceDrops = useMemo(() => sailings.some(s => s.percentBelow > 0), [sailings])
 
   const SPECIAL_RATE_OPTIONS = [
     { id: 'florida', label: '🌴 FL Resident' },
@@ -89,9 +98,9 @@ export function DealGrid({ sailings, ships, ports, lastUpdated }: DealGridProps)
       })
     }
 
-    // Score filter — uses the same dynamic calculation shown on each card
+    // Score filter: the stored score, which comes from the fare per person, per night
     if (minScore > 0) {
-      results = results.filter(s => calculateDealScore(s, s.price_snapshots).score >= minScore)
+      results = results.filter(s => (s.sailing_score ?? 0) >= minScore)
     }
 
     if (maxPrice > 0) {
@@ -109,8 +118,12 @@ export function DealGrid({ sailings, ships, ports, lastUpdated }: DealGridProps)
 
     switch (sortBy) {
       case 'score':
+        // Stored score (fare per person, per night). Ties go to the lower
+        // fare per night, then the earlier sail date.
         results.sort((a, b) =>
-          calculateDealScore(b, b.price_snapshots).score - calculateDealScore(a, a.price_snapshots).score
+          (b.sailing_score ?? 0) - (a.sailing_score ?? 0) ||
+          farePerNight(a) - farePerNight(b) ||
+          a.sail_date.localeCompare(b.sail_date)
         )
         break
       case 'price_asc':
@@ -258,13 +271,13 @@ export function DealGrid({ sailings, ships, ports, lastUpdated }: DealGridProps)
               onChange={e => setSortBy(e.target.value as SortOption)}
               className="px-3 py-2.5 border border-slate-300 rounded-lg text-sm bg-white focus:outline-none focus:ring-2 focus:ring-blue-200"
             >
+              <option value="date">Sail Date</option>
               <option value="score">Best Deal Score</option>
               <option value="price_per_night">$/Person/Night</option>
               <option value="price_asc">Price: Low → High</option>
               <option value="price_desc">Price: High → Low</option>
               <option value="duration">Duration</option>
-              <option value="date">Sail Date</option>
-              <option value="drop">Biggest Price Drop</option>
+              {hasPriceDrops && <option value="drop">Biggest Price Drop</option>}
             </select>
           </div>
         </div>
@@ -359,6 +372,9 @@ export function DealGrid({ sailings, ships, ports, lastUpdated }: DealGridProps)
                   aria-label={`Minimum deal score: ${minScore || 'Any'}`}
                   className="w-full accent-[#1E3A5F]"
                 />
+                <p className="mt-1 text-xs text-slate-500">
+                  The score comes from the fare per person, per night. A higher score means a lower fare per night.
+                </p>
               </div>
               <div>
                 <label htmlFor="deal-max-price" className="block text-sm font-semibold text-slate-700 mb-2">
