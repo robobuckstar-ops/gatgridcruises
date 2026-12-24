@@ -210,10 +210,10 @@ export default function AlertsPage() {
             Deal Alerts
           </h1>
           <p className="text-blue-200 text-lg max-w-xl mx-auto leading-relaxed">
-            Tell us what you're looking for. We'll watch thousands of Disney cruise sailings and email you the moment a deal appears.
+            Tell us what you're looking for. We'll watch hundreds of Disney cruise sailings and email you when a deal appears.
           </p>
           <div className="flex flex-wrap justify-center gap-6 mt-6 text-sm text-blue-300">
-            <span className="flex items-center gap-1.5"><Check className="w-4 h-4 text-[#D4AF37]" /> Prices watched daily</span>
+            <span className="flex items-center gap-1.5"><Check className="w-4 h-4 text-[#D4AF37]" /> Hundreds of sailings tracked</span>
             <span className="flex items-center gap-1.5"><Check className="w-4 h-4 text-[#D4AF37]" /> Instant email alerts</span>
             <span className="flex items-center gap-1.5"><Check className="w-4 h-4 text-[#D4AF37]" /> Unsubscribe anytime</span>
           </div>
