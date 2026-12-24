@@ -122,25 +122,44 @@ export function isBookableSailing(
 }
 
 /**
- * The freshest `updated_at` in the catalog, formatted for display, so the
- * "fares last verified" line always reflects the real data date instead of a
- * hardcoded string. Falls back to the PRICES_LAST_UPDATED constant if the data
- * carries no usable timestamp.
+ * When the fares on show were last checked, formatted for display, so the
+ * "fares last verified" line always reflects the real data dates instead of a
+ * hardcoded string.
+ *
+ * Normally that is one date: the freshest `updated_at` in the catalog. A
+ * partial refresh can leave some still-bookable rows on an older snapshot, and
+ * then this returns the honest range ("between <oldest> and <newest>") rather
+ * than implying every fare was checked on the newest date. Falls back to the
+ * PRICES_LAST_UPDATED constant if the data carries no usable timestamp.
  */
 export function getCatalogLastUpdated(): string {
-  let max = ''
+  const today = getTodayInChicago()
+  let newest = ''
+  let oldestOnShow = ''
   for (const s of rawSailings) {
     const u = typeof s.updated_at === 'string' ? s.updated_at : ''
-    if (u > max) max = u
+    if (!u) continue
+    if (u > newest) newest = u
+    // Only rows a visitor can still see count toward the oldest date.
+    if (isBookableSailing(s, today) && (!oldestOnShow || u < oldestOnShow)) oldestOnShow = u
   }
-  const d = max ? new Date(max) : null
-  if (!d || Number.isNaN(d.getTime())) return PRICES_LAST_UPDATED
-  return d.toLocaleDateString('en-US', {
-    year: 'numeric',
-    month: 'long',
-    day: 'numeric',
-    timeZone: 'America/Chicago',
-  })
+
+  const format = (iso: string): string => {
+    const d = iso ? new Date(iso) : null
+    if (!d || Number.isNaN(d.getTime())) return ''
+    return d.toLocaleDateString('en-US', {
+      year: 'numeric',
+      month: 'long',
+      day: 'numeric',
+      timeZone: 'America/Chicago',
+    })
+  }
+
+  const newestLabel = format(newest)
+  if (!newestLabel) return PRICES_LAST_UPDATED
+  const oldestLabel = format(oldestOnShow)
+  if (oldestLabel && oldestLabel !== newestLabel) return `between ${oldestLabel} and ${newestLabel}`
+  return newestLabel
 }
 
 // Sailings
