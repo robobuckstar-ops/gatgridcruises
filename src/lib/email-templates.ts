@@ -355,10 +355,10 @@ export function BOOKING_CONFIRMED(details: BookingDetails): string {
     </div>` : ''}
     <h3 style="margin:0 0 10px;color:#1E3A5F;font-family:Georgia,serif;font-size:16px;">What to Do Next</h3>
     <ol style="margin:0 0 20px;padding-left:20px;color:#334155;font-size:14px;line-height:1.8;">
-      <li>Set up your Disney Cruise Line online account at dcl.com</li>
-      <li>Book Palo/Remy dining (opens 75–120 days before sailing)</li>
+      <li>Set up your Disney Cruise Line online account at DisneyCruise.com</li>
+      <li>Book Palo/Remy dining (opens 75 to 123 days before sailing, depending on your Castaway Club level; earlier for Concierge)</li>
       <li>Reserve port adventures / shore excursions</li>
-      <li>Complete DCL online check-in (available up to 75 days out)</li>
+      <li>Complete Disney online check-in the day it opens (30 to 40 days before sailing, depending on your Castaway Club level and stateroom)</li>
       <li>Download the Disney Cruise Line Navigator app</li>
     </ol>
     <div style="background-color:#FEF9EC;border:1px solid #D4AF37;border-radius:8px;padding:16px;margin-bottom:20px;">
@@ -393,8 +393,8 @@ export function MAGIC_LINK_EMAIL(name: string, magicLinkUrl: string, bookingRef?
 export function REMINDER_90_DAYS(name: string, shipName: string, sailDate: string, bookingRef: string): string {
   const items: [string, string][] = [
     ['Book Shore Excursions', "Reserve through Disney Cruise Line or compare prices with independent operators for big savings."],
-    ['Reserve Palo / Remy', "If you haven't already, specialty restaurant reservations open now (75 days for most guests)."],
-    ['Start Online Check-In', "DCL online check-in is available up to 75 days before sailing — earlier check-in means better port arrival times."],
+    ['Reserve Palo / Remy', "Specialty restaurant reservations open 75 days before sailing for first-time guests and 90 to 123 days before for Castaway Club members."],
+    ['Plan for Online Check-In', "Disney online check-in opens 30 to 40 days before sailing, depending on your Castaway Club level and stateroom. Checking in the day it opens means better port arrival times."],
     ['Download DCL Navigator App', "Available on iOS and Android — use it for dining, activities, and onboard chat."],
     ['Join a Fish Extender Group', "Search Facebook for your sailing's FE group to connect with fellow guests."],
   ]
