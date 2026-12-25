@@ -55,7 +55,7 @@ const COMPARISON_ROWS = [
   },
   {
     factor: 'Booking Window',
-    dcl: 'Opens during your online check-in window (75–120 days out depending on category)',
+    dcl: 'Opens with your activity booking window (75 to 123 days out depending on Castaway Club level, earlier for Concierge)',
     direct: 'Book anytime — often available up to departure day',
     winner: 'direct',
   },
