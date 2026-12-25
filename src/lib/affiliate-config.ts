@@ -140,7 +140,9 @@ export const TRAVEL_AFFILIATES: Record<string, {
     // affiliateId: 'YOUR_SKYSCANNER_ID',
   },
   booking: {
-    baseUrl: 'https://www.booking.com/hotel',
+    // Hotel links use Booking.com's search page (/searchresults.html?ss=<hotel name>).
+    // The old /hotel/<slug> form opened Booking.com's "Page Not Found".
+    baseUrl: 'https://www.booking.com',
     // TODO: Replace with real Booking.com affiliate ID
     // affiliateParam: 'aid',
     // affiliateId: 'YOUR_BOOKING_ID',
