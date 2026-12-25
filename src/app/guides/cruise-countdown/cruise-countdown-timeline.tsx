@@ -252,9 +252,9 @@ const phases: Phase[] = [
       {
         id: 'online-checkin',
         icon: CheckCircle2,
-        title: 'Online Check-In Opens (~40 Days Out)',
+        title: 'Online Check-In Opens (30 to 40 Days Out)',
         description:
-          "Online check-in opens approximately 40 days before sailing for most guests. Complete it IMMEDIATELY — earlier completion earns you the earliest port arrival window, which means 2–3 hours more ship time than late-arrivers.",
+          "Online check-in opens 30 days before sailing for first-time guests, 33 to 40 days before for Castaway Club members, and 40 days before for Concierge guests. Complete it IMMEDIATELY — earlier completion earns you the earliest port arrival window, which means 2–3 hours more ship time than late-arrivers.",
         proTip:
           "Scan all required documents (passports, credit card) and upload them to your Disney account BEFORE check-in opens. This lets you complete the whole process in under 5 minutes the moment midnight hits.",
         midnightET: true,
@@ -639,6 +639,7 @@ const castawayTiers = [
     minCruises: 0,
     maxCruises: 0,
     bookingDays: 75,
+    checkInDays: 30,
     icon: '⭐',
     colorClass: 'text-gray-700',
     bg: 'bg-gray-100',
@@ -651,6 +652,7 @@ const castawayTiers = [
     minCruises: 1,
     maxCruises: 4,
     bookingDays: 90,
+    checkInDays: 33,
     icon: '🥈',
     colorClass: 'text-slate-700',
     bg: 'bg-slate-100',
@@ -663,6 +665,7 @@ const castawayTiers = [
     minCruises: 5,
     maxCruises: 9,
     bookingDays: 105,
+    checkInDays: 35,
     icon: '🥇',
     colorClass: 'text-yellow-700',
     bg: 'bg-yellow-100',
@@ -675,6 +678,7 @@ const castawayTiers = [
     minCruises: 10,
     maxCruises: 24,
     bookingDays: 120,
+    checkInDays: 38,
     icon: '💎',
     colorClass: 'text-[#162d4a]',
     bg: 'bg-[#1E3A5F]/20',
@@ -687,6 +691,7 @@ const castawayTiers = [
     minCruises: 25,
     maxCruises: Infinity,
     bookingDays: 123,
+    checkInDays: 40,
     icon: '🦪',
     colorClass: 'text-purple-700',
     bg: 'bg-purple-100',
@@ -893,8 +898,11 @@ export function CruiseCountdownTimeline() {
                         <span className="font-semibold">(midnight ET)</span>
                       </p>
                       <p className={`text-sm ${currentTier.colorClass}`}>
-                        ⏰ <strong>~40 days</strong> before sailing — online check-in{' '}
+                        ⏰ <strong>{currentTier.checkInDays} days</strong> before sailing — online check-in{' '}
                         <span className="font-semibold">(midnight ET)</span>
+                      </p>
+                      <p className={`text-xs ${currentTier.colorClass}`}>
+                        Sailing Concierge? Online check-in opens 40 days before sailing at any Castaway Club level.
                       </p>
                     </div>
                   </div>
