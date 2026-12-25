@@ -15,14 +15,14 @@ export const metadata: Metadata = {
     'Find flights to your Disney cruise departure port, with arrival-day recommendations, airport-to-terminal distances, and links to compare fares.',
   openGraph: {
     title: 'Flight Finder — Find Flights to Your Cruise Port',
-    description: 'Find the best flights to your Disney cruise departure port. Arrival time recommendations and booking links.',
+    description: 'Plan flights to your Disney cruise departure port. Arrival time recommendations and live search links.',
     url: 'https://gatgridcruises.com/tools/flights',
     images: [{ url: 'https://gatgridcruises.com/og-image.png', width: 1200, height: 630, alt: 'GatGridCruises' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Flight Finder — Disney Cruise Ports',
-    description: 'Find the best flights to your Disney cruise departure port with arrival time recommendations.',
+    description: 'Plan flights to your Disney cruise departure port with arrival time recommendations.',
     images: ['https://gatgridcruises.com/og-image.png'],
   },
 }
