@@ -5,6 +5,10 @@
 // runs this daily. Timing is tier-aware and every touchpoint is gated by a
 // per-booking "sent" checkbox so nothing ever double-fires.
 
+import { checkInBasis, checkInDays } from './checkin-window'
+
+export { checkInDays }
+
 export const BOOKINGS_TABLE = 'tblOrV5YCbhg0Lbcw'
 export const TOUCHPOINTS_TABLE = 'tbl264gZ3Pq5FxjUS'
 
@@ -20,6 +24,7 @@ export const BK = {
   commissionEstimated: 'fldc055RT4xllonhl',
   clientEmail: 'fldo5NBN0Vra8wgYj',
   castawayTier: 'fldaSGLS4BS7alE66',
+  stateroomCategory: 'fldHCyzsnnC8gtmhT',
   // Milestone "sent" flags
   welcomeSent: 'fldVwQzgzrv8mCywc',
   checkinSent: 'fld8c4r8GjX3MN8Ux',
@@ -38,18 +43,9 @@ export const TP = {
   contentPreview: 'fld0vS8vPerfo2DSH',
 } as const
 
-// 2026 Disney online check-in windows (days before sailing) by Castaway tier.
-const CHECKIN_DAYS: Record<string, number> = {
-  concierge: 40,
-  pearl: 40,
-  platinum: 38,
-  gold: 35,
-  silver: 33,
-  'first-time': 30,
-}
-export function checkInDays(tier: string): number {
-  return CHECKIN_DAYS[(tier || '').trim().toLowerCase()] ?? 30
-}
+// Disney online check-in windows live in ./checkin-window so the portal, these
+// emails and the public guide all use the same numbers. A Concierge stateroom
+// gets the Concierge window even when the Castaway Club level is lower.
 
 // ─── Date helpers (all date-only, UTC-noon anchored to dodge TZ off-by-one) ───
 
@@ -182,6 +178,8 @@ export function dueMilestones(fields: Fields, firstName: string, today: string):
   const ship = str(fields, BK.ship)
   const email = str(fields, BK.clientEmail)
   const tier = str(fields, BK.castawayTier)
+  const stateroomCategory = str(fields, BK.stateroomCategory)
+  const checkInWindowDays = checkInDays(tier, stateroomCategory)
 
   const daysToSail = sail ? daysBetween(today, sail) : NaN
   const daysSinceReturn = ret ? daysBetween(ret, today) : NaN
@@ -200,15 +198,16 @@ export function dueMilestones(fields: Fields, firstName: string, today: string):
     })
   }
 
-  // 2. Check-in reminder — the day the tier-based window opens.
-  if (email && sail && !flag(fields, BK.checkinSent) && daysToSail >= 0 && daysToSail <= checkInDays(tier)) {
-    const opensIso = addDaysIso(sail, -checkInDays(tier))
+  // 2. Check-in reminder — the day the window opens. The window comes from the
+  // Castaway Club level, or the Concierge window for a Concierge stateroom.
+  if (email && sail && !flag(fields, BK.checkinSent) && daysToSail >= 0 && daysToSail <= checkInWindowDays) {
+    const opensIso = addDaysIso(sail, -checkInWindowDays)
     out.push({
       key: 'checkin',
       audience: 'client',
       flagField: BK.checkinSent,
       touchpointName: 'Check-In Reminder',
-      triggerLabel: `Sailing -${checkInDays(tier)} (${tier || 'first-time'})`,
+      triggerLabel: `Sailing -${checkInWindowDays} (${checkInBasis(tier, stateroomCategory)})`,
       subject: 'Your online check-in window is open',
       html: checkinHtml(first, opensIso),
     })

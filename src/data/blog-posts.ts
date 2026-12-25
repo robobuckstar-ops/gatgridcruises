@@ -1619,7 +1619,7 @@ export const blogPosts: BlogPost[] = [
 <p>Disney requires you to select a Port Arrival Time before you board. Don't arrive at the port without one — you'll wait in a long standby line. PATs open 30 days before your sail date for most guests. Choose the earliest available window to maximize your first day aboard.</p>
 
 <h3>Specialty Dining Reservations</h3>
-<p>Palo (adults-only Italian), Remy (French fine dining), and other specialty restaurants require separate reservations and sell out well in advance. Booking windows open 75 days before sailing for most guests (120 days for Concierge). Mark this date and book the moment the window opens.</p>
+<p>Palo (adults-only Italian), Remy (French fine dining), and other specialty restaurants require separate reservations and sell out well in advance. Booking windows open 75 days before sailing for first-time guests, and earlier for Castaway Club members and Concierge guests. Mark this date and book the moment the window opens.</p>
 
 <h3>Online Check-In</h3>
 <p>Complete all guest documentation in the app before your sail date. Upload passport photos, enter travel documents, and add your credit card as your onboard payment method. Completing this in advance significantly speeds up your port arrival process.</p>
@@ -2052,7 +2052,7 @@ export const blogPosts: BlogPost[] = [
 <p>Disney Cruise Line is not a typical cruise line, and the playbook that works on Royal Caribbean, Carnival, or Norwegian misses on Disney almost entirely. First-timers often walk on board with the wrong expectations, and the same handful of questions come up again and again. We've narrowed the list of avoidable mistakes down to ten. Fix these before you sail and your first Disney cruise will feel meaningfully smoother.</p>
 
 <h2>Mistake 1: Missing the 75-Day Booking Window</h2>
-<p>This is the single most expensive mistake first-timers make. Disney opens specialty dining, spa, port adventures, and Castaway Cay cabana bookings at <strong>75 days before sailing</strong> for first-time cruisers (Castaway Club members get earlier windows — 90 days for Silver, 105 for Gold, 123 for Platinum). The most coveted experiences — Palo brunch, Remy dinner, family cabanas at Castaway Cay, parasailing — sell out within minutes of the window opening.</p>
+<p>This is the single most expensive mistake first-timers make. Disney opens specialty dining, spa, port adventures, and Castaway Cay cabana bookings at <strong>75 days before sailing</strong> for first-time cruisers (Castaway Club members get earlier windows — 90 days for Silver, 105 for Gold, 120 for Platinum, 123 for Pearl). The most coveted experiences — Palo brunch, Remy dinner, family cabanas at Castaway Cay, parasailing — sell out within minutes of the window opening.</p>
 <p><strong>How to avoid it:</strong> Set a calendar alert for the exact day your booking window opens. Be logged into the Disney Cruise Line site at midnight Eastern. Have your top three picks queued up in browser tabs. Treat it like buying concert tickets.</p>
 
 <h2>Mistake 2: Skipping the Sail Away Party for an Empty Cabin</h2>

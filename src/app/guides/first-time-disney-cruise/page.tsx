@@ -163,7 +163,7 @@ export default function FirstTimeDisneyCruisePage() {
               {
                 item: 'Palo (adults-only Italian restaurant)',
                 cost: '$45 per person',
-                note: 'Available on most ships. Book at 75-day mark for Platinum/Gold members, later for standard. Extremely popular — reserve ASAP.',
+                note: 'Available on most ships. Booking opens 75 days before sailing for first-time guests and 90 to 123 days before for Castaway Club members. Extremely popular — reserve ASAP.',
               },
               {
                 item: 'Remy / Enchanté (fine dining)',
@@ -236,8 +236,8 @@ export default function FirstTimeDisneyCruisePage() {
               },
               {
                 number: '2',
-                title: 'Complete Online Check-In at the 75-day mark',
-                body: "Online check-in opens 75 days before sailing for most guests. Complete it immediately to get the earliest PAT options. You'll also upload your passport photo and select dining times.",
+                title: 'Complete Online Check-In the day it opens',
+                body: "Online check-in opens 30 days before sailing for first-time guests, and 33 to 40 days before for Castaway Club members and Concierge guests. Complete it right away to get the earliest PAT options. You'll enter your travel document details, pick a Port Arrival Time and can register kids for the youth clubs.",
               },
               {
                 number: '3',
