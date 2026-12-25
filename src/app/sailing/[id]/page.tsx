@@ -113,7 +113,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const sailing = getSailingById(id)
   if (!sailing) return { title: 'Sailing Not Found' }
   const title = `${sailing.itinerary_name} — ${formatDate(sailing.sail_date)}`
-  const description = `${sailing.itinerary_name} on Disney ${sailing.ship?.name.replace('Disney ', '')}. Starting from ${formatPrice(sailing.current_lowest_price)}. Sailing Score: ${sailing.sailing_score}/100.`
+  const description = `${sailing.itinerary_name} on Disney ${sailing.ship?.name.replace('Disney ', '')}. Starting from ${formatPrice(sailing.current_lowest_price)} for 2 guests. Sailing Score: ${sailing.sailing_score}/100.`
   return {
     title,
     description,
@@ -347,7 +347,7 @@ export default async function SailingDetailPage({ params }: PageProps) {
                 ))}
               </div>
               <p className="text-xs text-slate-500 mt-3">
-                These are the fares from our last check, not live availability. &ldquo;No fare listed&rdquo; means Disney showed no price for that category at that check, which usually means it was sold out or not offered. We confirm the current fare and availability when you request a quote.
+                Fares are per stateroom for 2 guests, before taxes, fees and port expenses. These are the fares from our last check, not live availability. &ldquo;No fare listed&rdquo; means Disney showed no price for that category at that check, which usually means it was sold out or not offered. We confirm the current fare and availability when you request a quote.
               </p>
             </section>
 
