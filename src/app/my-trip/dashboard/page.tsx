@@ -25,6 +25,7 @@ import { OBCDisclaimer } from '@/components/ui/obc-disclaimer'
 import TravelerReadiness from '@/components/portal/TravelerReadiness'
 import Flights from '@/components/portal/Flights'
 import CalendarInvites from '@/components/portal/CalendarInvites'
+import { checkInDays, easternMidnightUtc } from '@/lib/checkin-window'
 
 // ─── Timezone Options ─────────────────────────────────────────────────────────
 
@@ -40,10 +41,11 @@ const TZ_OPTIONS = [
   { label: 'Australia East (AEST)', value: 'Australia/Sydney', abbr: 'AEST' },
 ]
 
-// Disney booking windows open at midnight EDT (UTC-4) for April–June 2026 dates.
-// Midnight EDT = 04:00 UTC. This converts that moment to the user's local timezone.
+// Disney booking windows open at midnight Eastern. Eastern is UTC-4 in summer
+// and UTC-5 in winter, so the exact moment comes from easternMidnightUtc.
+// This converts that moment to the user's local timezone.
 function getMidnightETLocal(isoDate: string, localTz: string) {
-  const utc = new Date(`${isoDate}T04:00:00Z`)
+  const utc = easternMidnightUtc(isoDate)
 
   const time = new Intl.DateTimeFormat('en-US', {
     timeZone: localTz,
@@ -106,25 +108,19 @@ function formatSailingDateRange(startIso: string, endIso: string): string {
 function addDaysIso(date: Date, days: number): string {
   const d = new Date(date)
   d.setDate(d.getDate() + days)
-  return d.toISOString().slice(0, 10)
+  // Read the local calendar day. toISOString() would convert to UTC first,
+  // which lands on the day before for anyone east of UTC.
+  const y = d.getFullYear()
+  const m = String(d.getMonth() + 1).padStart(2, '0')
+  const day = String(d.getDate()).padStart(2, '0')
+  return `${y}-${m}-${day}`
 }
 
-// Disney online check-in opens a set number of days before sailing, based on the
-// guest's Castaway Club tier (widened for 2026). Falls back to the first-timer
-// window when the tier isn't recorded yet. Always confirm the exact date against
-// the Navigator app per booking.
-const CASTAWAY_CHECKIN_DAYS: Record<string, number> = {
-  concierge: 40,
-  pearl: 40,
-  platinum: 38,
-  gold: 35,
-  silver: 33,
-  'first-time': 30,
-}
-
-function castawayCheckInDays(tier: string): number {
-  return CASTAWAY_CHECKIN_DAYS[tier.trim().toLowerCase()] ?? 30
-}
+// Disney online check-in opens a set number of days before sailing. The window
+// comes from the guest's Castaway Club level, or the Concierge window when the
+// stateroom is Concierge (see @/lib/checkin-window). Falls back to the
+// first-timer window when the level isn't recorded yet. Always confirm the
+// exact date against the Navigator app per booking.
 
 function shortDateLabel(iso: string): string {
   const d = parseSailingDate(iso)
@@ -530,7 +526,7 @@ export default function DashboardPage() {
 
   const checklistItems: ChecklistItem[] = sailingDate
     ? (() => {
-        const checkInIso = addDaysIso(sailingDate, -castawayCheckInDays(booking.castawayTier))
+        const checkInIso = addDaysIso(sailingDate, -checkInDays(booking.castawayTier, booking.stateroomCategory))
         const finalPrepIso = addDaysIso(sailingDate, -7)
         const daysToSail = Math.ceil((sailingDate.getTime() - Date.now()) / 86_400_000)
         return [
@@ -613,7 +609,7 @@ export default function DashboardPage() {
   const reminders: Reminder[] = sailingDate
     ? [
         {
-          isoDate: addDaysIso(sailingDate, -castawayCheckInDays(booking.castawayTier)),
+          isoDate: addDaysIso(sailingDate, -checkInDays(booking.castawayTier, booking.stateroomCategory)),
           label: 'Online check-in opens',
           isMidnightET: isDisney,
           priority: 'high',
@@ -898,7 +894,7 @@ export default function DashboardPage() {
           sailingIso={booking.sailingDate}
           returnIso={booking.returnDate}
           checkInIso={
-            sailingDate ? addDaysIso(sailingDate, -castawayCheckInDays(booking.castawayTier)) : ''
+            sailingDate ? addDaysIso(sailingDate, -checkInDays(booking.castawayTier, booking.stateroomCategory)) : ''
           }
           shipLabel={booking.ship}
           itinerary={booking.itinerary}
