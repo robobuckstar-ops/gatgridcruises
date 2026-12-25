@@ -120,10 +120,10 @@ const timelineSteps = [
   },
   {
     icon: CheckCircle,
-    label: '30 Days Out',
+    label: '30 to 40 Days Out',
     title: 'Online Check-In Walkthrough',
     description:
-      'Online check-in opens 30 days before sailing. We walk you through every screen — port arrival time selection, travel documents, credit card setup — so boarding day is effortless.',
+      'Online check-in opens 30 to 40 days before sailing, depending on your Castaway Club level and stateroom. We walk you through every screen — port arrival time selection, travel documents, credit card setup — so boarding day is effortless.',
   },
   {
     icon: Anchor,
