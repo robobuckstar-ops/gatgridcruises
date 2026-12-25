@@ -159,7 +159,7 @@ export function CompareTool({ sailings }: CompareToolProps) {
                             {sailing.ship?.name} • {sailing.itinerary_name}
                           </div>
                           <div className="text-xs text-slate-600 mt-1">
-                            {formatDate(sailing.sail_date)} • {sailing.length_nights}N • {formatPrice(sailing.current_lowest_price)}
+                            {formatDate(sailing.sail_date)} • {sailing.length_nights}N • {formatPrice(sailing.current_lowest_price)} for 2
                           </div>
                         </button>
                       ))}
@@ -214,7 +214,7 @@ export function CompareTool({ sailings }: CompareToolProps) {
                     <p className="text-sm text-slate-600 mb-4">{sailing.itinerary_name}</p>
                     <div className="space-y-3">
                       <div>
-                        <p className="text-xs text-slate-600 uppercase font-semibold">Lowest Price</p>
+                        <p className="text-xs text-slate-600 uppercase font-semibold">Lowest fare, 2 guests</p>
                         <p className="font-fraunces text-2xl font-bold text-[#1E3A5F]">
                           {formatPrice(sailing.current_lowest_price)}
                         </p>
@@ -300,7 +300,11 @@ export function CompareTool({ sailings }: CompareToolProps) {
 
             {/* Cabin Price Comparison */}
             <div className="bg-slate-50 rounded-xl border border-slate-200 p-8">
-              <h3 className="font-fraunces text-2xl font-bold text-slate-900 mb-6">Cabin Category Pricing</h3>
+              <h3 className="font-fraunces text-2xl font-bold text-slate-900 mb-2">Cabin Category Pricing</h3>
+              <p className="text-sm text-slate-600 mb-6">
+                The large figure is the stateroom fare for 2 guests, before taxes, fees and port expenses.
+                The per person figure adds estimated port fees and gratuities.
+              </p>
 
               {/* Inside */}
               <div className="mb-8">
