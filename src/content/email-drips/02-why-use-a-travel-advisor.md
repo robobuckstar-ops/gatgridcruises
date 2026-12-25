@@ -58,7 +58,7 @@ can be worth real money.
 ### 3. Booking windows we already know cold.
 
 Adult dining, spa appointments, character meets, port adventures — they all
-open in waves based on your Castaway Club tier (60, 90, 105, or 120 days out).
+open in waves based on your Castaway Club tier (75, 90, 105, 120 or 123 days out).
 Miss the window for Palo Brunch and it'll be gone in an hour.
 
 We're at the keyboard at midnight Eastern when your window opens. You're
