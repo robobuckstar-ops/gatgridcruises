@@ -4,6 +4,7 @@ import { useState, useEffect } from 'react'
 import Link from 'next/link'
 import { getCurrentUser } from '@/lib/auth'
 import { Heart, TrendingDown, TrendingUp } from 'lucide-react'
+import { formatDate } from '@/lib/utils'
 
 interface WatchedSailing {
   id: string
@@ -138,7 +139,7 @@ export default function WatchlistPage() {
                         <div>
                           <span className="opacity-75">Departure:</span>
                           <p className="text-slate-900 font-medium">
-                            {new Date(sailing.date).toLocaleDateString()}
+                            {formatDate(sailing.date)}
                           </p>
                         </div>
                       </div>
