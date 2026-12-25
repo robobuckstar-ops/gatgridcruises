@@ -113,7 +113,7 @@ export default function FirstTimeDisneyCruiseTipsGuide() {
       number: 15,
       title: 'Shore Excursion Booking Window: Book Early',
       description:
-        'Excursions open for booking about 120 days before your cruise. Popular activities (dolphin encounters, zip-lines, all-day tours) book up fast. Check availability when booking opens and reserve immediately if interested.',
+        'Excursions open for booking 75 days before your cruise for first-time guests, and 90 to 123 days before for Castaway Club members. Popular activities (dolphin encounters, zip-lines, all-day tours) book up fast. Check availability when booking opens and reserve immediately if interested.',
     },
     {
       number: 16,
