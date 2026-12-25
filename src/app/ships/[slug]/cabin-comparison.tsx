@@ -137,7 +137,7 @@ export function CabinComparison({ shipSlug }: CabinComparisonProps) {
                     <p className={`font-fraunces text-xl font-bold ${cat.textColor}`}>
                       {formatPrice(startingPrices[cat.key] as number)}
                     </p>
-                    <p className="text-xs text-slate-600 mt-1">Lowest available</p>
+                    <p className="text-xs text-slate-600 mt-1">Lowest listed, for 2 guests</p>
                   </div>
                 ) : (
                   <p className="text-slate-500">Not available</p>
@@ -418,6 +418,7 @@ export function CabinComparison({ shipSlug }: CabinComparisonProps) {
                 <p className={`font-fraunces text-3xl font-bold ${cat.textColor}`}>
                   {formatPrice(startingPrices[cat.key] as number)}
                 </p>
+                <p className="text-xs text-slate-600 mt-1">Lowest listed, for 2 guests</p>
               </div>
             )}
 

@@ -154,7 +154,7 @@ export default function RestrictedStateroomDealsPage() {
           </Link>
         </div>
         <p className="text-sm text-slate-500 mb-6">
-          {candidates.length} sailings sorted by deal score, up to {MAX_PER_PORT} from each departure port. Inside category — the most common GTY tier.
+          {candidates.length} sailings sorted by deal score, up to {MAX_PER_PORT} from each departure port. Inside category — the most common GTY tier. Fares are before taxes, fees and port expenses.
         </p>
 
         {candidates.length > 0 ? (

@@ -194,6 +194,7 @@ export default function SailingsIndexPage() {
                           <span className="text-lg font-bold text-slate-900">
                             {formatPrice(sailing.current_lowest_price)}
                           </span>
+                          <span className="text-xs text-slate-500"> for 2 guests</span>
                         </div>
                         <span className="text-sm font-medium text-[#1E3A5F] group-hover:text-[#0a1628] transition-colors flex items-center gap-1">
                           Details <ArrowRight className="w-3.5 h-3.5" />
@@ -212,7 +213,8 @@ export default function SailingsIndexPage() {
       <section className="border-t border-slate-200 bg-slate-50">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-8 text-sm text-slate-600">
           <p className="mb-2">
-            <strong className="text-slate-900">About these listings.</strong> Request a
+            <strong className="text-slate-900">About these listings.</strong> Fares shown are the
+            lowest listed stateroom fare for 2 guests, before taxes, fees and port expenses. Request a
             quote for exact pricing with your group. We don&apos;t sell cruises directly — we help you
             research them and forward inquiries to a partner agency at no extra cost.
           </p>

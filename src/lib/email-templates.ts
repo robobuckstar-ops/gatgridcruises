@@ -64,6 +64,7 @@ export function weeklyDigestTemplate(data: {
           <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 8px;">
             <div>
               <span class="deal-price">${formatPrice(deal.current_lowest_price)}</span>
+              <span style="font-size: 12px; color: #64748B;">for 2 guests</span>
               <span class="deal-drop">↓ ${deal.percentBelow}% below avg</span>
             </div>
             <span class="score-badge">Score: ${deal.sailing_score}</span>
@@ -86,7 +87,7 @@ export function weeklyDigestTemplate(data: {
           <div class="deal-meta">
             Disney ${s.ship?.name?.replace('Disney ', '') || ''} · ${formatDate(s.sail_date)}
           </div>
-          <div class="deal-price" style="margin-top: 8px;">${formatPrice(s.current_lowest_price)}</div>
+          <div class="deal-price" style="margin-top: 8px;">${formatPrice(s.current_lowest_price)} <span style="font-size: 12px; font-weight: 400; color: #64748B;">for 2 guests</span></div>
         </div>
       `).join('')}
     </div>
@@ -541,7 +542,7 @@ export function welcomeEmail1(name: string, unsubToken: string, topDeals: TopDea
       <div class="deal-name">${d.name}</div>
       <div class="deal-meta">${d.ship} · ${d.sailDate} · ${d.nights} nights</div>
       <div>
-        <span class="deal-price">$${d.price.toLocaleString()}/person</span>
+        <span class="deal-price">$${d.price.toLocaleString()}</span> <span style="font-size: 12px; color: #64748B;">for 2 guests</span>
         ${d.percentBelow > 0 ? `<span class="drop-badge">↓ ${d.percentBelow}% below avg</span>` : ''}
       </div>
     </div>
@@ -671,8 +672,8 @@ export function dealAlertEmail(alert: PriceDropAlert, unsubToken: string): strin
       <div class="deal-meta">${alert.ship} · Departs ${alert.sailDate} · ${alert.nights} nights · from ${alert.departurePort}</div>
       <div style="margin-top: 12px; display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap;">
         <div>
-          <div style="font-size: 12px; color: #94A3B8; text-decoration: line-through;">Was $${alert.oldPrice.toLocaleString()}/person</div>
-          <div class="deal-price" style="font-size: 28px;">$${alert.newPrice.toLocaleString()}<span style="font-size: 14px; font-weight: 400; color: #64748B;">/person</span></div>
+          <div style="font-size: 12px; color: #94A3B8; text-decoration: line-through;">Was $${alert.oldPrice.toLocaleString()} for 2 guests</div>
+          <div class="deal-price" style="font-size: 28px;">$${alert.newPrice.toLocaleString()}<span style="font-size: 14px; font-weight: 400; color: #64748B;"> for 2 guests</span></div>
         </div>
         <div>
           <span class="drop-badge" style="font-size: 14px; padding: 4px 12px;">↓ ${alert.percentDrop}% drop · Save $${alert.savings.toLocaleString()}</span>

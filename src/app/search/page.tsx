@@ -144,7 +144,7 @@ export default function SearchPage() {
                               {formatPrice(sailing.current_lowest_price)}
                             </p>
                             <p className="text-xs text-slate-600 mt-1 font-inter">
-                              per person
+                              for 2 guests, before taxes and fees
                             </p>
                             {sailing.length_nights > 0 && (
                               <p className="text-xs text-emerald-600 font-semibold mt-1 font-inter">
