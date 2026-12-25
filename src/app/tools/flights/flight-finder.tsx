@@ -62,17 +62,6 @@ interface PortOption {
   airports: Airport[]
 }
 
-interface FlightResult {
-  id: string
-  airline: string
-  departureTime: string
-  arrivalTime: string
-  duration: string
-  stops: number
-  price: number
-  departureDate: string
-}
-
 // Every airport offered in the home-airport picker plus every airport listed as
 // "nearest" for a cruise port. A gap here used to fall through to a random
 // distance, which made the estimate change on every render.
@@ -180,88 +169,12 @@ function formatDuration(totalMinutes: number): string {
   return `${Math.floor(totalMinutes / 60)}h ${totalMinutes % 60}m`
 }
 
-// Stable pseudo-random in [0, 1). These are sample itineraries, but they must
-// not reshuffle on every render, and the times must agree with the durations.
-function seededUnit(seed: string): number {
-  let h = 2166136261
-  for (let i = 0; i < seed.length; i++) {
-    h ^= seed.charCodeAt(i)
-    h = Math.imul(h, 16777619)
-  }
-  return ((h >>> 0) % 10000) / 10000
-}
-
 // Parse a YYYY-MM-DD date as local midnight. `new Date('2026-08-19')` is parsed
 // as UTC, which lands on the previous evening in US time zones.
 function parseLocalDate(dateStr: string): Date {
   const [y, m, d] = dateStr.slice(0, 10).split('-').map(Number)
   if (!y || !m || !d) return new Date(dateStr)
   return new Date(y, m - 1, d)
-}
-
-const formatClock = (d: Date) =>
-  d.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', hour12: true })
-
-// Helper: Generate sample flight results
-function generateFlightResults(
-  homeAirport: string,
-  destAirport: string,
-  date: string
-): FlightResult[] {
-  const airlines = [
-    { name: 'Delta', code: 'DL' },
-    { name: 'United', code: 'UA' },
-    { name: 'American', code: 'AA' },
-    { name: 'Southwest', code: 'WN' },
-    { name: 'JetBlue', code: 'B6' },
-  ]
-
-  const distance = calculateAirportDistance(homeAirport, destAirport)
-  const baseFlightMinutes = estimateFlightMinutes(distance)
-
-  const results: FlightResult[] = []
-
-  // Generate 5 sample itineraries
-  for (let i = 0; i < 5; i++) {
-    const airline = airlines[i % airlines.length]
-    const stops = i < 3 ? 0 : 1 // Mix of nonstop and 1-stop
-    const jitter = seededUnit(`${homeAirport}-${destAirport}-${date}-${i}`)
-
-    // ±10 min of routing variance between carriers, plus the layover on 1-stops
-    const totalDuration =
-      baseFlightMinutes +
-      Math.round(jitter * 20) -
-      10 +
-      (stops > 0 ? CONNECTION_MINUTES : 0)
-
-    // Vary departure times across the day (6am, 8am, 11am, 2pm, 5pm)
-    const departureHours = [6, 8, 11, 14, 17]
-    const depHour = departureHours[i % departureHours.length]
-    const depMinute = Math.floor(jitter * 4) * 15
-
-    const depTime = parseLocalDate(date)
-    depTime.setHours(depHour, depMinute, 0, 0)
-
-    const arrTime = new Date(depTime.getTime() + totalDuration * 60000)
-    const dayOffset = arrTime.getDate() !== depTime.getDate() ? '+1' : ''
-
-    // Round trip estimate scaled by distance; nonstops carry a premium
-    const priceEstimate = 120 + distance * 0.22 + (stops === 0 ? 60 : 0)
-    const price = Math.max(129, Math.round((priceEstimate * (0.9 + jitter * 0.3)) / 5) * 5)
-
-    results.push({
-      id: `flight-${i}`,
-      airline: airline.name,
-      departureTime: formatClock(depTime),
-      arrivalTime: dayOffset ? `${formatClock(arrTime)} ${dayOffset}` : formatClock(arrTime),
-      duration: formatDuration(totalDuration),
-      stops,
-      price,
-      departureDate: date,
-    })
-  }
-
-  return results.sort((a, b) => a.price - b.price)
 }
 
 export function FlightFinder({
@@ -312,16 +225,6 @@ export function FlightFinder({
 
   const isReady = homeAirport.toUpperCase() && portForSearch && sailDate
 
-  // Generate flight results
-  const flights = useMemo(() => {
-    if (!isReady) return []
-    return generateFlightResults(
-      homeAirport.toUpperCase(),
-      nearestAirport?.code || 'MCO',
-      sailDate!
-    )
-  }, [homeAirport, nearestAirport, sailDate, isReady])
-
   // Calculate flight distance and recommendation
   const flightDistance = useMemo(() => {
     if (!isReady) return 0
@@ -333,11 +236,20 @@ export function FlightFinder({
 
   const shouldArriveEarly = flightDistance > 1000 || !nearestAirport
 
-  // Helper: Format date for Skyscanner URL
-  const formatDateForSkyscanner = (dateStr: string): string => {
-    const d = new Date(dateStr)
-    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
-  }
+  // Dates for the Skyscanner search link, read as local calendar days so the
+  // viewer's time zone cannot shift them.
+  // Skyscanner's search address is /transport/flights/<from>/<to>/<yymmdd>.
+  // (The old "?from=&to=&date=" form opened Skyscanner's "Page not found".)
+  const toSkyscannerDay = (d: Date): string =>
+    `${String(d.getFullYear()).slice(2)}${String(d.getMonth() + 1).padStart(2, '0')}${String(d.getDate()).padStart(2, '0')}`
+  const sailDay = sailDate ? parseLocalDate(sailDate) : null
+  const dayBeforeSailing = sailDay ? new Date(sailDay.getFullYear(), sailDay.getMonth(), sailDay.getDate() - 1) : null
+  const flightSearchHref = (day: Date | null): string =>
+    `/go/skyscanner/${homeAirport.toLowerCase()}/${(nearestAirport?.code || 'MCO').toLowerCase()}${
+      day ? `/${toSkyscannerDay(day)}` : ''
+    }`
+  const formatSearchDay = (day: Date | null): string =>
+    day ? day.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' }) : ''
 
   return (
     <div className="min-h-screen bg-gradient-to-b from-slate-50 to-white">
@@ -356,8 +268,8 @@ export function FlightFinder({
             </h1>
           </div>
           <p className="text-blue-200 max-w-2xl">
-            Find the best flights to your Disney cruise departure port. Get
-            arrival time recommendations and booking links.
+            Plan flights to your Disney cruise departure port. Get
+            arrival time recommendations and live search links.
           </p>
         </div>
       </div>
@@ -542,7 +454,7 @@ export function FlightFinder({
               </div>
             </div>
 
-            {/* Flight Search Results */}
+            {/* Live flight search */}
             <div>
               <h3
                 className="text-2xl font-bold mb-4 text-slate-900"
@@ -550,81 +462,32 @@ export function FlightFinder({
                   fontFamily: 'Fraunces',
                 }}
               >
-                Flight Results
+                Search Live Flights
               </h3>
               <div className="bg-white rounded-lg border border-slate-200 overflow-hidden">
-                <div className="p-6 border-b border-slate-200 bg-slate-50">
-                  <p className="text-sm font-semibold text-slate-700">
-                    ✈️ Flight results powered by Skyscanner
+                <div className="p-6">
+                  <p className="text-sm text-slate-700 mb-4">
+                    We don&apos;t list flight times or fares here, because they change by the minute.
+                    Search live flights from <strong>{homeAirport.toUpperCase()}</strong> to{' '}
+                    <strong>{nearestAirport?.code || 'MCO'}</strong> on Skyscanner.
                   </p>
-                </div>
-
-                <div className="divide-y divide-slate-200">
-                  {flights.map(flight => (
-                    <div key={flight.id} className="p-6 hover:bg-slate-50 transition">
-                      <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
-                        <div className="flex-1">
-                          <p className="font-semibold text-slate-900 mb-2">{flight.airline}</p>
-                          <div className="flex items-center gap-4">
-                            <div>
-                              <p
-                                className="text-lg font-bold"
-                                style={{ color: '#1E3A5F' }}
-                              >
-                                {flight.departureTime}
-                              </p>
-                              <p className="text-xs text-slate-500">Depart</p>
-                            </div>
-                            <div className="flex-1">
-                              <div className="flex items-center gap-2">
-                                <div className="flex-1 h-0.5 bg-slate-300" />
-                                <p className="text-xs font-semibold text-slate-600">
-                                  {flight.duration}
-                                </p>
-                                <div className="flex-1 h-0.5 bg-slate-300" />
-                              </div>
-                              <p className="text-center text-xs text-slate-500 mt-1">
-                                {flight.stops === 0 ? 'Nonstop' : `${flight.stops} stop`}
-                              </p>
-                            </div>
-                            <div>
-                              <p
-                                className="text-lg font-bold text-[#1E3A5F]"
-                              >
-                                {flight.arrivalTime}
-                              </p>
-                              <p className="text-xs text-slate-500">Arrive</p>
-                            </div>
-                          </div>
-                        </div>
-
-                        <div className="flex flex-col sm:flex-row sm:items-center gap-4 md:border-l md:border-slate-200 md:pl-6">
-                          <div className="text-right">
-                            <p
-                              className="text-2xl font-bold text-[#1E3A5F]"
-                            >
-                              ${flight.price}
-                            </p>
-                            <p className="text-xs text-slate-500">round trip</p>
-                          </div>
-                          <a
-                            href={`/go/skyscanner/search?from=${homeAirport.toUpperCase()}&to=${
-                              nearestAirport?.code || 'MCO'
-                            }&date=${formatDateForSkyscanner(flight.departureDate)}`}
-                            className="px-4 py-2 rounded font-semibold text-white bg-[#1E3A5F] flex items-center gap-2 whitespace-nowrap transition hover:bg-[#162d4a]"
-                          >
-                            Search <ArrowRight className="w-4 h-4" />
-                          </a>
-                        </div>
-                      </div>
-                    </div>
-                  ))}
+                  <div className="flex flex-col sm:flex-row gap-3">
+                    <a
+                      href={flightSearchHref(dayBeforeSailing)}
+                      className="px-4 py-3 rounded font-semibold text-white bg-[#1E3A5F] flex items-center justify-center gap-2 transition hover:bg-[#162d4a]"
+                    >
+                      Search {formatSearchDay(dayBeforeSailing)} (day before sailing) <ArrowRight className="w-4 h-4" />
+                    </a>
+                    <a
+                      href={flightSearchHref(sailDay)}
+                      className="px-4 py-3 rounded font-semibold text-[#1E3A5F] border border-[#1E3A5F] flex items-center justify-center gap-2 transition hover:bg-slate-50"
+                    >
+                      Search {formatSearchDay(sailDay)} (sail day) <ArrowRight className="w-4 h-4" />
+                    </a>
+                  </div>
                 </div>
 
                 <div className="p-6 bg-slate-50 border-t border-slate-200">
-                  <p className="text-xs text-slate-600 mb-3">
-                    <strong>Note:</strong> Prices shown are estimates. Click through to see live pricing on Skyscanner.
-                  </p>
                   <p className="text-xs text-slate-500">
                     <strong>FTC Disclosure:</strong> This page contains affiliate links to Skyscanner.
                   </p>
