@@ -23,10 +23,9 @@ export function GroupBrowser({ groups }: GroupBrowserProps) {
   const months = useMemo(() => {
     const uniqueMonths = Array.from(
       new Set(
-        groups.map(g => {
-          const date = new Date(g.sailing.sail_date)
-          return `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}`
-        })
+        // sail_date is a plain YYYY-MM-DD day; read the month from the text so the
+        // viewer's time zone cannot move a sailing on the 1st into the month before
+        groups.map(g => g.sailing.sail_date.slice(0, 7))
       )
     ).sort().reverse()
     return uniqueMonths
@@ -50,8 +49,7 @@ export function GroupBrowser({ groups }: GroupBrowserProps) {
 
       // Month filter
       if (selectedMonth !== 'all') {
-        const date = new Date(g.sailing.sail_date)
-        const monthStr = `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}`
+        const monthStr = g.sailing.sail_date.slice(0, 7)
         if (monthStr !== selectedMonth) return false
       }
 

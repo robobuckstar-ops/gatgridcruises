@@ -4,6 +4,7 @@ import { useState, useMemo } from 'react'
 import Link from 'next/link'
 import { Calendar, Clock, Tag } from 'lucide-react'
 import type { BlogPost } from '@/data/blog-posts'
+import { calendarDayTimeZone } from '@/lib/utils'
 
 const CATEGORIES = [
   { value: 'all', label: 'All' },
@@ -110,6 +111,7 @@ export function BlogList({ posts }: BlogListProps) {
                             year: 'numeric',
                             month: 'long',
                             day: 'numeric',
+                            ...calendarDayTimeZone(post.published_date),
                           })}
                         </time>
                       </div>

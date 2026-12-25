@@ -2,6 +2,7 @@
 
 import { useState, useMemo, useRef, useEffect } from 'react'
 import { ArrowRight, Plane, AlertCircle, Info, Bell, Check } from 'lucide-react'
+import { formatDate } from '@/lib/utils'
 
 const US_AIRPORTS = [
   { code: 'ATL', city: 'Atlanta, GA' },
@@ -477,7 +478,7 @@ export function FlightFinder({
               />
               {selectedSailingObj && (
                 <p className="text-xs text-slate-500 mt-2">
-                  Auto-filled from sailing: {new Date(selectedSailingObj.sailDate).toLocaleDateString()}
+                  Auto-filled from sailing: {formatDate(selectedSailingObj.sailDate)}
                 </p>
               )}
             </div>
