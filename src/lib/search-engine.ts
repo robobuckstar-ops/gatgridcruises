@@ -278,7 +278,9 @@ export function searchSailings(query: string, sailings: Sailing[]): Sailing[] {
   // Filter by month
   if (intent.month && intent.month.length > 0) {
     results = results.filter(s => {
-      const sailMonth = new Date(s.sail_date).getMonth() + 1
+      // sail_date is a plain YYYY-MM-DD day; read the month from the text so the
+      // viewer's time zone cannot move a sailing on the 1st into the month before
+      const sailMonth = Number(s.sail_date.slice(5, 7))
       return intent.month!.includes(sailMonth)
     })
   }

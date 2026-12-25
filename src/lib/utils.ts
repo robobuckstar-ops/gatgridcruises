@@ -23,11 +23,25 @@ export function formatPrice(price: number | null | undefined): string {
   }).format(price)
 }
 
+/**
+ * Sail dates and other calendar days are stored as plain `YYYY-MM-DD` text.
+ * `new Date('2027-01-03')` reads that as midnight UTC, so a browser west of
+ * UTC (every US time zone) would print the day before. For a date-only value
+ * we format on the UTC clock, so every visitor sees the stored calendar day.
+ * Full timestamps keep the viewer's own time zone.
+ */
+const DATE_ONLY = /^\d{4}-\d{2}-\d{2}$/
+
+export function calendarDayTimeZone(date: string): { timeZone?: 'UTC' } {
+  return DATE_ONLY.test(date) ? { timeZone: 'UTC' } : {}
+}
+
 export function formatDate(date: string): string {
   return new Date(date).toLocaleDateString('en-US', {
     month: 'short',
     day: 'numeric',
     year: 'numeric',
+    ...calendarDayTimeZone(date),
   })
 }
 
@@ -35,6 +49,7 @@ export function formatDateShort(date: string): string {
   return new Date(date).toLocaleDateString('en-US', {
     month: 'short',
     day: 'numeric',
+    ...calendarDayTimeZone(date),
   })
 }
 
