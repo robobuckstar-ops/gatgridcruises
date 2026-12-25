@@ -232,7 +232,7 @@ export default function SoloCruisingPage() {
           </h2>
           <p className="text-center text-slate-600 mb-12 font-inter">
             Short, lower-cost voyages that suit a first solo sailing. Fares shown are for the whole
-            stateroom — sailing solo, that&rsquo;s the figure you pay.
+            stateroom, before taxes, fees and port expenses — sailing solo, that&rsquo;s the fare you pay.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
