@@ -129,7 +129,7 @@ export function Footer() {
                 </li>
                 <li>
                   <Link href="/flight-deals" className="text-slate-600 hover:text-[#1E3A5F] transition-colors duration-200">
-                    Flight Deal Alerts
+                    Fare Alert How-To
                   </Link>
                 </li>
                 <li>
