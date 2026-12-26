@@ -8,53 +8,52 @@ import {
   Search,
   MapPin,
   Clock,
-  Check,
   ExternalLink,
+  ArrowRight,
 } from 'lucide-react'
-import { FlightDealsForm } from './flight-deals-form'
 
 export const metadata: Metadata = {
   alternates: { canonical: '/flight-deals' },
-  title: 'Flight Deal Alerts for Your Cruise — GatGrid Cruises',
+  title: 'Flight Tips and Free Fare Alerts for Your Cruise — GatGrid Cruises',
   description:
-    "Get notified the moment Southwest releases flights or runs a promo matching your cruise dates. Free flight deal alerts to MCO, MIA and FLL for cruisers.",
+    'How to find a good flight to your cruise port: set a free fare alert in Google Flights, compare nearby airports and add bag fees before you book.',
   openGraph: {
-    title: 'Never Miss a Flight Deal for Your Cruise',
+    title: 'Find a Better Flight to Your Cruise',
     description:
-      "Free alerts when Southwest opens new dates or drops fares to your cruise port. Stop refreshing the booking page — we'll email you.",
+      'Set a free fare alert for your route, compare nearby airports and add bag fees before you book. Flight tips for cruisers.',
     url: 'https://gatgridcruises.com/flight-deals',
     images: [
       {
         url: 'https://gatgridcruises.com/og-image.png',
         width: 1200,
         height: 630,
-        alt: 'GatGridCruises Flight Deal Alerts',
+        alt: 'GatGridCruises flight tips',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Flight Deal Alerts for Cruisers',
-    description: 'Get notified when Southwest releases flights or promos matching your cruise dates.',
+    title: 'Flight Tips for Cruisers',
+    description: 'How to set a free fare alert and find a good flight to your cruise port.',
     images: ['https://gatgridcruises.com/og-image.png'],
   },
 }
 
 const HOW_IT_WORKS = [
   {
-    icon: Calendar,
-    title: 'Tell us your cruise window',
-    desc: "Drop your sail month, departure city, and which Florida cruise port you're flying into. Takes 30 seconds.",
-  },
-  {
     icon: Search,
-    title: 'We watch Southwest for you',
-    desc: "Southwest opens its schedule in chunks (typically 6 months out). We monitor every release and every promo so you don't have to set a calendar reminder.",
+    title: 'Search your route in Google Flights',
+    desc: 'Enter your home airport, the airport near your cruise port and your dates. Aim to land the day before you sail.',
   },
   {
     icon: Bell,
-    title: 'You get a heads-up email',
-    desc: 'The moment your dates open or a sale lands matching your route, we email you with the fare and a direct booking link. No spam, no hype.',
+    title: 'Turn on Track prices',
+    desc: 'Sign in to Google and switch on Track prices for that search. Google emails you when the fare for your route changes. It is free.',
+  },
+  {
+    icon: Calendar,
+    title: 'Check Southwest too',
+    desc: "Search the same dates on Southwest's site and compare the total with bags. If your dates are not on sale yet, look again in a few weeks.",
   },
 ]
 
@@ -71,7 +70,7 @@ const FLIGHT_TIPS = [
   },
   {
     title: 'Check MCO, MIA, AND FLL',
-    desc: 'For Port Canaveral, MCO is closest, but FLL is sometimes $200+ cheaper and only 3 hours by shuttle. We track all three for Florida cruises.',
+    desc: 'For Port Canaveral, MCO is closest, but FLL is sometimes $200+ cheaper and only 3 hours by shuttle. Compare all three before you book.',
     icon: MapPin,
   },
   {
@@ -80,8 +79,8 @@ const FLIGHT_TIPS = [
     icon: Calendar,
   },
   {
-    title: 'Watch the Southwest calendar',
-    desc: 'Southwest releases ~6 months at a time. The cheapest fares are gone within 48 hours of a new schedule open. Our alerts catch the release the moment it happens.',
+    title: 'Check how far out Southwest is selling',
+    desc: "Southwest used to sell flights only about six months ahead. In 2026 it has been selling 10 months or more ahead. Search your dates on Southwest's site to see if they are on sale yet.",
     icon: Bell,
   },
   {
@@ -94,7 +93,7 @@ const FLIGHT_TIPS = [
 const FLIGHT_RESOURCES = [
   {
     name: 'Southwest Airlines',
-    desc: "Cruisers' favorite — bags fly free, no change fees, easy rebook on price drops.",
+    desc: 'Flies to Orlando, Fort Lauderdale and other cruise gateways. Checked bags now cost extra on most fares, so compare the total.',
     href: 'https://www.southwest.com/',
   },
   {
@@ -129,21 +128,37 @@ export default function FlightDealsPage() {
             <div className="flex justify-center mb-5">
               <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/20 text-[#D4AF37] text-sm font-semibold">
                 <Plane className="w-4 h-4" aria-hidden="true" />
-                Free · No spam · Built for cruisers
+                Free tools · Built for cruisers
               </span>
             </div>
 
             <h1 className="font-fraunces text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight">
-              Never Miss a Flight Deal for Your Cruise
+              Find a Better Flight to Your Cruise
             </h1>
 
             <p className="text-lg md:text-xl text-blue-200 max-w-2xl mx-auto leading-relaxed">
-              Southwest releases flights in chunks and runs flash sales constantly. We watch the schedule for you and email you the second a deal matches your cruise window.
+              Fares change often. Here is how to set a free fare alert for your route, plus tips for flying to your cruise port.
             </p>
           </div>
 
-          <div className="max-w-2xl mx-auto">
-            <FlightDealsForm dark />
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
+            <Link
+              href="/flights"
+              className="inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-[#D4AF37] text-[#0a1628] font-bold text-sm rounded-lg hover:bg-yellow-300 transition-colors"
+            >
+              <Plane className="w-4 h-4" aria-hidden="true" />
+              Build My Flight Search
+              <ArrowRight className="w-4 h-4" aria-hidden="true" />
+            </Link>
+            <a
+              href="https://www.google.com/flights"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 px-6 py-3.5 border border-white/30 text-white font-semibold text-sm rounded-lg hover:bg-white/10 transition-colors"
+            >
+              Open Google Flights
+              <ExternalLink className="w-4 h-4" aria-hidden="true" />
+            </a>
           </div>
         </div>
       </section>
@@ -152,10 +167,10 @@ export default function FlightDealsPage() {
       <section className="bg-white py-16 md:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <h2 className="font-fraunces text-3xl md:text-4xl font-bold text-slate-900 text-center mb-4">
-            How flight deal alerts work
+            How to set a free fare alert
           </h2>
           <p className="text-center text-slate-600 mb-12 max-w-xl mx-auto">
-            Southwest pricing isn&apos;t random — but it does require timing. We do the watching so you can focus on packing.
+            Google Flights watches the fare for you at no cost. It takes about two minutes to set up.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -183,7 +198,7 @@ export default function FlightDealsPage() {
               6 ways to find cheap flights to your cruise port
             </h2>
             <p className="text-slate-600 max-w-2xl mx-auto">
-              Our subscribers consistently fly to Florida cruises for $150–$250 round trip per person. Here&apos;s the playbook.
+              Six things that help cruisers find a better fare.
             </p>
           </div>
 
@@ -208,10 +223,10 @@ export default function FlightDealsPage() {
       <section className="bg-white py-16 md:py-20">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           <h2 className="font-fraunces text-3xl md:text-4xl font-bold text-slate-900 text-center mb-4">
-            Where we look for deals
+            Where to look for deals
           </h2>
           <p className="text-center text-slate-600 mb-10 max-w-xl mx-auto">
-            Bookmark these. We monitor all of them — but if you want to do your own homework, start here.
+            Bookmark these and compare before you book.
           </p>
 
           <div className="space-y-3">
@@ -241,26 +256,30 @@ export default function FlightDealsPage() {
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 text-center">
           <Plane className="w-10 h-10 text-[#D4AF37] mx-auto mb-4" aria-hidden="true" />
           <h2 className="font-fraunces text-3xl md:text-4xl font-bold text-white mb-4">
-            Set it and forget it
+            Ready to search?
           </h2>
           <p className="text-blue-200 mb-8 max-w-xl mx-auto">
-            Tell us your route once. We&apos;ll email you when Southwest opens dates or drops a fare matching your cruise window — usually weeks before everyone else notices.
+            Build a flight search with your dates and airports filled in, then turn on price tracking for your route.
           </p>
 
-          <div className="max-w-2xl mx-auto">
-            <FlightDealsForm dark />
-          </div>
-
-          <div className="mt-8 flex flex-wrap items-center justify-center gap-4 text-blue-300 text-sm">
-            <span className="flex items-center gap-1.5">
-              <Check className="w-4 h-4" aria-hidden="true" /> Free forever
-            </span>
-            <span className="flex items-center gap-1.5">
-              <Check className="w-4 h-4" aria-hidden="true" /> No credit card
-            </span>
-            <span className="flex items-center gap-1.5">
-              <Check className="w-4 h-4" aria-hidden="true" /> Unsubscribe anytime
-            </span>
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
+            <Link
+              href="/flights"
+              className="inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-[#D4AF37] text-[#0a1628] font-bold text-sm rounded-lg hover:bg-yellow-300 transition-colors"
+            >
+              <Plane className="w-4 h-4" aria-hidden="true" />
+              Build My Flight Search
+              <ArrowRight className="w-4 h-4" aria-hidden="true" />
+            </Link>
+            <a
+              href="https://www.google.com/flights"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 px-6 py-3.5 border border-white/30 text-white font-semibold text-sm rounded-lg hover:bg-white/10 transition-colors"
+            >
+              Open Google Flights
+              <ExternalLink className="w-4 h-4" aria-hidden="true" />
+            </a>
           </div>
 
           <p className="mt-8 text-blue-400 text-sm">

@@ -123,9 +123,9 @@ const toolGroups = [
       {
         href: '/flight-deals',
         icon: BellRing,
-        title: 'Flight Deal Alerts',
-        description: 'Get an email when fares drop between your home city and your cruise port.',
-        cta: 'Get flight alerts',
+        title: 'Fare Alert How-To',
+        description: 'Set a free price alert for your route in Google Flights, plus tips for flying to your cruise port.',
+        cta: 'See how',
       },
       {
         href: '/tools/transfers',

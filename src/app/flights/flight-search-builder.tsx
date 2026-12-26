@@ -403,7 +403,7 @@ export function FlightSearchBuilder() {
           className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#1E3A5F] hover:underline"
         >
           <Bell className="w-4 h-4" aria-hidden="true" />
-          Want fare alerts? <ArrowRight className="w-4 h-4" aria-hidden="true" />
+          How to set a fare alert <ArrowRight className="w-4 h-4" aria-hidden="true" />
         </Link>
       </div>
     </div>

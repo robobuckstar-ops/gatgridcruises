@@ -81,8 +81,8 @@ const TIPS = [
   },
   {
     icon: Luggage,
-    title: 'Southwest = free bags',
-    desc: 'Two free checked bags per person. For a family of four packing for a cruise, that\'s $280 saved over American/Delta basic economy on a round trip.',
+    title: 'Add bag fees before you compare',
+    desc: 'Southwest ended free checked bags in May 2025, so most fares now pay for each bag, like the other big airlines. Add bag fees for everyone in your family to each fare before you pick the cheapest.',
   },
   {
     icon: CreditCard,
@@ -97,9 +97,9 @@ const TIPS = [
 ]
 
 const SOUTHWEST_RELEASE_NOTE = [
-  'Southwest sells flights in chunks — typically 6 months out, sometimes adjusted',
-  'Cheapest "Wanna Get Away" fares sell out within 24–48 hours of a new schedule release',
-  'The Southwest fare-alert email list catches new releases the day they happen',
+  'Southwest used to sell flights only about six months ahead. In 2026 it has been selling 10 months or more ahead',
+  'Search your dates on Southwest\u2019s site to see if they are on sale yet',
+  'Once your dates are on sale, a free Google Flights price alert tells you when the fare changes',
 ]
 
 export default function FlightsPage() {
@@ -153,7 +153,7 @@ export default function FlightsPage() {
             </Link>{' '}
             ·{' '}
             <Link href="/flight-deals" className="text-[#1E3A5F] font-semibold hover:underline">
-              Flight Deal Alerts
+              Fare Alert How-To
             </Link>
           </p>
         </div>
@@ -274,10 +274,10 @@ export default function FlightsPage() {
             <div className="lg:col-span-3">
               <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#D4AF37]/20 text-[#D4AF37] text-xs font-bold uppercase tracking-wider mb-3">
                 <Bell className="w-3.5 h-3.5" aria-hidden="true" />
-                Southwest fare alerts
+                Free fare alerts
               </span>
               <h2 className="font-fraunces text-2xl md:text-3xl font-bold text-white mb-4 leading-tight">
-                Don&apos;t miss the day Southwest opens your dates
+                Know when your flight price changes
               </h2>
               <ul className="space-y-2 mb-6">
                 {SOUTHWEST_RELEASE_NOTE.map(line => (
@@ -293,16 +293,16 @@ export default function FlightsPage() {
               <div className="bg-white/5 border border-white/10 rounded-2xl p-5 text-center">
                 <Plane className="w-8 h-8 text-[#D4AF37] mx-auto mb-3" aria-hidden="true" />
                 <p className="text-white font-semibold mb-3 text-sm">
-                  Get an email the moment Southwest releases new dates or drops fares for your cruise port.
+                  Set a free price alert for your route in about two minutes. Google emails you when the fare changes.
                 </p>
                 <Link
                   href="/flight-deals"
                   className="inline-flex items-center justify-center w-full gap-2 px-5 py-3 rounded-xl bg-[#D4AF37] text-[#0a1628] font-bold text-sm hover:bg-yellow-300 transition-colors"
                 >
                   <Bell className="w-4 h-4" aria-hidden="true" />
-                  Sign up for flight alerts
+                  See how to set one up
                 </Link>
-                <p className="mt-3 text-xs text-blue-400">Free · No spam · Unsubscribe anytime</p>
+                <p className="mt-3 text-xs text-blue-400">Free · Uses Google Flights</p>
               </div>
             </div>
           </div>
