@@ -60,7 +60,7 @@ const AIRLINE_TIPS: AirlineTip[] = [
     match: ['southwest', 'swa'],
     tips: [
       'Online check-in opens 24 hours before departure.',
-      'Heads-up: Southwest ended free checked bags in 2025. First bag is now about $35 and the second about $45, unless you are on a top fare or A-List Preferred.',
+      'Heads-up: Southwest ended free checked bags in 2025. Most fares now pay for each checked bag unless your fare, Rapid Rewards status or Southwest credit card includes one. Check Southwest\u2019s site for current fees.',
       'Southwest moved to assigned seating in early 2026, so you pick or are assigned a seat instead of the old open-boarding scramble.',
     ],
   },
