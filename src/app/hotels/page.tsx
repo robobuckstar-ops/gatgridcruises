@@ -115,12 +115,8 @@ export default function HotelsIndexPage() {
 
                 {/* Breakdown */}
                 <div className="flex items-center gap-4 text-sm text-slate-600 pt-2 border-t border-slate-200">
-                  <div className="flex items-center gap-1">
-                    <Heart className="w-4 h-4 text-[#1E3A5F] fill-[#1E3A5F]" />
-                    <span><strong className="text-slate-900">{disneyPartnerCount}</strong> Disney partner</span>
-                  </div>
                   <div>
-                    <strong className="text-slate-900">{independentCount}</strong> independent
+                    <strong className="text-slate-900">{hotelCount}</strong> nearby hotels, not affiliated with Disney
                   </div>
                 </div>
               </div>
@@ -149,7 +145,7 @@ export default function HotelsIndexPage() {
               The night before your cruise matters. A good pre-cruise hotel means better sleep, less stress, and you'll start your vacation refreshed instead of rushed.
             </p>
             <p className="text-sm text-slate-600">
-              Each port guide includes our honest take on Disney partner hotels, independent alternatives, price comparisons, and port-specific tips to help you choose.
+              Each port guide includes our take on nearby hotels, typical price ranges, and port-specific tips to help you choose. Confirm details and rates with the hotel before you book.
             </p>
           </div>
         </div>

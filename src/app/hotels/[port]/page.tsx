@@ -317,10 +317,12 @@ export default async function PortHotelGuidePage({ params }: PageProps) {
         {independentHotels.length > 0 && (
           <section className="mb-16">
             <h2 className="font-display text-3xl font-bold text-slate-900 mb-3">
-              Independent Alternatives
+              Pre-Cruise Hotels Near the Port
             </h2>
             <p className="text-slate-700 mb-6 max-w-2xl">
-              These aren't Disney partners, but they're often cheaper, closer, or both.
+              These hotels are not affiliated with Disney Cruise Line. Price ranges and details here are
+              general and can change, so confirm shuttle service, breakfast and current rates with the
+              hotel before you book.
             </p>
 
             <div className="grid lg:grid-cols-2 gap-6">
